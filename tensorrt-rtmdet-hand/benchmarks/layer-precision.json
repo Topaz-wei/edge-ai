@@ -1,0 +1,2081 @@
+{
+  "fp32": {
+    "layers": 260,
+    "visible_io_formats": {
+      "fp32": 260
+    },
+    "per_layer": [
+      {
+        "name": "Conv_0",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_1), Mul_2)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_3",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_3",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_4), Mul_5)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_6",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_7), Mul_8)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_9",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_9",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(Sigmoid_10), Mul_11)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_10), Mul_11)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_12",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_12",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_13), Mul_14)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_18 || Conv_15",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_19), Mul_20)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_21",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_22), Mul_23)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_24",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_25), Mul_26)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_27",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_28), Mul_29)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_30",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_16), Mul_17)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_31), Mul_32), Add_33)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "743 copy",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "GlobalAveragePool_35",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_36",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(HardSigmoid_37), Mul_38)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_39",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_40), Mul_41)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_42",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_43), Mul_44)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_45",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_46), Mul_47)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_51 || Conv_48",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_52), Mul_53)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_54",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_55), Mul_56)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_57",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_58), Mul_59)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_60",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_61), Mul_62)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_63",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_64), Mul_65), Add_66)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_67",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_68), Mul_69)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_70",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_71), Mul_72)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_73",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_74), Mul_75)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_76",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_49), Mul_50)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_77), Mul_78), Add_79)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "GlobalAveragePool_81",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_82",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(HardSigmoid_83), Mul_84)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_85",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_86), Mul_87)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_88",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_89), Mul_90)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_91",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_92), Mul_93)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_97 || Conv_94",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_98), Mul_99)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_100",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_101), Mul_102)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_103",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_104), Mul_105)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_106",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_107), Mul_108)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_109",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_110), Mul_111), Add_112)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_113",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_114), Mul_115)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_116",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_117), Mul_118)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_119",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_120), Mul_121)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_122",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_95), Mul_96)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_123), Mul_124), Add_125)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "GlobalAveragePool_127",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_128",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(HardSigmoid_129), Mul_130)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_131",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_132), Mul_133)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_134",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_135), Mul_136)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_137",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_138), Mul_139)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_140",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_141), Mul_142)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "MaxPool_145",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "MaxPool_144",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "MaxPool_143",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "882 copy",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_147",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_148), Mul_149)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_153 || Conv_150",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_154), Mul_155)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_156",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_157), Mul_158)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_159",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_160), Mul_161)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_162",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_163), Mul_164)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_165",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_151), Mul_152)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_166), Mul_167)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "GlobalAveragePool_169",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_170",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(HardSigmoid_171), Mul_172)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_173",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_174), Mul_175)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_176",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_177), Mul_178)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Resize_180",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "932 copy",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_185 || Conv_182",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_186), Mul_187)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_188",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_189), Mul_190)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_191",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_192), Mul_193)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_194",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_195), Mul_196)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_197",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_183), Mul_184)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_198), Mul_199)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_201",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_202), Mul_203)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_204",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_205), Mul_206)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Resize_207",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "971 copy",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_212 || Conv_209",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_213), Mul_214)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_215",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_216), Mul_217)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_218",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_219), Mul_220)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_221",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_222), Mul_223)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_224",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_210), Mul_211)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_225), Mul_226)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_228",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_229), Mul_230)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_289",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_231",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_290), Mul_291)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_232), Mul_233)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_234",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_292",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_235), Mul_236)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "966 copy",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_293), Mul_294)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_320",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_307",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_241 || Conv_238",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_321), Mul_322)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_308), Mul_309)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_242), Mul_243)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_244",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_310",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_323",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_245), Mul_246)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_311), Mul_312)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_324), Mul_325)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_326",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_313",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_247",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_327), Mul_328)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_314), Mul_315)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_248), Mul_249)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_250",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_316",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_329",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_251), Mul_252)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_317), Mul_318)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_330), Mul_331)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_332",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_319",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Transpose_492 + Reshape_495",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Transpose_492 + Reshape_495",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Transpose_492 + Reshape_495_copy_output",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_253",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_239), Mul_240)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_254), Mul_255)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_257",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_258), Mul_259)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_295",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_260",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_296), Mul_297)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_261), Mul_262)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_263",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_298",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_264), Mul_265)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "927 copy",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_299), Mul_300)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_348",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_335",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_270 || Conv_267",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_349), Mul_350)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_336), Mul_337)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_271), Mul_272)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_273",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_338",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_351",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_274), Mul_275)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_339), Mul_340)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_352), Mul_353)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_354",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_341",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_276",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_355), Mul_356)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_342), Mul_343)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_277), Mul_278)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_279",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_344",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_357",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_280), Mul_281)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_345), Mul_346)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_358), Mul_359)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_360",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_347",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Transpose_496 + Reshape_497",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Transpose_496 + Reshape_497_copy_output",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_282",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_268), Mul_269)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_283), Mul_284)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_286",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_287), Mul_288)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_301",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_302), Mul_303)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_304",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_305), Mul_306)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_376",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_363",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_377), Mul_378)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_364), Mul_365)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_366",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_379",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_367), Mul_368)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_380), Mul_381)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_382",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_369",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_383), Mul_384)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_370), Mul_371)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_372",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_385",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_373), Mul_374)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_386), Mul_387)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_388",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_375",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Transpose_498 + Reshape_499",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Transpose_498 + Reshape_499_copy_output",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(Sigmoid_508)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "{ForeignNode[1419...Concat_528]}",
+        "visible_io_precision": "fp32"
+      }
+    ],
+    "inspector_sha256": "6e3036ddf4c880bfc240e53f6bf762720abbf96757689eca313385f25d115b2f",
+    "build_log_sha256": "b7c6cb0c144fbd200d6a31a820de2c4a488be54befe88e985d2c1db682e6571f",
+    "warnings": [
+      "onnx2trt_utils.cpp:375: Your ONNX model has been generated with INT64 weights, while TensorRT does not natively support INT64. Attempting to cast down to INT32."
+    ]
+  },
+  "fp16": {
+    "layers": 252,
+    "visible_io_formats": {
+      "mixed_fp16_fp32": 5,
+      "fp16": 240,
+      "fp32": 7
+    },
+    "per_layer": [
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_0",
+        "visible_io_precision": "mixed_fp16_fp32"
+      },
+      {
+        "name": "Conv_0",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_1), Mul_2)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_3 + PWN(PWN(Sigmoid_4), Mul_5)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_6 + PWN(PWN(Sigmoid_7), Mul_8)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_9",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(Sigmoid_10), Mul_11)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_10), Mul_11)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_12 + PWN(PWN(Sigmoid_13), Mul_14)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_12 + PWN(PWN(Sigmoid_13), Mul_14)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_18 || Conv_15",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_19), Mul_20)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_21",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(Sigmoid_22), Mul_23)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_22), Mul_23)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_24 + PWN(PWN(Sigmoid_25), Mul_26)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_24 + PWN(PWN(Sigmoid_25), Mul_26)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_27",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(Sigmoid_28), Mul_29)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_28), Mul_29)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_30",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_30",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_16), Mul_17)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(Sigmoid_31), Mul_32), Add_33)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(Sigmoid_31), Mul_32), Add_33)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_31), Mul_32), Add_33)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "743 copy",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "GlobalAveragePool_35",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_36",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(HardSigmoid_37), Mul_38)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_39 + PWN(PWN(Sigmoid_40), Mul_41)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_42",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_43), Mul_44)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_45 + PWN(PWN(Sigmoid_46), Mul_47)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_51 || Conv_48",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Output Tensor 0 to Conv_51 || Conv_48",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_52), Mul_53)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_54",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_54",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_55), Mul_56)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_57 + PWN(PWN(Sigmoid_58), Mul_59)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_60",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_61), Mul_62)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_63",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(Sigmoid_64), Mul_65), Add_66)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_64), Mul_65), Add_66)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_67",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_67",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_68), Mul_69)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_70 + PWN(PWN(Sigmoid_71), Mul_72)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_73",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_74), Mul_75)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_76",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_49), Mul_50)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(Sigmoid_77), Mul_78), Add_79)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_77), Mul_78), Add_79)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to GlobalAveragePool_81",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "GlobalAveragePool_81",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_82",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(HardSigmoid_83), Mul_84)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(HardSigmoid_83), Mul_84)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_85 + PWN(PWN(Sigmoid_86), Mul_87)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_88",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_89), Mul_90)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_91 + PWN(PWN(Sigmoid_92), Mul_93)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_97 || Conv_94",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Output Tensor 0 to Conv_97 || Conv_94",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_98), Mul_99)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_100",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_100",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_101), Mul_102)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_103 + PWN(PWN(Sigmoid_104), Mul_105)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_106",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_107), Mul_108)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_109",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(Sigmoid_110), Mul_111), Add_112)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_110), Mul_111), Add_112)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_113",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_113",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_114), Mul_115)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_116 + PWN(PWN(Sigmoid_117), Mul_118)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_119",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_120), Mul_121)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_122",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_95), Mul_96)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(Sigmoid_123), Mul_124), Add_125)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_123), Mul_124), Add_125)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to GlobalAveragePool_127",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "GlobalAveragePool_127",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_128",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(HardSigmoid_129), Mul_130)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(HardSigmoid_129), Mul_130)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_131 + PWN(PWN(Sigmoid_132), Mul_133)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_134",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(Sigmoid_135), Mul_136)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_135), Mul_136)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_137 + PWN(PWN(Sigmoid_138), Mul_139)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_137 + PWN(PWN(Sigmoid_138), Mul_139)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_140 + PWN(PWN(Sigmoid_141), Mul_142)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Output Tensor 0 to Conv_140 + PWN(PWN(Sigmoid_141), Mul_142)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to MaxPool_145",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "MaxPool_145",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to MaxPool_144",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "MaxPool_144",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to MaxPool_143",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "MaxPool_143",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "882 copy",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_147 + PWN(PWN(Sigmoid_148), Mul_149)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_153 || Conv_150",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_154), Mul_155)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_156",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(Sigmoid_157), Mul_158)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_157), Mul_158)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_159 + PWN(PWN(Sigmoid_160), Mul_161)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_159 + PWN(PWN(Sigmoid_160), Mul_161)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_162",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(Sigmoid_163), Mul_164)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_163), Mul_164)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_165 + PWN(PWN(Sigmoid_166), Mul_167)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_165 + PWN(PWN(Sigmoid_166), Mul_167)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_151), Mul_152)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "GlobalAveragePool_169",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_170",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(HardSigmoid_171), Mul_172)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_173 + PWN(PWN(Sigmoid_174), Mul_175)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_176 + PWN(PWN(Sigmoid_177), Mul_178)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Output Tensor 0 to Conv_176 + PWN(PWN(Sigmoid_177), Mul_178)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Resize_180",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Resize_180",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "932 copy",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_185 || Conv_182",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_186), Mul_187)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_188",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_189), Mul_190)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_191 + PWN(PWN(Sigmoid_192), Mul_193)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_194",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_195), Mul_196)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_197 + PWN(PWN(Sigmoid_198), Mul_199)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_183), Mul_184)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_201 + PWN(PWN(Sigmoid_202), Mul_203)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_204 + PWN(PWN(Sigmoid_205), Mul_206)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Resize_207",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "971 copy",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_212 || Conv_209",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_213), Mul_214)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_215",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_216), Mul_217)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_218 + PWN(PWN(Sigmoid_219), Mul_220)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_221",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_222), Mul_223)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_224 + PWN(PWN(Sigmoid_225), Mul_226)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_210), Mul_211)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_228 + PWN(PWN(Sigmoid_229), Mul_230)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_289",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_231",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_290), Mul_291)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_232), Mul_233)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_234 + PWN(PWN(Sigmoid_235), Mul_236)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_292 + PWN(PWN(Sigmoid_293), Mul_294)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "966 copy",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_320",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_307",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_241 || Conv_238",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_321), Mul_322)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_308), Mul_309)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_242), Mul_243)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_244",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_310 + PWN(PWN(Sigmoid_311), Mul_312)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_323 + PWN(PWN(Sigmoid_324), Mul_325)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_245), Mul_246)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_326",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_313",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_247 + PWN(PWN(Sigmoid_248), Mul_249)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_327), Mul_328)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_314), Mul_315)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_250",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_316 + PWN(PWN(Sigmoid_317), Mul_318)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_329 + PWN(PWN(Sigmoid_330), Mul_331)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_251), Mul_252)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_332",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_319",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Transpose_492 + Reshape_495",
+        "visible_io_precision": "mixed_fp16_fp32"
+      },
+      {
+        "name": "Transpose_492 + Reshape_495",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Transpose_492 + Reshape_495_copy_output",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Conv_253 + PWN(PWN(Sigmoid_254), Mul_255)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_239), Mul_240)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_257 + PWN(PWN(Sigmoid_258), Mul_259)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_295",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_260",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_296), Mul_297)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(Sigmoid_261), Mul_262)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_261), Mul_262)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_263 + PWN(PWN(Sigmoid_264), Mul_265)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_263 + PWN(PWN(Sigmoid_264), Mul_265)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_298 + PWN(PWN(Sigmoid_299), Mul_300)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "927 copy",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_348",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_335",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_270 || Conv_267",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_349), Mul_350)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_336), Mul_337)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_271), Mul_272)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_273",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_338 + PWN(PWN(Sigmoid_339), Mul_340)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_351 + PWN(PWN(Sigmoid_352), Mul_353)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(Sigmoid_274), Mul_275)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_274), Mul_275)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_354",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_341",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_276 + PWN(PWN(Sigmoid_277), Mul_278)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_276 + PWN(PWN(Sigmoid_277), Mul_278)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_355), Mul_356)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_342), Mul_343)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_279",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_344 + PWN(PWN(Sigmoid_345), Mul_346)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_357 + PWN(PWN(Sigmoid_358), Mul_359)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(Sigmoid_280), Mul_281)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_280), Mul_281)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_360",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_347",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Transpose_496 + Reshape_497",
+        "visible_io_precision": "mixed_fp16_fp32"
+      },
+      {
+        "name": "Transpose_496 + Reshape_497",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Transpose_496 + Reshape_497_copy_output",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_282 + PWN(PWN(Sigmoid_283), Mul_284)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_282 + PWN(PWN(Sigmoid_283), Mul_284)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_268), Mul_269)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_286 + PWN(PWN(Sigmoid_287), Mul_288)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_301",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(Sigmoid_302), Mul_303)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_302), Mul_303)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_304 + PWN(PWN(Sigmoid_305), Mul_306)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_304 + PWN(PWN(Sigmoid_305), Mul_306)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_376",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_363",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_377), Mul_378)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_364), Mul_365)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_366 + PWN(PWN(Sigmoid_367), Mul_368)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_379 + PWN(PWN(Sigmoid_380), Mul_381)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_382",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_369",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_383), Mul_384)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_370), Mul_371)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_372 + PWN(PWN(Sigmoid_373), Mul_374)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_385 + PWN(PWN(Sigmoid_386), Mul_387)",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_388",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Conv_375",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Transpose_498 + Reshape_499",
+        "visible_io_precision": "mixed_fp16_fp32"
+      },
+      {
+        "name": "Transpose_498 + Reshape_499",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "Transpose_498 + Reshape_499_copy_output",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "PWN(Sigmoid_508)",
+        "visible_io_precision": "fp32"
+      },
+      {
+        "name": "{ForeignNode[1419...Concat_528]}",
+        "visible_io_precision": "fp16"
+      },
+      {
+        "name": "Reformatting CopyNode for Output Tensor 0 to {ForeignNode[1419...Concat_528]}",
+        "visible_io_precision": "mixed_fp16_fp32"
+      }
+    ],
+    "inspector_sha256": "8f1c5f5dff55c643986419423c8ab5bb16e2982b7a4bd4dc1bd0baf400264e4f",
+    "build_log_sha256": "e490d9086c7a4b98d9d9f886c05361fd98513042a3c2f9bd91a67a6848be43de",
+    "warnings": [
+      "onnx2trt_utils.cpp:375: Your ONNX model has been generated with INT64 weights, while TensorRT does not natively support INT64. Attempting to cast down to INT32.",
+      "- 88 weights are affected by this issue: Detected subnormal FP16 values.",
+      "- 39 weights are affected by this issue: Detected values less than smallest positive FP16 subnormal value and converted them to the FP16 minimum subnormalized value."
+    ]
+  },
+  "interpretation": "Counts classify Inspector input/output tensor formats; not proof of internal accumulation precision."
+}

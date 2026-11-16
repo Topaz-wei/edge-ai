@@ -1,0 +1,11 @@
+# RTMDet模型专用预后处理与离线入口，复用公共Builder和Runner。
+find_package(OpenCV REQUIRED COMPONENTS core imgproc imgcodecs)
+add_library(rtmdet_reference STATIC src/reference.cpp)
+target_compile_features(rtmdet_reference PUBLIC cxx_std_17)
+target_include_directories(rtmdet_reference PUBLIC include ${OpenCV_INCLUDE_DIRS})
+target_link_libraries(rtmdet_reference PUBLIC ${OpenCV_LIBS})
+add_executable(rtmdet_offline apps/offline.cpp)
+target_link_libraries(rtmdet_offline PRIVATE rtmdet_reference edge_trt_builder edge_trt_runtime)
+add_executable(rtmdet_reference_test tests/test_reference.cpp)
+target_link_libraries(rtmdet_reference_test PRIVATE rtmdet_reference)
+add_test(NAME rtmdet_reference COMMAND rtmdet_reference_test)
