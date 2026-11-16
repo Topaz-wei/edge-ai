@@ -3,7 +3,7 @@
 
 本模块用于手部检测模型的部署与量化。模型与原图已准备，H0历史ORT行为契约已核验，
 285个校准输入和46个开发输入已生成。H1/H2已使用公共C++ Builder构建FP32/FP16，46张开发图均通过检测一致性门槛，
-详见[实施与验证说明](docs/h0-h2-deployment.md)；INT8和最终validation尚未执行。
+详见[实施与验证说明](docs/h0-h2-deployment.md)；H3已完成首轮INT8+FP16 fallback构建与开发验证，但检测门槛未通过（46图零框）；最终validation尚未执行。
 
 ## 模型
 
@@ -86,3 +86,6 @@ validation本轮只做导入/完整性检查，未运行模型或据其调参。
 生成的tensors目录为FP32 NCHW原始二进制，按tensor_manifest.json读取，不是NPY。
 
 [打开ORT / TRT FP32 / TRT FP16开发集对照页](validation/h1-h2/review/index.html)。
+
+H3详情见[INT8 PTQ报告](docs/h3-int8.md)，[四精度开发图对照](validation/h3-int8/review/index.html)。
+本轮INT8仅为失败实验基线，不作为可接受部署版本。

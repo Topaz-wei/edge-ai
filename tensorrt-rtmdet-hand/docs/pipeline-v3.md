@@ -10,7 +10,7 @@ RTMPose FP32数值基线已通过。FP16与INT8（FP16 fallback）开发集数�
 | H0 | RTMDet历史ORT reference冻结，含整图预处理和NMS |
 | H1 | 公共C++ Builder / runtime，TRT FP32开发对照 |
 | H2 | TRT FP16开发对照及人工可视化 |
-| H3 | 285个RTMDet整图输入进行INT8 PTQ，当前未执行 |
+| H3 | 285个RTMDet整图输入首轮INT8+FP16 fallback已完成；46图零框，开发门槛未通过，见[H3报告](h3-int8.md) |
 | H4 | 检测一致性、人工审核与固定Pose engine的下游稳定性 |
 | H5 | YOLO Person / RTMDet Hand / RTMPose三级集成 |
 | H6 | 最终视频validation及E2E FPS、P50/P95 |

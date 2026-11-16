@@ -1,0 +1,2719 @@
+{
+  "engine_sha256": {
+    "int8": "1b0e682dc669f08d2ce293c78870b0073de090b5fd07028762b89d8921252b54",
+    "fp32": "e908910760aab429439dc50af8b9a559ce9223cf4f276c29b6b1b6d8138de9f3",
+    "fp16": "ef4bfb0d0157eeec50edff6646f5a0b6e932b665c7cebbbc35df0e261cef462a"
+  },
+  "cache": {
+    "cache_sha256": "0d38c7637cb28dfdb2b053e6407ed354830f34733d41e7da338d70794d7e813f",
+    "audit_sha256": "fc3b86e7aa0ae0e105c3f7d3b45a0372954120d0bd474b39b13b2edb9da05352",
+    "config_sha256": "9cfcc3104afcdcf8ea44066cd5f47b1166354bd7619d911e433ebb11055ca3a6",
+    "onnx_sha256": "1d067e6e9a3155ae7d0aea48be22fd8c0d784f839024922ff4c6fe3190f87461",
+    "engine_sha256": "1b0e682dc669f08d2ce293c78870b0073de090b5fd07028762b89d8921252b54",
+    "consumed": 285,
+    "cache_reused": 0,
+    "fp16_fallback": 1,
+    "cuda_runtime_version": 11040,
+    "tensorrt_version": "8.5.2"
+  },
+  "config": {
+    "precision": "int8",
+    "fp16_fallback": true,
+    "tf32": false,
+    "workspace_mib": 2048,
+    "calibration_algorithm": "IInt8EntropyCalibrator2",
+    "calibration_shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "inference_shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "calibration_count": 285,
+    "cache_policy": "fresh_only_no_reuse",
+    "gate": {
+      "missing": 0,
+      "extra": 0,
+      "min_iou": 0.95,
+      "max_score_delta": 0.02,
+      "max_center_normalized": 0.01
+    }
+  },
+  "checks": {
+    "input_max_abs": 0.0,
+    "dual_path_raw_max_abs": 0.0,
+    "cpp_decode_max_abs": 0.0
+  },
+  "summary_vs": {
+    "ort": {
+      "reference_boxes": 55,
+      "actual_boxes": 0,
+      "matched_hand_rate": 0.0,
+      "missing": 55,
+      "extra": 0,
+      "min_iou": null,
+      "max_center_px": null,
+      "max_center_normalized": null,
+      "max_score_delta": null,
+      "anchor_threshold_flips": 575,
+      "raw": {
+        "boxes": {
+          "mae": 16.63663300630839,
+          "rmse": 24.614973971325323,
+          "max_abs": 172.82101440429688
+        },
+        "scores": {
+          "mae": 0.01316900529877493,
+          "rmse": 0.04196771460863047,
+          "max_abs": 0.7300744354724884
+        }
+      }
+    },
+    "fp32": {
+      "reference_boxes": 55,
+      "actual_boxes": 0,
+      "matched_hand_rate": 0.0,
+      "missing": 55,
+      "extra": 0,
+      "min_iou": null,
+      "max_center_px": null,
+      "max_center_normalized": null,
+      "max_score_delta": null,
+      "anchor_threshold_flips": 575,
+      "raw": {
+        "boxes": {
+          "mae": 16.6366353117889,
+          "rmse": 24.614991948904095,
+          "max_abs": 172.8211669921875
+        },
+        "scores": {
+          "mae": 0.013169024631411886,
+          "rmse": 0.04196771557786637,
+          "max_abs": 0.7300727069377899
+        }
+      }
+    },
+    "fp16": {
+      "reference_boxes": 55,
+      "actual_boxes": 0,
+      "matched_hand_rate": 0.0,
+      "missing": 55,
+      "extra": 0,
+      "min_iou": null,
+      "max_center_px": null,
+      "max_center_normalized": null,
+      "max_score_delta": null,
+      "anchor_threshold_flips": 576,
+      "raw": {
+        "boxes": {
+          "mae": 16.644164792459698,
+          "rmse": 24.618747949378776,
+          "max_abs": 172.851318359375
+        },
+        "scores": {
+          "mae": 0.013168220001101247,
+          "rmse": 0.041988173854700224,
+          "max_abs": 0.7316012680530548
+        }
+      }
+    }
+  },
+  "gate_passed": false,
+  "development_images": 46,
+  "per_image_vs": {
+    "ort": [
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0001",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0002",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0003",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0004",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0005",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0006",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0007",
+        "anchor_threshold_flips": 20
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0008",
+        "anchor_threshold_flips": 7
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0009",
+        "anchor_threshold_flips": 15
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0010",
+        "anchor_threshold_flips": 18
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0011",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0012",
+        "anchor_threshold_flips": 9
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0013",
+        "anchor_threshold_flips": 11
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0014",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0015",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0016",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0017",
+        "anchor_threshold_flips": 9
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0018",
+        "anchor_threshold_flips": 11
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0019",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0020",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0021",
+        "anchor_threshold_flips": 11
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0022",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0023",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 0,
+        "actual_count": 0,
+        "missing": 0,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0024",
+        "anchor_threshold_flips": 0
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0025",
+        "anchor_threshold_flips": 6
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0026",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0027",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0028",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0029",
+        "anchor_threshold_flips": 9
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0030",
+        "anchor_threshold_flips": 17
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0031",
+        "anchor_threshold_flips": 18
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0032",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0033",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0034",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0035",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0036",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0037",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0038",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0039",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0040",
+        "anchor_threshold_flips": 11
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0041",
+        "anchor_threshold_flips": 17
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0042",
+        "anchor_threshold_flips": 17
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0043",
+        "anchor_threshold_flips": 18
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0044",
+        "anchor_threshold_flips": 7
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0045",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0046",
+        "anchor_threshold_flips": 13
+      }
+    ],
+    "fp32": [
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0001",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0002",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0003",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0004",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0005",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0006",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0007",
+        "anchor_threshold_flips": 20
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0008",
+        "anchor_threshold_flips": 7
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0009",
+        "anchor_threshold_flips": 15
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0010",
+        "anchor_threshold_flips": 18
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0011",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0012",
+        "anchor_threshold_flips": 9
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0013",
+        "anchor_threshold_flips": 11
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0014",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0015",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0016",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0017",
+        "anchor_threshold_flips": 9
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0018",
+        "anchor_threshold_flips": 11
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0019",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0020",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0021",
+        "anchor_threshold_flips": 11
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0022",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0023",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 0,
+        "actual_count": 0,
+        "missing": 0,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0024",
+        "anchor_threshold_flips": 0
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0025",
+        "anchor_threshold_flips": 6
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0026",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0027",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0028",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0029",
+        "anchor_threshold_flips": 9
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0030",
+        "anchor_threshold_flips": 17
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0031",
+        "anchor_threshold_flips": 18
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0032",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0033",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0034",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0035",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0036",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0037",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0038",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0039",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0040",
+        "anchor_threshold_flips": 11
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0041",
+        "anchor_threshold_flips": 17
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0042",
+        "anchor_threshold_flips": 17
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0043",
+        "anchor_threshold_flips": 18
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0044",
+        "anchor_threshold_flips": 7
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0045",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0046",
+        "anchor_threshold_flips": 13
+      }
+    ],
+    "fp16": [
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0001",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0002",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0003",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0004",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0005",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0006",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0007",
+        "anchor_threshold_flips": 20
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0008",
+        "anchor_threshold_flips": 7
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0009",
+        "anchor_threshold_flips": 15
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0010",
+        "anchor_threshold_flips": 18
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0011",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0012",
+        "anchor_threshold_flips": 10
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0013",
+        "anchor_threshold_flips": 11
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0014",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0015",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0016",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0017",
+        "anchor_threshold_flips": 9
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0018",
+        "anchor_threshold_flips": 11
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0019",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0020",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0021",
+        "anchor_threshold_flips": 11
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0022",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0023",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 0,
+        "actual_count": 0,
+        "missing": 0,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0024",
+        "anchor_threshold_flips": 0
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0025",
+        "anchor_threshold_flips": 6
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0026",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0027",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0028",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0029",
+        "anchor_threshold_flips": 9
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0030",
+        "anchor_threshold_flips": 17
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0031",
+        "anchor_threshold_flips": 18
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0032",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0033",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0034",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0035",
+        "anchor_threshold_flips": 13
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0036",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0037",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0038",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0039",
+        "anchor_threshold_flips": 12
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0040",
+        "anchor_threshold_flips": 11
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0041",
+        "anchor_threshold_flips": 17
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0042",
+        "anchor_threshold_flips": 17
+      },
+      {
+        "reference_count": 2,
+        "actual_count": 0,
+        "missing": 2,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0043",
+        "anchor_threshold_flips": 18
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0044",
+        "anchor_threshold_flips": 7
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0045",
+        "anchor_threshold_flips": 14
+      },
+      {
+        "reference_count": 1,
+        "actual_count": 0,
+        "missing": 1,
+        "extra": 0,
+        "matched": [],
+        "sample_id": "DEV0046",
+        "anchor_threshold_flips": 13
+      }
+    ]
+  },
+  "inspector": {
+    "layers": 162,
+    "io_format_counts": {
+      "FP32+INT8": 7,
+      "INT8": 142,
+      "FP16+INT8": 3,
+      "FP16": 2,
+      "FP32": 8
+    },
+    "details": [
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_0 + PWN(PWN(Sigmoid_1), Mul_2)",
+        "io_formats": [
+          "Row major linear FP32",
+          "Row major Int8 format"
+        ],
+        "category": "FP32+INT8"
+      },
+      {
+        "name": "Conv_0 + PWN(PWN(Sigmoid_1), Mul_2)",
+        "io_formats": [
+          "Row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_3",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_4), Mul_5)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_6 + PWN(PWN(Sigmoid_7), Mul_8)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_9 + PWN(PWN(Sigmoid_10), Mul_11)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_12 + PWN(PWN(Sigmoid_13), Mul_14)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_18 + PWN(PWN(Sigmoid_19), Mul_20)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_15 + PWN(PWN(Sigmoid_16), Mul_17)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Reformatting CopyNode for Output Tensor 0 to Conv_15 + PWN(PWN(Sigmoid_16), Mul_17)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_21 + PWN(PWN(Sigmoid_22), Mul_23)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_24",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "PWN(PWN(Sigmoid_25), Mul_26)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_27 + PWN(PWN(Sigmoid_28), Mul_29)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 0 to Conv_30",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Channel major FP16 format where channel % 8 == 0"
+        ],
+        "category": "FP16+INT8"
+      },
+      {
+        "name": "Conv_30",
+        "io_formats": [
+          "Channel major FP16 format where channel % 8 == 0",
+          "Channel major FP16 format where channel % 8 == 0"
+        ],
+        "category": "FP16"
+      },
+      {
+        "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(Sigmoid_31), Mul_32), Add_33)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Channel major FP16 format where channel % 8 == 0"
+        ],
+        "category": "FP16+INT8"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_31), Mul_32), Add_33)",
+        "io_formats": [
+          "Channel major FP16 format where channel % 8 == 0",
+          "Channel major FP16 format where channel % 8 == 0",
+          "Channel major FP16 format where channel % 8 == 0"
+        ],
+        "category": "FP16"
+      },
+      {
+        "name": "743 copy",
+        "io_formats": [
+          "Channel major FP16 format where channel % 8 == 0",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "FP16+INT8"
+      },
+      {
+        "name": "GlobalAveragePool_35",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_36",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "PWN(PWN(HardSigmoid_37), Mul_38)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_39 + PWN(PWN(Sigmoid_40), Mul_41)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_42 + PWN(PWN(Sigmoid_43), Mul_44)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_45 + PWN(PWN(Sigmoid_46), Mul_47)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_51 + PWN(PWN(Sigmoid_52), Mul_53)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_48 + PWN(PWN(Sigmoid_49), Mul_50)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_54 + PWN(PWN(Sigmoid_55), Mul_56)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_57 + PWN(PWN(Sigmoid_58), Mul_59)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_60 + PWN(PWN(Sigmoid_61), Mul_62)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_63",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_64), Mul_65), Add_66)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_67 + PWN(PWN(Sigmoid_68), Mul_69)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_70 + PWN(PWN(Sigmoid_71), Mul_72)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_73 + PWN(PWN(Sigmoid_74), Mul_75)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_76",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_77), Mul_78), Add_79)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "GlobalAveragePool_81",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_82",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "PWN(PWN(HardSigmoid_83), Mul_84)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_85 + PWN(PWN(Sigmoid_86), Mul_87)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_88 + PWN(PWN(Sigmoid_89), Mul_90)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_91 + PWN(PWN(Sigmoid_92), Mul_93)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_97 + PWN(PWN(Sigmoid_98), Mul_99)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_94 + PWN(PWN(Sigmoid_95), Mul_96)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_100 + PWN(PWN(Sigmoid_101), Mul_102)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_103 + PWN(PWN(Sigmoid_104), Mul_105)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_106 + PWN(PWN(Sigmoid_107), Mul_108)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_109",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_110), Mul_111), Add_112)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_113 + PWN(PWN(Sigmoid_114), Mul_115)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_116 + PWN(PWN(Sigmoid_117), Mul_118)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_119 + PWN(PWN(Sigmoid_120), Mul_121)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_122",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "PWN(PWN(PWN(Sigmoid_123), Mul_124), Add_125)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "GlobalAveragePool_127",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_128",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "PWN(PWN(HardSigmoid_129), Mul_130)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_131 + PWN(PWN(Sigmoid_132), Mul_133)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_134 + PWN(PWN(Sigmoid_135), Mul_136)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_137 + PWN(PWN(Sigmoid_138), Mul_139)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_140 + PWN(PWN(Sigmoid_141), Mul_142)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "MaxPool_145",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "MaxPool_144",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "MaxPool_143",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "882 copy",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_147 + PWN(PWN(Sigmoid_148), Mul_149)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_153 + PWN(PWN(Sigmoid_154), Mul_155)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_150 + PWN(PWN(Sigmoid_151), Mul_152)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_156 + PWN(PWN(Sigmoid_157), Mul_158)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_159 + PWN(PWN(Sigmoid_160), Mul_161)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_162 + PWN(PWN(Sigmoid_163), Mul_164)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_165 + PWN(PWN(Sigmoid_166), Mul_167)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "GlobalAveragePool_169",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_170",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "PWN(PWN(HardSigmoid_171), Mul_172)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_173 + PWN(PWN(Sigmoid_174), Mul_175)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_176 + PWN(PWN(Sigmoid_177), Mul_178)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Resize_180",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "932 copy",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "870 copy",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_185 + PWN(PWN(Sigmoid_186), Mul_187)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_182 + PWN(PWN(Sigmoid_183), Mul_184)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_188 + PWN(PWN(Sigmoid_189), Mul_190)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_191 + PWN(PWN(Sigmoid_192), Mul_193)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_194 + PWN(PWN(Sigmoid_195), Mul_196)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_197 + PWN(PWN(Sigmoid_198), Mul_199)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_201 + PWN(PWN(Sigmoid_202), Mul_203)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_204 + PWN(PWN(Sigmoid_205), Mul_206)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Resize_207",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "971 copy",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_212 + PWN(PWN(Sigmoid_213), Mul_214)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_209 + PWN(PWN(Sigmoid_210), Mul_211)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_215 + PWN(PWN(Sigmoid_216), Mul_217)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_218 + PWN(PWN(Sigmoid_219), Mul_220)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_221 + PWN(PWN(Sigmoid_222), Mul_223)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_224 + PWN(PWN(Sigmoid_225), Mul_226)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_228 + PWN(PWN(Sigmoid_229), Mul_230)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_289 + PWN(PWN(Sigmoid_290), Mul_291)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_231 + PWN(PWN(Sigmoid_232), Mul_233)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_234 + PWN(PWN(Sigmoid_235), Mul_236)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_292 + PWN(PWN(Sigmoid_293), Mul_294)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "966 copy",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_320 + PWN(PWN(Sigmoid_321), Mul_322)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_307 + PWN(PWN(Sigmoid_308), Mul_309)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_241 + PWN(PWN(Sigmoid_242), Mul_243)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_238 + PWN(PWN(Sigmoid_239), Mul_240)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_244 + PWN(PWN(Sigmoid_245), Mul_246)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_310 + PWN(PWN(Sigmoid_311), Mul_312)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_323 + PWN(PWN(Sigmoid_324), Mul_325)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_326 + PWN(PWN(Sigmoid_327), Mul_328)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_313 + PWN(PWN(Sigmoid_314), Mul_315)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_247 + PWN(PWN(Sigmoid_248), Mul_249)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_250 + PWN(PWN(Sigmoid_251), Mul_252)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_316 + PWN(PWN(Sigmoid_317), Mul_318)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_329 + PWN(PWN(Sigmoid_330), Mul_331)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_332",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Row major linear FP32"
+        ],
+        "category": "FP32+INT8"
+      },
+      {
+        "name": "Conv_319",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Row major linear FP32"
+        ],
+        "category": "FP32+INT8"
+      },
+      {
+        "name": "Transpose_492 + Reshape_495",
+        "io_formats": [
+          "Row major linear FP32",
+          "Row major linear FP32"
+        ],
+        "category": "FP32"
+      },
+      {
+        "name": "Transpose_492 + Reshape_495_copy_output",
+        "io_formats": [
+          "Row major linear FP32",
+          "Row major linear FP32"
+        ],
+        "category": "FP32"
+      },
+      {
+        "name": "Conv_253 + PWN(PWN(Sigmoid_254), Mul_255)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_257 + PWN(PWN(Sigmoid_258), Mul_259)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_295 + PWN(PWN(Sigmoid_296), Mul_297)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_260 + PWN(PWN(Sigmoid_261), Mul_262)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_263 + PWN(PWN(Sigmoid_264), Mul_265)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_298 + PWN(PWN(Sigmoid_299), Mul_300)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "927 copy",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_348 + PWN(PWN(Sigmoid_349), Mul_350)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_335 + PWN(PWN(Sigmoid_336), Mul_337)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_270 + PWN(PWN(Sigmoid_271), Mul_272)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_267 + PWN(PWN(Sigmoid_268), Mul_269)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_273 + PWN(PWN(Sigmoid_274), Mul_275)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_338 + PWN(PWN(Sigmoid_339), Mul_340)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_351 + PWN(PWN(Sigmoid_352), Mul_353)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_354 + PWN(PWN(Sigmoid_355), Mul_356)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_341 + PWN(PWN(Sigmoid_342), Mul_343)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_276 + PWN(PWN(Sigmoid_277), Mul_278)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_279 + PWN(PWN(Sigmoid_280), Mul_281)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_344 + PWN(PWN(Sigmoid_345), Mul_346)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_357 + PWN(PWN(Sigmoid_358), Mul_359)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_360",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Row major linear FP32"
+        ],
+        "category": "FP32+INT8"
+      },
+      {
+        "name": "Conv_347",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Row major linear FP32"
+        ],
+        "category": "FP32+INT8"
+      },
+      {
+        "name": "Transpose_496 + Reshape_497",
+        "io_formats": [
+          "Row major linear FP32",
+          "Row major linear FP32"
+        ],
+        "category": "FP32"
+      },
+      {
+        "name": "Transpose_496 + Reshape_497_copy_output",
+        "io_formats": [
+          "Row major linear FP32",
+          "Row major linear FP32"
+        ],
+        "category": "FP32"
+      },
+      {
+        "name": "Conv_282 + PWN(PWN(Sigmoid_283), Mul_284)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_286 + PWN(PWN(Sigmoid_287), Mul_288)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_301 + PWN(PWN(Sigmoid_302), Mul_303)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_304 + PWN(PWN(Sigmoid_305), Mul_306)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_376 + PWN(PWN(Sigmoid_377), Mul_378)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_363 + PWN(PWN(Sigmoid_364), Mul_365)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_366 + PWN(PWN(Sigmoid_367), Mul_368)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_379 + PWN(PWN(Sigmoid_380), Mul_381)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_382 + PWN(PWN(Sigmoid_383), Mul_384)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_369 + PWN(PWN(Sigmoid_370), Mul_371)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_372 + PWN(PWN(Sigmoid_373), Mul_374)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_385 + PWN(PWN(Sigmoid_386), Mul_387)",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Thirty-two wide channel vectorized row major Int8 format"
+        ],
+        "category": "INT8"
+      },
+      {
+        "name": "Conv_388",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Row major linear FP32"
+        ],
+        "category": "FP32+INT8"
+      },
+      {
+        "name": "Conv_375",
+        "io_formats": [
+          "Thirty-two wide channel vectorized row major Int8 format",
+          "Row major linear FP32"
+        ],
+        "category": "FP32+INT8"
+      },
+      {
+        "name": "Transpose_498 + Reshape_499",
+        "io_formats": [
+          "Row major linear FP32",
+          "Row major linear FP32"
+        ],
+        "category": "FP32"
+      },
+      {
+        "name": "Transpose_498 + Reshape_499_copy_output",
+        "io_formats": [
+          "Row major linear FP32",
+          "Row major linear FP32"
+        ],
+        "category": "FP32"
+      },
+      {
+        "name": "PWN(Sigmoid_508)",
+        "io_formats": [
+          "Row major linear FP32",
+          "Row major linear FP32"
+        ],
+        "category": "FP32"
+      },
+      {
+        "name": "{ForeignNode[1419...Concat_528]}",
+        "io_formats": [
+          "Row major linear FP32",
+          "Row major linear FP32",
+          "Row major linear FP32",
+          "Row major linear FP32"
+        ],
+        "category": "FP32"
+      }
+    ]
+  },
+  "build_warnings": [
+    "onnx2trt_utils.cpp:375: Your ONNX model has been generated with INT64 weights, while TensorRT does not natively support INT64. Attempting to cast down to INT32.",
+    "Missing scale and zero-point for tensor (Unnamed Layer* 332) [Constant]_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor",
+    "Missing scale and zero-point for tensor (Unnamed Layer* 361) [Constant]_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor",
+    "Missing scale and zero-point for tensor (Unnamed Layer* 390) [Constant]_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor",
+    "Missing scale and zero-point for tensor (Unnamed Layer* 408) [Constant]_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor",
+    "Missing scale and zero-point for tensor (Unnamed Layer* 413) [Constant]_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor",
+    "Missing scale and zero-point for tensor (Unnamed Layer* 418) [Constant]_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor",
+    "Missing scale and zero-point for tensor (Unnamed Layer* 422) [Constant]_output, expect fall back to non-int8 implementation for any layer consuming or producing given tensor",
+    "- 95 weights are affected by this issue: Detected subnormal FP16 values.",
+    "- 41 weights are affected by this issue: Detected values less than smallest positive FP16 subnormal value and converted them to the FP16 minimum subnormalized value."
+  ],
+  "validation_used": false,
+  "manual_visual_acceptance": "pending",
+  "score_range": {
+    "min": 0.0,
+    "max": 0.22458672523498535
+  },
+  "meaning": "Deployment consistency, not GT accuracy. Inspector categories describe visible I/O formats, not all internal arithmetic.",
+  "input_lock_sha256": "f84fba6c2be665750bf856635bf028fb385b1f5b5f8e1912c7a38b4a21ce88bf",
+  "complete_sha256": "1d77ee94e54eb5d2b54ee61f5b8c71b604a0e409c97d9194e338bb20fb5e3378",
+  "analysis_script_sha256": "f48a508204fa193b58cbcf2616cb7a276e4b2f45de396faaeb2e860b411addd0"
+}
