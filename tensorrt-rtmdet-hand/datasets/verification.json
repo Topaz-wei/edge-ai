@@ -43,5 +43,5 @@
   "onnx_version": "1.17.0",
   "onnxruntime_version": "1.19.2",
   "opencv_version": "4.13.0",
-  "script_sha256": "4256515872faa696b72aa69c8f3bef8870b2feaaa140f406d2254f16aae1088e"
+  "script_sha256": "ad3feabaca4e8143907fccb1144ce804137b9afd68acd815de6342237c42793d"
 }

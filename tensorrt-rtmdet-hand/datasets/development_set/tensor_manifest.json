@@ -1,0 +1,600 @@
+[
+  {
+    "sample_id": "DEV0001",
+    "path": "datasets/development_set/tensors/DEV0001.bin",
+    "sha256": "aecf95032c5d21d1327841c76eaed4a2888bcf2f95b712d1c9e6fdda87e5d2bd",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "f4428a682922ea577c35f8966c9d27937cd51d01cc9d8c997a11b406ae4dacf5"
+  },
+  {
+    "sample_id": "DEV0002",
+    "path": "datasets/development_set/tensors/DEV0002.bin",
+    "sha256": "86a174558f9fc6eb1f5d3d760dd7275b3f019a750ae7ec76df9e1d2126551081",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "41243f9b710e406041838037fcb397efc89cc6f9129e0818caf6c4672dc62cb4"
+  },
+  {
+    "sample_id": "DEV0003",
+    "path": "datasets/development_set/tensors/DEV0003.bin",
+    "sha256": "f3e8c0dafb86c4ffc92a9d84ea5edb3e60872068a1f9f1693eba0fc5465fcb98",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "977ee06b3e0e111adb5699c8b1f9c8273b6aa95942fb575fed36fc01603a66fa"
+  },
+  {
+    "sample_id": "DEV0004",
+    "path": "datasets/development_set/tensors/DEV0004.bin",
+    "sha256": "4f3dc68403333791df1b4a7bf55c656fd8e583c69e853d49df52ccca49054b87",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "613ea20bf53477bb7e1494e204159c1882a9df6150a90e908d9a57f3ef89d601"
+  },
+  {
+    "sample_id": "DEV0005",
+    "path": "datasets/development_set/tensors/DEV0005.bin",
+    "sha256": "05a7919c478803d5860c84cac77058762ecbb9dcd293763383dc4039b18a89db",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "f99905580ac17e1f6c6f6d0869f2cddb786c4a198595fc4beb74f352a24db8da"
+  },
+  {
+    "sample_id": "DEV0006",
+    "path": "datasets/development_set/tensors/DEV0006.bin",
+    "sha256": "1c8c296a0dcc7eb84cd46725cf1fd5b2ace21190c9578c18ab4cd11194df4f5f",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "cecc912c4f00ba7b749f730da4e09216077b9a7403949a3439bf6c1c768abff4"
+  },
+  {
+    "sample_id": "DEV0007",
+    "path": "datasets/development_set/tensors/DEV0007.bin",
+    "sha256": "d82922f89ac50207577f9be2d51127cfd2986e30f12ea01f89687943605ebd68",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "56491913a74f7f5e42898e1218f98870865fd9f8d1a053a0e4f57e7372f8e43c"
+  },
+  {
+    "sample_id": "DEV0008",
+    "path": "datasets/development_set/tensors/DEV0008.bin",
+    "sha256": "a708cf10b492d5fdfd7ed44b743f1333f03dddcd390a40f0c8f8276edd658fc5",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "675564e56b873518530a72c028bf61b965e4e41238eebe8920c06f93a4fb4317"
+  },
+  {
+    "sample_id": "DEV0009",
+    "path": "datasets/development_set/tensors/DEV0009.bin",
+    "sha256": "a63a0284b5b0a63bb32b898b400b764f1982e0d984c3081ba2520cf271cdc91a",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "59dacfc5c87799c04d9dbe708549469cc2762c653311e5d4e0d044442226e4f4"
+  },
+  {
+    "sample_id": "DEV0010",
+    "path": "datasets/development_set/tensors/DEV0010.bin",
+    "sha256": "d428e5c8efc99fbf736d350684a3f527959b20de5bd055695c90e512315c85ce",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "6625977d29e08c3871893ac30ddcb9507bb394d05b5599f2580b23c5199de0b7"
+  },
+  {
+    "sample_id": "DEV0011",
+    "path": "datasets/development_set/tensors/DEV0011.bin",
+    "sha256": "5856788a6d4a222a729785d88808d25dcde3949608866a03e9fa16726b1e0493",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "454c267e5dddf91488996171ea7ec85ce76977be9bdd3981f11bc03a1a3408e8"
+  },
+  {
+    "sample_id": "DEV0012",
+    "path": "datasets/development_set/tensors/DEV0012.bin",
+    "sha256": "08e154071806353169cfc7e339c8327edf8e9ba449d54c1c339a0e48c0c592ee",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "58703c931f374c9966370d229322fc78b2259bddc1a2a7bd255973e0fdd31bd0"
+  },
+  {
+    "sample_id": "DEV0013",
+    "path": "datasets/development_set/tensors/DEV0013.bin",
+    "sha256": "ebb94808b559f226f516cc2b690da97b3852ddab040b933db1bfe716ccdfbadf",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "3e6a3f93cfbda2f367f77b0b03f20f919141f6b069ef474b7b127cbeb06b91eb"
+  },
+  {
+    "sample_id": "DEV0014",
+    "path": "datasets/development_set/tensors/DEV0014.bin",
+    "sha256": "d10b5872fa3f3fec57a379ec27ffc2e61b2d3f9f66f0adc734fb46b1b6500ada",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "24e25bc6eb0adc19bd5af4ea30db0d936ee2ad04be112956bd3f10bd37037773"
+  },
+  {
+    "sample_id": "DEV0015",
+    "path": "datasets/development_set/tensors/DEV0015.bin",
+    "sha256": "daffb6730c9fbfc4542595c2fea08f0485ee8b59f4818b08d9ff04b56bc29a50",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "cf5fb9ab1716a0a6c4c325e6f9b520a59bb98a7a8c9278879fbb2472cc427911"
+  },
+  {
+    "sample_id": "DEV0016",
+    "path": "datasets/development_set/tensors/DEV0016.bin",
+    "sha256": "e800ea0e15efe9396ec2d7a32995b4725cc9a0a2f262ef7bc2c33ed5634c842e",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "8659a66e5c34b328da39747a783861361080bcb0d74fafba28ca268b9da4a23c"
+  },
+  {
+    "sample_id": "DEV0017",
+    "path": "datasets/development_set/tensors/DEV0017.bin",
+    "sha256": "5344a86763fdf89c7722b5b98c051147ae748bd9a8be09d7cf1925323beb10dc",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "d8a20913359df2bbe7682d9b1cef06d5bd97f3fed77f7737434af9096ef0f09d"
+  },
+  {
+    "sample_id": "DEV0018",
+    "path": "datasets/development_set/tensors/DEV0018.bin",
+    "sha256": "aad02bab607c9ca619469ab35a0709962007380bc2fdd3c52371b1ed5cb31396",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "f2c6335d22f26e662abd4ad8a9c04283a79dc3027700f0f7316657296c6f2674"
+  },
+  {
+    "sample_id": "DEV0019",
+    "path": "datasets/development_set/tensors/DEV0019.bin",
+    "sha256": "f2afb468991517443783831388dffabed73fd8d13d95cb800306bfe94e1096d0",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "974600c6d0342d69bd1eaf486e6b5bbb0e26c5e80ead08f239ae4e236426c79d"
+  },
+  {
+    "sample_id": "DEV0020",
+    "path": "datasets/development_set/tensors/DEV0020.bin",
+    "sha256": "b8e9909c3a5e559ff3dc5ac289a7948d37c0ddf3a2eb70b83c292b3d5e067bb7",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "912f1255c5dc1c67174acb58d09dd7f33b13525bc5586bb03b4e29b4c2cfa465"
+  },
+  {
+    "sample_id": "DEV0021",
+    "path": "datasets/development_set/tensors/DEV0021.bin",
+    "sha256": "4734cb160f2a8b43a7aaad0859e13a415ce6a60a4c1663a74e2e28b78d10f1b0",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "829f50922781f58d110999e00b20f084f117eea8760823dd29145ab4fab38376"
+  },
+  {
+    "sample_id": "DEV0022",
+    "path": "datasets/development_set/tensors/DEV0022.bin",
+    "sha256": "69ebc71d636dea1b74b68cd671e84d7e306df6b62b6f5da98f50621d97dca117",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "dfba02672cf2f4c888a6c5a9438a74d652c26ca3aac1d9b077ff5eaff5fad074"
+  },
+  {
+    "sample_id": "DEV0023",
+    "path": "datasets/development_set/tensors/DEV0023.bin",
+    "sha256": "1a77413d6310aac32f228da3ecb9287371be073953233a053065fad5fd92a563",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "0b81edd4c769f915f1776e3d2af8c471d4df1da3b7963a3617f528791b3fa5b0"
+  },
+  {
+    "sample_id": "DEV0024",
+    "path": "datasets/development_set/tensors/DEV0024.bin",
+    "sha256": "77838599eb22e5576b0c2fede31c662b8abe7b1a66f6d6c8632608940f8db2f6",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "acf54f66d2159587f5675d2d93f79bfa67eb9822c3703c602bc4dd32a5365e98"
+  },
+  {
+    "sample_id": "DEV0025",
+    "path": "datasets/development_set/tensors/DEV0025.bin",
+    "sha256": "1e23970afcc37e8e32ab79eb52d503a47698f9fb28fdc7b324079c39b3f16234",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "c45def829128a3e491e62eb2d4385fda95709d212c11aaed8b49ba0751e6b0e8"
+  },
+  {
+    "sample_id": "DEV0026",
+    "path": "datasets/development_set/tensors/DEV0026.bin",
+    "sha256": "f23b1c6c1f39608c53b6ad08a1ec2396efb5f1d1d886a08f27dc36ee9ac98dfc",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "a60c5153664374e21b77d7ec6a7a32d393d0ebbdb8af7605b94115d0b2904e3f"
+  },
+  {
+    "sample_id": "DEV0027",
+    "path": "datasets/development_set/tensors/DEV0027.bin",
+    "sha256": "82ecea5dae5075cd5f6d68808d581a842a46f8a15cd2cd479f5d62fd3556ce01",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "f58611190b88233bc84d58cd0f1994985cc656c3d59fe49b3f4b46b81ee85aa0"
+  },
+  {
+    "sample_id": "DEV0028",
+    "path": "datasets/development_set/tensors/DEV0028.bin",
+    "sha256": "5c422a4d01ad0fd627612af8f41f56d00f17b34d2215524b2e96ca71e4229e1e",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "8496afb27d65af5ee325d98b147b080ca45affc252d35efbecc36ae89049cb7f"
+  },
+  {
+    "sample_id": "DEV0029",
+    "path": "datasets/development_set/tensors/DEV0029.bin",
+    "sha256": "4dcdfb6225c736e5927f99b15c06627c42fc8c960596f24b5b74d6292c039b89",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "86bbcba68fe1177d67daaf748b29d73aa707c1f3ab4c5dda3f2256e5b9e01ae1"
+  },
+  {
+    "sample_id": "DEV0030",
+    "path": "datasets/development_set/tensors/DEV0030.bin",
+    "sha256": "5ce1ea308dd4410d7cb33e21a0daebfc40324549175d199f95856d0c5a71c367",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "d471e8f70da839a6abbf7976615d9acbc3016f3bdc5d2859a8582b34f392804d"
+  },
+  {
+    "sample_id": "DEV0031",
+    "path": "datasets/development_set/tensors/DEV0031.bin",
+    "sha256": "b6002840f3d08873b7ee2694f24137a19684a8a348864ae91738d9b9c9c4384f",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "c17b7733a9184c0b716c7eb08d456414dc1cad2fbc1b1ccf0cf7d54624bbbafb"
+  },
+  {
+    "sample_id": "DEV0032",
+    "path": "datasets/development_set/tensors/DEV0032.bin",
+    "sha256": "1a3273c5287c399e9edfd4c12dcab545abd245d9483235971ff20a37ea97fc34",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "4fe7b4ae3c92f43b2cd147c74fc13cd6c5f449dfba5c6ec9984275cbc11cdd6e"
+  },
+  {
+    "sample_id": "DEV0033",
+    "path": "datasets/development_set/tensors/DEV0033.bin",
+    "sha256": "96a40200b6006ed1a36834ea9a0628ee78e8c228ac0a73b1d7039a7524ac697a",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "9ca57de0ae7f0bb2f4cef0fd75a39f7a2b4d312a12b2da8e32c7a3a8c3545fc3"
+  },
+  {
+    "sample_id": "DEV0034",
+    "path": "datasets/development_set/tensors/DEV0034.bin",
+    "sha256": "0ae25e3170deeb163d8bf42e07a363c8333f62d077b824ce0f9a590683eb75e8",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "6909dce9aece103a298494c1ce69d7ea3711e2daddfb2db418e8cbd5ffdc19e5"
+  },
+  {
+    "sample_id": "DEV0035",
+    "path": "datasets/development_set/tensors/DEV0035.bin",
+    "sha256": "7c09e958e9faeb8b51f6e8a61eff91da7f17b564abc159b0c77e31c96ed6415b",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "50a301f40bf0e731f1381d5a4a02d14cfe1cec9dcf28bd150faaf9804cb607e8"
+  },
+  {
+    "sample_id": "DEV0036",
+    "path": "datasets/development_set/tensors/DEV0036.bin",
+    "sha256": "5d62c8016f2adedc716e1da91e726a0f6f13dcccb006cb8cd4fbf8b61a64f5e5",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "43c0a3fd911e370548dd5816a1d2560e36ff8aedbc6ba3f727c9f607a2cfb5e3"
+  },
+  {
+    "sample_id": "DEV0037",
+    "path": "datasets/development_set/tensors/DEV0037.bin",
+    "sha256": "e377fb409f01e4deacab87d336903face066644b69285cf1c802b5a84927584e",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "5e9c6f7670a32a8f7a3601e57f0bbde75df7bc6acc1b3a334376b8c5c5b9ba3c"
+  },
+  {
+    "sample_id": "DEV0038",
+    "path": "datasets/development_set/tensors/DEV0038.bin",
+    "sha256": "b7b28b4813ca053fcac105ee2892964bcc12d717e4bcd883556def49968ef10d",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "cdbba1ef3d4f4e04f99bb96c43e0828daf581498e84baf8ff0c6ece1536fd11b"
+  },
+  {
+    "sample_id": "DEV0039",
+    "path": "datasets/development_set/tensors/DEV0039.bin",
+    "sha256": "68e63c591e5a609bcdc25b1a8542622e3feda1c143d8d3d2c8b26c819e3d0d55",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "98b65f515a54f9ab585e881df76f08e0267eccb0d05caf6b1d39d014b601f3b1"
+  },
+  {
+    "sample_id": "DEV0040",
+    "path": "datasets/development_set/tensors/DEV0040.bin",
+    "sha256": "ddd6614852efd7a55d55ba60fd42eb9e95b3114ab01bfa37f923235c55461716",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "b1131dd4acc8c4415c97b5a781a65b897dc97db423208b6804bac11ddbf3c1d6"
+  },
+  {
+    "sample_id": "DEV0041",
+    "path": "datasets/development_set/tensors/DEV0041.bin",
+    "sha256": "1e5fe7ef2f1c0b0eb65df826d82bc7b427eaec3db5cbc14f22d92d9f47cafd77",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "706affd23fcd8f241129249058699a19c173f6c112054de4a81737e1e2906187"
+  },
+  {
+    "sample_id": "DEV0042",
+    "path": "datasets/development_set/tensors/DEV0042.bin",
+    "sha256": "d08867e4c3e265c5e85f5973739e1b2e668c171b5f614553da1ea57be569e150",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "fb6fdec7a11baaec4078bf4b36e8a3f38fb2f4a420b30a4ed49ff045446f9e3c"
+  },
+  {
+    "sample_id": "DEV0043",
+    "path": "datasets/development_set/tensors/DEV0043.bin",
+    "sha256": "703fc47ae093dd897ef5f7ab9ae726b0c38a85d8bac5a4c332eb5100212463ba",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "544bf748428f3d65c882edd03cef0ade1d33e068969a574c2f6004faefea3a51"
+  },
+  {
+    "sample_id": "DEV0044",
+    "path": "datasets/development_set/tensors/DEV0044.bin",
+    "sha256": "8c426cbb31a22dc6b2d191bc94b185ff26dc8ce1b75dd659c29960f9b547dd5a",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "0c9e8187712cd262238e83e6748eca42a0a6b16dd39b2a43d0f6c1d33d3b1def"
+  },
+  {
+    "sample_id": "DEV0045",
+    "path": "datasets/development_set/tensors/DEV0045.bin",
+    "sha256": "b6625d49945d2e6d40b67b73528de33b00db50820d641faef2e9a064e95ea402",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "811281b37f5ba257e0ff35f996d7c78aaf025add576954a9dca32e7e58a8e794"
+  },
+  {
+    "sample_id": "DEV0046",
+    "path": "datasets/development_set/tensors/DEV0046.bin",
+    "sha256": "3ad211350fef3d582f68a56166d30cfa20831940a3f48b080accc66fed474cbd",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32",
+    "source_sha256": "87eeeb7706248242cc30908e201ce382f46eaeec4f10972d0b709bb8a45001df"
+  }
+]

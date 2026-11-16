@@ -1,0 +1,243 @@
+{
+  "counts": {
+    "calibration": 285,
+    "development": 46
+  },
+  "preprocess_max_abs": 0.0,
+  "onnx_equivalence": [
+    {
+      "sample_id": "DEV0001",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0002",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0003",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0004",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0005",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0006",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0007",
+      "detections": 2,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0008",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0009",
+      "detections": 2,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0010",
+      "detections": 2,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0011",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0012",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0013",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0014",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0015",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0016",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0017",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0018",
+      "detections": 2,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0019",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0020",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0021",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0022",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0023",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0024",
+      "detections": 0,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0025",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0026",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0027",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0028",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0029",
+      "detections": 2,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0030",
+      "detections": 2,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0031",
+      "detections": 2,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0032",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0033",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0034",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0035",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0036",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0037",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0038",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0039",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0040",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0041",
+      "detections": 2,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0042",
+      "detections": 2,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0043",
+      "detections": 2,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0044",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0045",
+      "detections": 1,
+      "max_abs": 0.0
+    },
+    {
+      "sample_id": "DEV0046",
+      "detections": 1,
+      "max_abs": 0.0
+    }
+  ],
+  "reference_sha256": "90cb4d13fd5fb2c5fbf394a8feef9bd4404e874831f863db0277ba6f04eabfc8",
+  "validation_used": false,
+  "onnxruntime_version": "1.19.2",
+  "opencv_version": "4.13.0"
+}

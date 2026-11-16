@@ -93,6 +93,12 @@ def main():
     assert len(shape) == 4 and all(isinstance(n, int) and n > 0 for n in shape[1:])
     smoke = session.run(None, {inputs[0]['name']: np.zeros([1] + shape[1:], dtype=np.float32)})
     assert all(np.isfinite(v).all() for v in smoke)
+    reference_path = ROOT / 'configs/rtmdet_hand_reference.json'
+    reference_state = 'not_frozen'
+    if reference_path.exists():
+        reference = json.loads(reference_path.read_text())
+        assert reference['source_sha256'] == sha256(model)
+        reference_state = 'verified_historical_ort_contract; configs/rtmdet_hand_reference.json'
     save_json(ROOT / 'models/manifest.json', {
         'path': 'models/rtmdet_hand.onnx', 'sha256': sha256(model), 'size_bytes': model.stat().st_size,
         'source_path': str(model.relative_to(ROOT.parent)), 'original_source_path': expected['original_source_path'],
@@ -100,7 +106,7 @@ def main():
         'opsets': [{'domain': o.domain, 'version': o.version} for o in graph.opset_import],
         'smoke_test': {'provider': 'CPUExecutionProvider', 'input': 'zeros, batch=1',
                        'output_shapes': [list(v.shape) for v in smoke], 'all_finite': True},
-        'preprocessing_contract': 'not_frozen'})
+        'preprocessing_contract': reference_state})
     save_json(ROOT / 'datasets/split.json', {'source_split': str(split_path.relative_to(ROOT.parent)),
         'source_split_sha256': sha256(split_path), 'unit': 'raw_image',
         'policy': '沿用既有原图采集组划分，保留零检测图；不使用RTMPose手框或手部张量作为检测输入。',

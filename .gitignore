@@ -241,3 +241,17 @@ tensorrt-rtmdet-hand/datasets/*_set/images/
 !tensorrt-rtmdet-hand/datasets/*_set/image_order.txt
 !tensorrt-rtmdet-hand/models/
 !tensorrt-rtmdet-hand/datasets/
+# RTMDet参考张量、派生图、engine和原始验证输出本地保存。
+tensorrt-rtmdet-hand/datasets/*_set/tensors/
+tensorrt-rtmdet-hand/validation/
+tensorrt-rtmdet-hand/engines/
+!tensorrt-rtmdet-hand/configs/
+!tensorrt-rtmdet-hand/configs/rtmdet_hand_reference.json
+!tensorrt-rtmdet-hand/benchmarks/
+!tensorrt-rtmdet-hand/benchmarks/h0-reference.json
+!tensorrt-rtmdet-hand/benchmarks/h1-h2-consistency.json
+!tensorrt-rtmdet-hand/benchmarks/layer-precision.json
+!tensorrt-rtmdet-hand/datasets/*_set/tensor_manifest.json
+# 与原始模型哈希对应的官方SDK元数据证据。
+!tensorrt-rtmdet-hand/models/reference_provenance/
+!tensorrt-rtmdet-hand/models/reference_provenance/*.json

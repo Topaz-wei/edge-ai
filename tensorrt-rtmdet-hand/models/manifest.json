@@ -58,5 +58,5 @@
     ],
     "all_finite": true
   },
-  "preprocessing_contract": "not_frozen"
+  "preprocessing_contract": "verified_historical_ort_contract; configs/rtmdet_hand_reference.json"
 }

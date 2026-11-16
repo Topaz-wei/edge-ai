@@ -1,0 +1,77 @@
+{
+  "status": "verified_historical_ort_contract",
+  "official_training_contract_verified": false,
+  "source_sha256": "568d3ea97a5b142488366b67e036b6a5cb0a1fef9087a710cb8e66b6979fbac2",
+  "derived_sha256": "1d067e6e9a3155ae7d0aea48be22fd8c0d784f839024922ff4c6fe3190f87461",
+  "input": {
+    "name": "input",
+    "shape": [
+      1,
+      3,
+      320,
+      320
+    ],
+    "dtype": "float32"
+  },
+  "pre_nms_outputs": {
+    "1442": [
+      1,
+      2100,
+      4
+    ],
+    "1415": [
+      1,
+      2100,
+      1
+    ]
+  },
+  "preprocessing": {
+    "color": "BGR",
+    "mean": [
+      103.53,
+      116.28,
+      123.675
+    ],
+    "std": [
+      57.375,
+      57.12,
+      58.395
+    ],
+    "divide_255": false,
+    "resize": "floor(width*r),floor(height*r); INTER_LINEAR",
+    "padding": "right/bottom,114 before normalization",
+    "ratio": "min(320/H,320/W)"
+  },
+  "postprocessing": {
+    "classes": 1,
+    "box_format": "xyxy in resized pixels",
+    "nms_score_threshold": 0.05,
+    "nms_iou_threshold": 0.6,
+    "max_output_per_class": 200,
+    "keep_top_k": 100,
+    "pre_top_k": 2100,
+    "business_threshold": 0.3,
+    "threshold_operator": ">",
+    "restore": "xyxy/r, no clipping",
+    "tie_policy": "stable ascending anchor index; original ONNX tie ordering may differ"
+  },
+  "rtmlib_source_sha256": "046a2ab5bb94849fa989126d3a9bfa14fd9afeb7b019528d842b9f13a2e79653",
+  "implementation_sha256": "a0a4edcb8625246f170692b2d1775845397a79eb63161c6c5240587fcc638302",
+  "workspace_bytes": 2147483648,
+  "tf32": false,
+  "gates": {
+    "fp32": {
+      "missing": 0,
+      "extra": 0,
+      "min_iou": 0.999,
+      "max_score_delta": 0.0001
+    },
+    "fp16": {
+      "missing": 0,
+      "extra": 0,
+      "min_iou": 0.95,
+      "max_score_delta": 0.02,
+      "max_center_normalized": 0.01
+    }
+  }
+}
