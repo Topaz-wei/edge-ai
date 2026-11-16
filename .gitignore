@@ -255,3 +255,6 @@ tensorrt-rtmdet-hand/engines/
 # 与原始模型哈希对应的官方SDK元数据证据。
 !tensorrt-rtmdet-hand/models/reference_provenance/
 !tensorrt-rtmdet-hand/models/reference_provenance/*.json
+# RTMDet H3策略与摘要可追溯；cache/raw输出仍由validation忽略规则覆盖。
+!tensorrt-rtmdet-hand/configs/rtmdet_hand_int8.json
+!tensorrt-rtmdet-hand/benchmarks/h3-int8.json

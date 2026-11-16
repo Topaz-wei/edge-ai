@@ -9,3 +9,11 @@ target_link_libraries(rtmdet_offline PRIVATE rtmdet_reference edge_trt_builder e
 add_executable(rtmdet_reference_test tests/test_reference.cpp)
 target_link_libraries(rtmdet_reference_test PRIVATE rtmdet_reference)
 add_test(NAME rtmdet_reference COMMAND rtmdet_reference_test)
+
+# INT8专用入口不改变原离线验证可执行文件，缓存与数据策略留在本模块。
+find_package(OpenSSL REQUIRED COMPONENTS Crypto)
+add_library(rtmdet_calibrator STATIC src/calibrator.cpp)
+target_include_directories(rtmdet_calibrator PUBLIC include ${OpenCV_INCLUDE_DIRS})
+target_link_libraries(rtmdet_calibrator PUBLIC edge_trt_builder edge_trt_runtime ${OpenCV_LIBS} OpenSSL::Crypto)
+add_executable(rtmdet_int8 apps/build_int8.cpp)
+target_link_libraries(rtmdet_int8 PRIVATE rtmdet_calibrator)
