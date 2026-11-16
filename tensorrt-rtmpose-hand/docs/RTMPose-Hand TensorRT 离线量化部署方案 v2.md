@@ -6,6 +6,8 @@
 
 2026-11-11 更新：用户认可 FP16 与 INT8（FP16 fallback）在已展示开发样本上的视觉效果。此前数值门槛未通过的结论保留，最终 validation 尚未完成；详见[人工评审记录](fp16-keypoint-visual-review.md)。
 
+2026-11-13 阶段调整：FP16与INT8（FP16 fallback）作为人工视觉认可的候选继续推进，数值失败记录保留。严格最终validation延后至完整视频流水线接入后；RTMDet从仅ORT离线工具升级为独立TensorRT部署模块，见[v3完整流水线规划](../../tensorrt-rtmdet-hand/docs/pipeline-v3.md)。下文“本阶段不部署RTMDet”保留为v2历史范围。
+
 | 阶段 | 当前状态 | 已有证据与剩余工作 |
 | --- | --- | --- |
 | Stage 1 环境与模型核验 | 本阶段所需模型与实际推理环境已核验 | 两个原始 ONNX 已导入，SHA-256 与来源一致；已有 ONNX 检查和 ORT batch=1 零输入实跑记录。Python/ORT/rtmlib 版本及源码哈希已记录；头文件中可找到所需具名 API。ORT 动态 batch 1/2/3/4 与 reference 契约已核验；实际 TensorRT 8.5.2 链接与 TRT FP32 batch 1/2/3/4 实跑已验证 |
@@ -14,7 +16,7 @@
 | Stage 4 Runtime vNext | 本次单输入、多输出范围完成 | 动态 shape、具名输出、profile 切换、持久 MAX 缓冲已实现；旧单输出 API、YOLO/ResNet 和静态 Graph 回归通过。多输入和非 FP32 I/O 仍明确不支持 |
 | Stage 5 TRT FP32 / FP16 | FP32 基线通过；FP16 数值门槛未通过，2026-11-11 人工可视化认可；已完成两轮激活诊断 | TF32 关闭，profile 1/2/4；55 个开发样本的 NPY 与 C++ 原图两条路径通过 ORT 对照，包含 batch 1/2/3/4 和超 MAX 分块；详见 [FP32 实测报告](trt-fp32-baseline.md)与[FP16 激活诊断](fp16-activation-analysis.md) |
 | Stage 6 INT8 PTQ | 首轮及 FP16 fallback 开发集验证完成，数值门槛未通过；FP16 fallback 版于2026-11-11获人工可视化认可 | 352 个校准张量全部消费，cache/engine/inspector 已保存；55 个开发样本双路径与 batch 1/2/3/4/6 验证完成；INT8 ON、FP16/TF32 OFF、2 GiB，见[首轮报告](trt-int8-baseline.md)与[FP16 fallback 报告](int8-fp16-fallback.md) |
-| Stage 7 最终验证 | 未开始 | validation 的 258 张原图已导入并隔离，尚未生成手框及参考输出；GT 增强项尚未实施 |
+| Stage 7 最终验证 | 延后至完整视频流水线接入后 | validation 的 258 张原图已导入并隔离，尚未生成手框及参考输出；GT 增强项尚未实施 |
 | Stage 8 Benchmark | 开发阶段FP32/FP16性能对照完成，最终验收待定 | 同公共C++ builder、2 GiB的三轮对照已完成，见[性能报告](cpp-2g-performance.md)；FP16数值门槛未通过、人工视觉认可；该性能结果不代表最终部署验收 |
 
 当前资产入口：

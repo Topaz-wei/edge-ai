@@ -1,0 +1,33 @@
+{
+  "verified_date": "2026-11-16",
+  "archive_url": "https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmdet_nano_8xb32-300e_hand-267f9c8f.zip",
+  "archive_sha256": "9c0370a43c02b2fe42b4382aba7383d97cfa3ed35623b655cac4f0c25cfde402",
+  "archive_member": "20230831/rtmdet_onnx/rtmdet_nano_8xb32-300e_hand-267f9c8f/end2end.onnx",
+  "official_onnx_sha256": "568d3ea97a5b142488366b67e036b6a5cb0a1fef9087a710cb8e66b6979fbac2",
+  "local_onnx_sha256": "568d3ea97a5b142488366b67e036b6a5cb0a1fef9087a710cb8e66b6979fbac2",
+  "exact_model_match": true,
+  "official_normalize": {
+    "type": "Normalize",
+    "to_rgb": false,
+    "mean": [
+      103.53,
+      116.28,
+      123.675
+    ],
+    "std": [
+      57.375,
+      57.12,
+      58.395
+    ]
+  },
+  "verified_color_order": "BGR",
+  "reference_sha256": "90cb4d13fd5fb2c5fbf394a8feef9bd4404e874831f863db0277ba6f04eabfc8",
+  "reference_unchanged": true,
+  "training_config_independently_verified": false,
+  "scope": "Exact official SDK model and Normalize metadata. Does not assert full SDK resize/postprocess bitwise equivalence.",
+  "files_sha256": {
+    "pipeline.json": "1cfed7b50641301f5b92da0629c263306c5d99818cb58b240923f7d4aa7e6060",
+    "deploy.json": "245495bae917740d2dd3f252d3c784c5325b6645b917a7a265156c12d251f15a",
+    "detail.json": "ddbc7e74ef16c49f3cf8dc0fac5ad643ae9d6c881016b5e0b2a5c7a5bacc5656"
+  }
+}

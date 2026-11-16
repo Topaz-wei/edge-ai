@@ -1,8 +1,9 @@
 <!-- 本文说明 RTMDet-Hand 初始资产来源、原图划分与尚未完成的参考契约。 -->
 # RTMDet-Hand
 
-本模块准备手部检测模型的部署与量化资产。当前已完成模型导入、原图分组和完整性检查；
-尚未冻结检测模型预后处理，未生成校准张量、calibration cache 或 TensorRT engine。
+本模块用于手部检测模型的部署与量化。模型与原图已准备，H0历史ORT行为契约已核验，
+285个校准输入和46个开发输入已生成。H1/H2已使用公共C++ Builder构建FP32/FP16，46张开发图均通过检测一致性门槛，
+详见[实施与验证说明](docs/h0-h2-deployment.md)；INT8和最终validation尚未执行。
 
 ## 模型
 
@@ -15,7 +16,8 @@
 ```
 
 SHA-256：`568d3ea97a5b142488366b67e036b6a5cb0a1fef9087a710cb8e66b6979fbac2`。
-上游官方模型身份尚未核验，不将 RTMPose 的官方来源证明套用于此模型。
+2026-11-16已通过官方SDK包内ONNX的完全相同哈希确认模型身份及BGR颜色契约，
+见[官方颜色核验](docs/official-color-verification.md)。初始模型清单和冻结reference的旧状态保留作历史记录。
 
 | Tensor | 数据类型 | ONNX 声明形状 |
 | --- | --- | --- |
@@ -24,9 +26,10 @@ SHA-256：`568d3ea97a5b142488366b67e036b6a5cb0a1fef9087a710cb8e66b6979fbac2`。
 | labels | INT64 | `[1,num_detections]` |
 
 ONNX checker 与 ORT CPU batch=1 零输入推理已通过，输出均有限。
-这只证明模型可执行，不代表真实图像预处理正确。输出第二维是符号维，
-后续需核验 TensorRT 的实际输出维度与 INT64 labels；当前公共 runtime 的
-FP32 I/O 边界不能直接当作已支持本模型。完整记录见 [模型清单](models/manifest.json)。
+首次零输入检查只证明可执行。H0进一步完成331张预处理一致性和46张真实开发图的ORT对照。
+原件仍有符号输出维与INT64 labels；本次以预NMS派生图加模型专用C++ NMS部署，
+没有扩大公共runtime I/O边界。原始资产记录见[模型清单](models/manifest.json)，
+当前行为契约见[reference config](configs/rtmdet_hand_reference.json)。
 
 ## 数据集
 
@@ -73,8 +76,13 @@ validation本轮只做导入/完整性检查，未运行模型或据其调参。
 脚本核对导入哈希、集合隔离与图片解码；已有链接必须指向预期来源，否则拒绝覆盖。
 重复运行会重建清单和检查报告，不修改来源文件。
 
-## 下一步
+## 阶段入口
 
-核验并冻结 RTMDet 专用 resize/padding、颜色顺序、归一化、输出解码与筛选规则，
-建立真实图像 ORT reference，随后从285张校准原图生成正式输入张量。
-RTMPose 的RGB/256×256/affine规则不能直接套用到RTMDet。
+[H0/H1/H2实施与验证说明](docs/h0-h2-deployment.md)列出契约、构建命令、检测框匹配与验收口径。
+[完整流水线v3规划](docs/pipeline-v3.md)记录H3到H6范围与RTMPose阶段性收口。
+本次冻结BGR/320×320/右下padding的历史路径，不能套用RTMPose的RGB/256×256/affine。
+
+准备脚本 `prepare_assets.py` 仅重建原图资产清单；生成输入使用 `freeze_reference.py`。
+生成的tensors目录为FP32 NCHW原始二进制，按tensor_manifest.json读取，不是NPY。
+
+[打开ORT / TRT FP32 / TRT FP16开发集对照页](validation/h1-h2/review/index.html)。
