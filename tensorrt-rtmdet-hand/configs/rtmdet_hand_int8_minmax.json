@@ -1,0 +1,28 @@
+{
+  "precision": "int8",
+  "fp16_fallback": true,
+  "tf32": false,
+  "workspace_mib": 2048,
+  "calibration_algorithm": "IInt8MinMaxCalibrator",
+  "calibration_shape": [
+    1,
+    3,
+    320,
+    320
+  ],
+  "inference_shape": [
+    1,
+    3,
+    320,
+    320
+  ],
+  "calibration_count": 285,
+  "cache_policy": "fresh_only_no_reuse",
+  "gate": {
+    "missing": 0,
+    "extra": 0,
+    "min_iou": 0.95,
+    "max_score_delta": 0.02,
+    "max_center_normalized": 0.01
+  }
+}

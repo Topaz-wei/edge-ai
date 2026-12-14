@@ -21,3 +21,7 @@ target_link_libraries(rtmdet_int8 PRIVATE rtmdet_calibrator)
 # 中间Activation诊断入口，正式构建和验证入口保持不变。
 add_executable(rtmdet_probe apps/activation_probe.cpp)
 target_link_libraries(rtmdet_probe PRIVATE rtmdet_calibrator)
+
+# MinMax 对照入口复用校准数据供给，不覆盖历史 Entropy 可执行文件。
+add_executable(rtmdet_minmax apps/build_minmax.cpp)
+target_link_libraries(rtmdet_minmax PRIVATE rtmdet_calibrator)
