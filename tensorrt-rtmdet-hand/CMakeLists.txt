@@ -17,3 +17,7 @@ target_include_directories(rtmdet_calibrator PUBLIC include ${OpenCV_INCLUDE_DIR
 target_link_libraries(rtmdet_calibrator PUBLIC edge_trt_builder edge_trt_runtime ${OpenCV_LIBS} OpenSSL::Crypto)
 add_executable(rtmdet_int8 apps/build_int8.cpp)
 target_link_libraries(rtmdet_int8 PRIVATE rtmdet_calibrator)
+
+# 中间Activation诊断入口，正式构建和验证入口保持不变。
+add_executable(rtmdet_probe apps/activation_probe.cpp)
+target_link_libraries(rtmdet_probe PRIVATE rtmdet_calibrator)
