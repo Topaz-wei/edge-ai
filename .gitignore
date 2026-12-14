@@ -258,3 +258,17 @@ tensorrt-rtmdet-hand/engines/
 # RTMDet H3策略与摘要可追溯；cache/raw输出仍由validation忽略规则覆盖。
 !tensorrt-rtmdet-hand/configs/rtmdet_hand_int8.json
 !tensorrt-rtmdet-hand/benchmarks/h3-int8.json
+!tensorrt-rtmdet-hand/benchmarks/h3-branch-analysis.json
+!tensorrt-rtmdet-hand/benchmarks/h3-activation.json
+
+# RTMDet前端计算图只读核验记录。
+!tensorrt-rtmdet-hand/docs/h3-stem-stage1-graph.json
+!tensorrt-rtmdet-hand/benchmarks/h3-single-probes.json
+!tensorrt-rtmdet-hand/benchmarks/h3-range.json
+!tensorrt-rtmdet-hand/benchmarks/h3-scale-study.json
+!tensorrt-rtmdet-hand/benchmarks/h3-minmax.json
+!tensorrt-rtmdet-hand/configs/rtmdet_hand_int8_minmax.json
+# 全网络范围审计的中间数组与图由本地实验目录保存。
+tensorrt-rtmdet-hand/experiments/
+!tensorrt-rtmdet-hand/benchmarks/h3-network-range-audit.json
+!tensorrt-rtmdet-hand/benchmarks/h3-range-intervention.json
