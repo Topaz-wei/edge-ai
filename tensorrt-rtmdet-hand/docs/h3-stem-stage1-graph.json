@@ -1,0 +1,1282 @@
+{
+  "source_onnx_sha256": "1d067e6e9a3155ae7d0aea48be22fd8c0d784f839024922ff4c6fe3190f87461",
+  "scope": "input -> 752; read-only extraction, no diagnostic model or engine built",
+  "node_count": 42,
+  "nodes": [
+    {
+      "node": "Conv_0",
+      "op": "Conv",
+      "inputs": [
+        "input",
+        "1522",
+        "1523"
+      ],
+      "outputs": [
+        {
+          "name": "1521",
+          "shape": [
+            1,
+            8,
+            160,
+            160
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 1,
+        "kernel_shape": [
+          3,
+          3
+        ],
+        "pads": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "strides": [
+          2,
+          2
+        ]
+      },
+      "weight_shapes": {
+        "1522": [
+          8,
+          3,
+          3,
+          3
+        ],
+        "1523": [
+          8
+        ]
+      }
+    },
+    {
+      "node": "Sigmoid_1",
+      "op": "Sigmoid",
+      "inputs": [
+        "1521"
+      ],
+      "outputs": [
+        {
+          "name": "701",
+          "shape": [
+            1,
+            8,
+            160,
+            160
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_2",
+      "op": "Mul",
+      "inputs": [
+        "1521",
+        "701"
+      ],
+      "outputs": [
+        {
+          "name": "702",
+          "shape": [
+            1,
+            8,
+            160,
+            160
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Conv_3",
+      "op": "Conv",
+      "inputs": [
+        "702",
+        "1525",
+        "1526"
+      ],
+      "outputs": [
+        {
+          "name": "1524",
+          "shape": [
+            1,
+            8,
+            160,
+            160
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 1,
+        "kernel_shape": [
+          3,
+          3
+        ],
+        "pads": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "weight_shapes": {
+        "1525": [
+          8,
+          8,
+          3,
+          3
+        ],
+        "1526": [
+          8
+        ]
+      }
+    },
+    {
+      "node": "Sigmoid_4",
+      "op": "Sigmoid",
+      "inputs": [
+        "1524"
+      ],
+      "outputs": [
+        {
+          "name": "705",
+          "shape": [
+            1,
+            8,
+            160,
+            160
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_5",
+      "op": "Mul",
+      "inputs": [
+        "1524",
+        "705"
+      ],
+      "outputs": [
+        {
+          "name": "706",
+          "shape": [
+            1,
+            8,
+            160,
+            160
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Conv_6",
+      "op": "Conv",
+      "inputs": [
+        "706",
+        "1528",
+        "1529"
+      ],
+      "outputs": [
+        {
+          "name": "1527",
+          "shape": [
+            1,
+            16,
+            160,
+            160
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 1,
+        "kernel_shape": [
+          3,
+          3
+        ],
+        "pads": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "weight_shapes": {
+        "1528": [
+          16,
+          8,
+          3,
+          3
+        ],
+        "1529": [
+          16
+        ]
+      }
+    },
+    {
+      "node": "Sigmoid_7",
+      "op": "Sigmoid",
+      "inputs": [
+        "1527"
+      ],
+      "outputs": [
+        {
+          "name": "709",
+          "shape": [
+            1,
+            16,
+            160,
+            160
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_8",
+      "op": "Mul",
+      "inputs": [
+        "1527",
+        "709"
+      ],
+      "outputs": [
+        {
+          "name": "710",
+          "shape": [
+            1,
+            16,
+            160,
+            160
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Conv_9",
+      "op": "Conv",
+      "inputs": [
+        "710",
+        "1531",
+        "1532"
+      ],
+      "outputs": [
+        {
+          "name": "1530",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 16,
+        "kernel_shape": [
+          3,
+          3
+        ],
+        "pads": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "strides": [
+          2,
+          2
+        ]
+      },
+      "weight_shapes": {
+        "1531": [
+          16,
+          1,
+          3,
+          3
+        ],
+        "1532": [
+          16
+        ]
+      }
+    },
+    {
+      "node": "Sigmoid_10",
+      "op": "Sigmoid",
+      "inputs": [
+        "1530"
+      ],
+      "outputs": [
+        {
+          "name": "713",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_11",
+      "op": "Mul",
+      "inputs": [
+        "1530",
+        "713"
+      ],
+      "outputs": [
+        {
+          "name": "714",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Conv_12",
+      "op": "Conv",
+      "inputs": [
+        "714",
+        "1534",
+        "1535"
+      ],
+      "outputs": [
+        {
+          "name": "1533",
+          "shape": [
+            1,
+            32,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 1,
+        "kernel_shape": [
+          1,
+          1
+        ],
+        "pads": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "weight_shapes": {
+        "1534": [
+          32,
+          16,
+          1,
+          1
+        ],
+        "1535": [
+          32
+        ]
+      }
+    },
+    {
+      "node": "Sigmoid_13",
+      "op": "Sigmoid",
+      "inputs": [
+        "1533"
+      ],
+      "outputs": [
+        {
+          "name": "717",
+          "shape": [
+            1,
+            32,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_14",
+      "op": "Mul",
+      "inputs": [
+        "1533",
+        "717"
+      ],
+      "outputs": [
+        {
+          "name": "718",
+          "shape": [
+            1,
+            32,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Conv_15",
+      "op": "Conv",
+      "inputs": [
+        "718",
+        "1537",
+        "1538"
+      ],
+      "outputs": [
+        {
+          "name": "1536",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 1,
+        "kernel_shape": [
+          1,
+          1
+        ],
+        "pads": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "weight_shapes": {
+        "1537": [
+          16,
+          32,
+          1,
+          1
+        ],
+        "1538": [
+          16
+        ]
+      }
+    },
+    {
+      "node": "Sigmoid_16",
+      "op": "Sigmoid",
+      "inputs": [
+        "1536"
+      ],
+      "outputs": [
+        {
+          "name": "721",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_17",
+      "op": "Mul",
+      "inputs": [
+        "1536",
+        "721"
+      ],
+      "outputs": [
+        {
+          "name": "722",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Conv_18",
+      "op": "Conv",
+      "inputs": [
+        "718",
+        "1540",
+        "1541"
+      ],
+      "outputs": [
+        {
+          "name": "1539",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 1,
+        "kernel_shape": [
+          1,
+          1
+        ],
+        "pads": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "weight_shapes": {
+        "1540": [
+          16,
+          32,
+          1,
+          1
+        ],
+        "1541": [
+          16
+        ]
+      }
+    },
+    {
+      "node": "Sigmoid_19",
+      "op": "Sigmoid",
+      "inputs": [
+        "1539"
+      ],
+      "outputs": [
+        {
+          "name": "725",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_20",
+      "op": "Mul",
+      "inputs": [
+        "1539",
+        "725"
+      ],
+      "outputs": [
+        {
+          "name": "726",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Conv_21",
+      "op": "Conv",
+      "inputs": [
+        "726",
+        "1543",
+        "1544"
+      ],
+      "outputs": [
+        {
+          "name": "1542",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 16,
+        "kernel_shape": [
+          3,
+          3
+        ],
+        "pads": [
+          1,
+          1,
+          1,
+          1
+        ],
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "weight_shapes": {
+        "1543": [
+          16,
+          1,
+          3,
+          3
+        ],
+        "1544": [
+          16
+        ]
+      }
+    },
+    {
+      "node": "Sigmoid_22",
+      "op": "Sigmoid",
+      "inputs": [
+        "1542"
+      ],
+      "outputs": [
+        {
+          "name": "729",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_23",
+      "op": "Mul",
+      "inputs": [
+        "1542",
+        "729"
+      ],
+      "outputs": [
+        {
+          "name": "730",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Conv_24",
+      "op": "Conv",
+      "inputs": [
+        "730",
+        "1546",
+        "1547"
+      ],
+      "outputs": [
+        {
+          "name": "1545",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 1,
+        "kernel_shape": [
+          1,
+          1
+        ],
+        "pads": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "weight_shapes": {
+        "1546": [
+          16,
+          16,
+          1,
+          1
+        ],
+        "1547": [
+          16
+        ]
+      }
+    },
+    {
+      "node": "Sigmoid_25",
+      "op": "Sigmoid",
+      "inputs": [
+        "1545"
+      ],
+      "outputs": [
+        {
+          "name": "733",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_26",
+      "op": "Mul",
+      "inputs": [
+        "1545",
+        "733"
+      ],
+      "outputs": [
+        {
+          "name": "734",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Conv_27",
+      "op": "Conv",
+      "inputs": [
+        "734",
+        "1549",
+        "1550"
+      ],
+      "outputs": [
+        {
+          "name": "1548",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 16,
+        "kernel_shape": [
+          5,
+          5
+        ],
+        "pads": [
+          2,
+          2,
+          2,
+          2
+        ],
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "weight_shapes": {
+        "1549": [
+          16,
+          1,
+          5,
+          5
+        ],
+        "1550": [
+          16
+        ]
+      }
+    },
+    {
+      "node": "Sigmoid_28",
+      "op": "Sigmoid",
+      "inputs": [
+        "1548"
+      ],
+      "outputs": [
+        {
+          "name": "737",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_29",
+      "op": "Mul",
+      "inputs": [
+        "1548",
+        "737"
+      ],
+      "outputs": [
+        {
+          "name": "738",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Conv_30",
+      "op": "Conv",
+      "inputs": [
+        "738",
+        "1552",
+        "1553"
+      ],
+      "outputs": [
+        {
+          "name": "1551",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 1,
+        "kernel_shape": [
+          1,
+          1
+        ],
+        "pads": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "weight_shapes": {
+        "1552": [
+          16,
+          16,
+          1,
+          1
+        ],
+        "1553": [
+          16
+        ]
+      }
+    },
+    {
+      "node": "Sigmoid_31",
+      "op": "Sigmoid",
+      "inputs": [
+        "1551"
+      ],
+      "outputs": [
+        {
+          "name": "741",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_32",
+      "op": "Mul",
+      "inputs": [
+        "1551",
+        "741"
+      ],
+      "outputs": [
+        {
+          "name": "742",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Add_33",
+      "op": "Add",
+      "inputs": [
+        "742",
+        "726"
+      ],
+      "outputs": [
+        {
+          "name": "743",
+          "shape": [
+            1,
+            16,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Concat_34",
+      "op": "Concat",
+      "inputs": [
+        "743",
+        "722"
+      ],
+      "outputs": [
+        {
+          "name": "744",
+          "shape": [
+            1,
+            32,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {
+        "axis": 1
+      },
+      "weight_shapes": {}
+    },
+    {
+      "node": "GlobalAveragePool_35",
+      "op": "GlobalAveragePool",
+      "inputs": [
+        "744"
+      ],
+      "outputs": [
+        {
+          "name": "745",
+          "shape": [
+            1,
+            32,
+            1,
+            1
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Conv_36",
+      "op": "Conv",
+      "inputs": [
+        "745",
+        "backbone.stage1.1.attention.fc.weight",
+        "backbone.stage1.1.attention.fc.bias"
+      ],
+      "outputs": [
+        {
+          "name": "746",
+          "shape": [
+            1,
+            32,
+            1,
+            1
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 1,
+        "kernel_shape": [
+          1,
+          1
+        ],
+        "pads": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "weight_shapes": {
+        "backbone.stage1.1.attention.fc.weight": [
+          32,
+          32,
+          1,
+          1
+        ],
+        "backbone.stage1.1.attention.fc.bias": [
+          32
+        ]
+      }
+    },
+    {
+      "node": "HardSigmoid_37",
+      "op": "HardSigmoid",
+      "inputs": [
+        "746"
+      ],
+      "outputs": [
+        {
+          "name": "747",
+          "shape": [
+            1,
+            32,
+            1,
+            1
+          ]
+        }
+      ],
+      "attributes": {
+        "alpha": 0.1666666716337204
+      },
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_38",
+      "op": "Mul",
+      "inputs": [
+        "744",
+        "747"
+      ],
+      "outputs": [
+        {
+          "name": "748",
+          "shape": [
+            1,
+            32,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Conv_39",
+      "op": "Conv",
+      "inputs": [
+        "748",
+        "1555",
+        "1556"
+      ],
+      "outputs": [
+        {
+          "name": "1554",
+          "shape": [
+            1,
+            32,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {
+        "dilations": [
+          1,
+          1
+        ],
+        "group": 1,
+        "kernel_shape": [
+          1,
+          1
+        ],
+        "pads": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "strides": [
+          1,
+          1
+        ]
+      },
+      "weight_shapes": {
+        "1555": [
+          32,
+          32,
+          1,
+          1
+        ],
+        "1556": [
+          32
+        ]
+      }
+    },
+    {
+      "node": "Sigmoid_40",
+      "op": "Sigmoid",
+      "inputs": [
+        "1554"
+      ],
+      "outputs": [
+        {
+          "name": "751",
+          "shape": [
+            1,
+            32,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    },
+    {
+      "node": "Mul_41",
+      "op": "Mul",
+      "inputs": [
+        "1554",
+        "751"
+      ],
+      "outputs": [
+        {
+          "name": "752",
+          "shape": [
+            1,
+            32,
+            80,
+            80
+          ]
+        }
+      ],
+      "attributes": {},
+      "weight_shapes": {}
+    }
+  ]
+}
