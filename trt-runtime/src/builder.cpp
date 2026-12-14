@@ -162,6 +162,9 @@ void buildEngine(
     )) {
         throw std::runtime_error("ONNX parse failed; see parser log");
     }
+    if (options.configureNetwork) {
+        options.configureNetwork(*network);
+    }
     require(
         network->getNbInputs() == static_cast<int>(options.inputs.size()) &&
         network->getNbOutputs() == static_cast<int>(options.outputs.size()),

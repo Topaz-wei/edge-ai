@@ -54,7 +54,13 @@ build-shared/trt-runtime/test_dynamic_runner /tmp/edge-dynamic-fixture.plan
 精度选项为 `FP32`、`FP16`、`INT8`。FP16 允许 TensorRT 使用 FP32 fallback。
 INT8 必须提供非空 `IInt8Calibrator*` 以及每个输入的 calibration shape；校准器由调用方持有，
 生命周期必须覆盖整个构建。公共库不负责图片、裁剪、归一化或校准 cache 的数据身份策略。
-本轮仅验证 FP16 实际构建；INT8 校准器接入和真实 INT8 构建留到相应阶段。
+RTMDet 已通过公共 Builder 完成真实 INT8 构建；精度结论见模型目录的 [H3 报告](../tensorrt-rtmdet-hand/docs/h3-int8.md)。构建成功与精度通过是两项独立检查。
+
+`BuildOptions::configureNetwork` 是可选同步回调，在 ONNX 解析成功后、I/O 契约检查前执行；默认空回调保持原行为。
+模型模块可通过它按名称设置 `ITensor::setDynamicRange()`，并自行负责目标清单、范围来源与应用审计。
+回调不得将 network / Tensor 指针保存到 `buildEngine()` 返回之后。后续仍执行原有 I/O 检查；
+设置成功不代表最终所有目标都使用 INT8，调用方还需核验 Inspector 和真实输出。
+RTMDet 的 D1/D2 实现位于 `tensorrt-rtmdet-hand/apps/build_range_intervention.cpp`，公共库不读取模型专用 JSON 或 cache 元数据。
 
 仅部署推理程序时可配置 `-DEDGE_TRT_BUILD_BUILDER=OFF`，避免依赖 ONNX parser。
 RTMPose 构建入口要求该选项为 ON。现有 YOLO/ResNet 构建入口未在本轮迁移。

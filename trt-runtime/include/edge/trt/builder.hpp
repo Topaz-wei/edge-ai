@@ -2,6 +2,7 @@
 #pragma once
 #include <NvInfer.h>
 #include <cstddef>
+#include <functional>
 #include <string>
 #include <vector>
 
@@ -35,6 +36,9 @@ struct BuildOptions {
     std::vector<BuildOutput> outputs;
     // 非拥有指针；对象及其 GPU 输入缓冲必须存活至 buildEngine 返回。
     nvinfer1::IInt8Calibrator* calibrator = nullptr;
+    // 可选同步回调：解析后、I/O契约检查前配置网络；模型策略由调用方提供。
+    // 为空时保持原行为，不保存网络或Tensor指针至buildEngine返回之后。
+    std::function<void(nvinfer1::INetworkDefinition&)> configureNetwork;
 };
 
 // CPU 参数校验，便于在创建 GPU builder 前发现配置错误。
