@@ -25,3 +25,7 @@ target_link_libraries(rtmdet_probe PRIVATE rtmdet_calibrator)
 # MinMax 对照入口复用校准数据供给，不覆盖历史 Entropy 可执行文件。
 add_executable(rtmdet_minmax apps/build_minmax.cpp)
 target_link_libraries(rtmdet_minmax PRIVATE rtmdet_calibrator)
+
+# D1/D2范围干预：通过公共Builder回调应用模型侧范围，不改历史构建入口。
+add_executable(rtmdet_range_intervention apps/build_range_intervention.cpp)
+target_link_libraries(rtmdet_range_intervention PRIVATE rtmdet_calibrator)

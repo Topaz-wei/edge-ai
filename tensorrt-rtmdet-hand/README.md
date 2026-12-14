@@ -89,3 +89,19 @@ validation本轮只做导入/完整性检查，未运行模型或据其调参。
 
 H3详情见[INT8 PTQ报告](docs/h3-int8.md)，[四精度开发图对照](validation/h3-int8/review/index.html)。
 本轮INT8仅为失败实验基线，不作为可接受部署版本。
+
+[H3分类/回归分支诊断](docs/h3-branch-analysis.md)：9张校准图抽查、46张开发图统计及[17张代表图可视化](validation/h3-branch-analysis/review/index.html)。
+
+[H3.1-B 中间Activation定位](docs/h3-activation.md)：四精度46图已完成；诊断图Stage 1已明显失真，存在观测扰动，尚未定位具体原始engine敏感层。[查看曲线与指标](validation/h3-activation/review/index.html)。
+
+[H3.1-C 单点Pilot](docs/h3-single-probes.md)：9个engine与8图Pilot完成；1521/702拆开首层融合，752复现粗定位，三个点均有末端扰动，暂不扩展46图。[查看指标页面](validation/h3-single-probes/review/index.html)。
+
+[H3.2 模型结构与Activation/Range分析](docs/h3-range-analysis.md)：285校准＋46开发全量统计，重点发现Stem早期cache范围不匹配。[分布与通道范围可视化](validation/h3-range/review/index.html)。
+
+[H3.2-B Scale Study](docs/h3-scale-study.md)：五个早期 INT8 边界的完整元素 range sweep、per-channel oracle 和五个卷积的 weight QDQ；所有范围仅由 calibration 选择。[误差曲线与通道对照](validation/h3-scale-study/review/index.html)。未构建新 Engine，不能视为检测精度已恢复。
+
+[MinMax INT8 对照](docs/h3-minmax.md)：相同285校准输入与46开发图，检测从Entropy的0框恢复到21框（匹配17、缺失38、额外4），原数值门槛仍未通过。[46图评审](validation/h3-minmax/review/index.html)。
+
+[H3.2-C2 全网络 Range Audit](docs/h3-network-range-audit.md)：128个可映射INT8边界，calibration-only MSE选参、development固定验证、五个残余误差重点oracle；未构建Engine。[可筛选排行榜与逐Tensor图](experiments/h3_2_c2_range_audit/index.html)。
+
+[H3.2-D1/D2 真实范围干预](docs/h3-range-intervention.md)已完成：D1 保留零检测；D2 MSE Range 得到 26 框、21/55 匹配，仍缺失 34、多出 5，原门槛 FAIL。128 个范围均成功设置，但 D2 实际可见 INT8 目标为 127 个，`1524` 为 FP32。[46 图对照评审](experiments/h3_2_d_range_intervention/review/index.html)。未替换部署候选，未使用 Final Validation。
