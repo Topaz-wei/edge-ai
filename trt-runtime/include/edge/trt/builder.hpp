@@ -32,6 +32,8 @@ struct BuildOptions {
     std::size_t workspaceBytes = 2ULL * 1024 * 1024 * 1024;
     bool tf32 = false;
     bool int8Fp16Fallback = true;
+    // 要求显式层精度与输出类型约束被满足；未配置约束的层仍由 TensorRT 选择。
+    bool obeyPrecisionConstraints = false;
     std::vector<BuildInput> inputs;
     std::vector<BuildOutput> outputs;
     // 非拥有指针；对象及其 GPU 输入缓冲必须存活至 buildEngine 返回。

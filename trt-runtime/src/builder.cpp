@@ -210,6 +210,9 @@ void buildEngine(
     config->clearFlag(nvinfer1::BuilderFlag::kTF32);
     config->clearFlag(nvinfer1::BuilderFlag::kFP16);
     config->clearFlag(nvinfer1::BuilderFlag::kINT8);
+    if (options.obeyPrecisionConstraints) {
+        config->setFlag(nvinfer1::BuilderFlag::kOBEY_PRECISION_CONSTRAINTS);
+    }
     if (options.tf32) {
         config->setFlag(nvinfer1::BuilderFlag::kTF32);
     }
