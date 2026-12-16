@@ -105,3 +105,21 @@ H3详情见[INT8 PTQ报告](docs/h3-int8.md)，[四精度开发图对照](valida
 [H3.2-C2 全网络 Range Audit](docs/h3-network-range-audit.md)：128个可映射INT8边界，calibration-only MSE选参、development固定验证、五个残余误差重点oracle；未构建Engine。[可筛选排行榜与逐Tensor图](experiments/h3_2_c2_range_audit/index.html)。
 
 [H3.2-D1/D2 真实范围干预](docs/h3-range-intervention.md)已完成：D1 保留零检测；D2 MSE Range 得到 26 框、21/55 匹配，仍缺失 34、多出 5，原门槛 FAIL。128 个范围均成功设置，但 D2 实际可见 INT8 目标为 127 个，`1524` 为 FP32。[46 图对照评审](experiments/h3_2_d_range_intervention/review/index.html)。未替换部署候选，未使用 Final Validation。
+
+[模块级 Selective FP16](docs/h3-selective-fp16.md) 已完成。D2 重建匹配22/55，Stem＋Stage1 回退50/55，完整 Backbone 回退55/55但额外3框，混合精度均未通过。FP16 控制组通过。
+
+[端到端 ONNX QDQ 敏感性分析](docs/h3-qdq-sensitivity.md)已完成，710 和 752 为优先验证候选。
+
+[F1～F3 真实 Engine 局部回退](docs/h3-selective-fp16.md)已完成。联合保护 710 和 752 后匹配43/55，额外16框，未通过。
+
+[G0～G3 逐段量化](docs/h3-selective-fp16.md)已完成。仅 Stage3 量化无漏框和多框，但11张图仍超差。
+
+[H4.1 性能与 H4.2 标注规范](docs/h4.md) · [驾驶员双手审核页](experiments/h4/review.html)。计时和46图人工审核已完成。[复算指标](benchmarks/h4-reviewed.json)基于92个驾驶员手框。
+
+[H4.1-C 精度约束消融](docs/h4.md#h41-c-精度约束消融2026-12-16)和[逐轮结果](benchmarks/h4-constraints.json)已完成，P1～P4 均未观察到相对原始 FP16 的吞吐提升。
+
+[H4.1-D 深度卷积消融](docs/h4.md#h41-d-深度卷积消融2026-12-16)已完成。P5 的 16 个深度卷积均使用 INT8 权重，未获得稳定加速，驾驶员手框命中比 P3 少 17 个。[逐轮结果](benchmarks/h4-depthwise.json)
+
+[H4.3 固定 RTMPose 联评](docs/h4.md#h43-固定-rtmpose-的下游稳定性2026-12-16)已完成。[59 组本地对照图](experiments/h4_pose/review/index.html)覆盖共同和新增命中的驾驶员手。
+
+[H5.1 同帧双检测与手部姿态](docs/h5-offline.md)完成离线联调。RTMDet 使用未遮罩整帧，YOLO 的人框仅参与归属判断。
