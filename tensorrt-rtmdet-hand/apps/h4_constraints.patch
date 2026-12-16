@@ -1,0 +1,36 @@
+--- apps/build_selective_fp16.cpp	2026-12-14 14:55:24.804511177 +0800
++++ ../build-constraints/build_constraint.cpp	2026-12-16 09:51:20.847687139 +0800
+@@ -139,10 +139,22 @@
+         }
+         auto* layer = found->second;
+         const auto type = precision == "fp16" ? nvinfer1::DataType::kHALF : nvinfer1::DataType::kFLOAT;
+-        layer->setPrecision(type);
+-        audit << "{" << "name" << name << "precision" << precision << "outputs" << "[";
++        // H4.1-C 分开控制计算与输出，允许仅保护模块出口。
++        const bool compute = static_cast<int>(row["compute"]) != 0;
++        const bool output = static_cast<int>(row["output"]) != 0;
++        if (compute) {
++            layer->setPrecision(type);
++        }
++        audit << "{" << "compute" << static_cast<int>(compute) << "output" << static_cast<int>(output);
++        audit << "name" << name << "precision" << precision << "outputs" << "[";
+         for (int j = 0; j < layer->getNbOutputs(); ++j) {
+             auto* tensor = layer->getOutput(j);
++            if (!output) {
++                if (layer->outputTypeIsSet(j)) {
++                    throw std::runtime_error("Unexpected output constraint");
++                }
++                continue;
++            }
+             // 对外维持 FP32 I/O；内部计算块输出保护为指定浮点类型。
+             const auto outputType = tensor->isNetworkOutput() ? nvinfer1::DataType::kFLOAT : type;
+             if (tensor->getType() != nvinfer1::DataType::kFLOAT) {
+@@ -157,7 +169,7 @@
+             }
+             audit << "{" << "name" << tensor->getName() << "type" << static_cast<int>(outputType) << "}";
+         }
+-        if (!layer->precisionIsSet() || layer->getPrecision() != type) {
++        if (layer->precisionIsSet() != compute || (compute && layer->getPrecision() != type)) {
+             throw std::runtime_error("Precision readback failed");
+         }
+         audit << "]" << "verified" << 1 << "}";
