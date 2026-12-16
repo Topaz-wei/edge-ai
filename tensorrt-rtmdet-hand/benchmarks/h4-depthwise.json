@@ -1,0 +1,2481 @@
+{
+  "results": {
+    "fp16": {
+      "runs": [
+        {
+          "sample": "DEV0001",
+          "iterations": 1246,
+          "qps": 333.215,
+          "compute_p50_ms": 2.43176,
+          "unstable": true,
+          "ms": {
+            "total": 2.8751191099999995,
+            "reformat": 0.18809818,
+            "module_backbone": 1.2143117599999997,
+            "backbone_reformat": 0.06429293999999999,
+            "FP32_to_FP16": 0.0360024,
+            "conv": 1.2588517,
+            "backbone_conv": 0.5312537,
+            "conv_Half": 1.2588517,
+            "pointwise": 0.66926266,
+            "backbone_pointwise": 0.30320216000000005,
+            "depthwise": 0.5746803799999998,
+            "backbone_depthwise": 0.20421615999999995,
+            "depthwise_Half": 0.5746803799999998,
+            "other": 0.18422618999999996,
+            "backbone_other": 0.11134679999999998,
+            "FP16_to_FP16": 0.09243284,
+            "module_neck": 0.76794178,
+            "neck_conv": 0.36416460000000006,
+            "neck_other": 0.01704959,
+            "neck_reformat": 0.0641423,
+            "neck_pointwise": 0.17333627,
+            "neck_depthwise": 0.14924901999999998,
+            "module_head": 0.8928655699999999,
+            "head_depthwise": 0.22121520000000003,
+            "head_pointwise": 0.19272423,
+            "head_conv": 0.36343339999999996,
+            "head_reformat": 0.05966294,
+            "FP16_to_FP32": 0.03280956,
+            "head_other": 0.0558298,
+            "FP32_to_FP32": 0.02685338,
+            "linear_blocked8": 0,
+            "remaining": 2.6870209299999996
+          },
+          "counts": {
+            "total": 252,
+            "reformat": 14,
+            "module_backbone": 125,
+            "backbone_reformat": 3,
+            "FP32_to_FP16": 1,
+            "conv": 74,
+            "backbone_conv": 33,
+            "conv_Half": 74,
+            "pointwise": 68,
+            "backbone_pointwise": 34,
+            "depthwise": 41,
+            "backbone_depthwise": 16,
+            "depthwise_Half": 41,
+            "other": 55,
+            "backbone_other": 39,
+            "FP16_to_FP16": 6,
+            "module_neck": 62,
+            "neck_conv": 20,
+            "neck_other": 10,
+            "neck_reformat": 4,
+            "neck_pointwise": 18,
+            "neck_depthwise": 10,
+            "module_head": 65,
+            "head_depthwise": 15,
+            "head_pointwise": 16,
+            "head_conv": 21,
+            "head_reformat": 7,
+            "FP16_to_FP32": 4,
+            "head_other": 6,
+            "FP32_to_FP32": 3,
+            "linear_blocked8": 0
+          },
+          "reformat_percent": 6.54227434772259,
+          "layout_layers": {}
+        },
+        {
+          "sample": "DEV0018",
+          "iterations": 1252,
+          "qps": 381.135,
+          "compute_p50_ms": 2.40088,
+          "unstable": true,
+          "ms": {
+            "total": 2.8745484300000013,
+            "reformat": 0.19247691999999997,
+            "module_backbone": 1.21100352,
+            "backbone_reformat": 0.0617451,
+            "FP32_to_FP16": 0.0333932,
+            "conv": 1.2553422,
+            "backbone_conv": 0.5305196000000002,
+            "conv_Half": 1.2553422,
+            "pointwise": 0.66919341,
+            "backbone_pointwise": 0.30271237999999995,
+            "depthwise": 0.57369323,
+            "backbone_depthwise": 0.20461433999999998,
+            "depthwise_Half": 0.57369323,
+            "other": 0.18384266999999999,
+            "backbone_other": 0.11141210000000001,
+            "FP16_to_FP16": 0.0986226,
+            "module_neck": 0.7874719699999998,
+            "neck_conv": 0.383602,
+            "neck_other": 0.01696747,
+            "neck_reformat": 0.0702707,
+            "neck_pointwise": 0.17563020999999998,
+            "neck_depthwise": 0.14100158999999998,
+            "module_head": 0.87607294,
+            "head_depthwise": 0.2280773,
+            "head_pointwise": 0.19085082,
+            "head_conv": 0.3412206,
+            "head_reformat": 0.06046112,
+            "FP16_to_FP32": 0.032712290000000005,
+            "head_other": 0.0554631,
+            "FP32_to_FP32": 0.02774883,
+            "linear_blocked8": 0,
+            "remaining": 2.6820715100000014
+          },
+          "counts": {
+            "total": 252,
+            "reformat": 14,
+            "module_backbone": 125,
+            "backbone_reformat": 3,
+            "FP32_to_FP16": 1,
+            "conv": 74,
+            "backbone_conv": 33,
+            "conv_Half": 74,
+            "pointwise": 68,
+            "backbone_pointwise": 34,
+            "depthwise": 41,
+            "backbone_depthwise": 16,
+            "depthwise_Half": 41,
+            "other": 55,
+            "backbone_other": 39,
+            "FP16_to_FP16": 6,
+            "module_neck": 62,
+            "neck_conv": 20,
+            "neck_other": 10,
+            "neck_reformat": 4,
+            "neck_pointwise": 18,
+            "neck_depthwise": 10,
+            "module_head": 65,
+            "head_depthwise": 15,
+            "head_pointwise": 16,
+            "head_conv": 21,
+            "head_reformat": 7,
+            "FP16_to_FP32": 4,
+            "head_other": 6,
+            "FP32_to_FP32": 3,
+            "linear_blocked8": 0
+          },
+          "reformat_percent": 6.695901101934118,
+          "layout_layers": {}
+        },
+        {
+          "sample": "DEV0045",
+          "iterations": 1297,
+          "qps": 360.499,
+          "compute_p50_ms": 2.41455,
+          "unstable": true,
+          "ms": {
+            "total": 2.81944232,
+            "reformat": 0.18048103999999998,
+            "module_backbone": 1.2031525199999995,
+            "backbone_reformat": 0.06100455,
+            "FP32_to_FP16": 0.0328223,
+            "conv": 1.2064989000000002,
+            "backbone_conv": 0.5257954,
+            "conv_Half": 1.2064989000000002,
+            "pointwise": 0.6720176699999999,
+            "backbone_pointwise": 0.3023711399999999,
+            "depthwise": 0.5772931499999999,
+            "backbone_depthwise": 0.20308912999999995,
+            "depthwise_Half": 0.5772931499999999,
+            "other": 0.18315156,
+            "backbone_other": 0.11089230000000001,
+            "FP16_to_FP16": 0.08776205000000001,
+            "module_neck": 0.7456712099999998,
+            "neck_conv": 0.33767,
+            "neck_other": 0.01682476,
+            "neck_reformat": 0.0595798,
+            "neck_pointwise": 0.17577463000000002,
+            "neck_depthwise": 0.15582202,
+            "module_head": 0.87061859,
+            "head_depthwise": 0.21838199999999997,
+            "head_pointwise": 0.1938719,
+            "head_conv": 0.34303350000000005,
+            "head_reformat": 0.05989669,
+            "FP16_to_FP32": 0.03257079,
+            "head_other": 0.0554345,
+            "FP32_to_FP32": 0.0273259,
+            "linear_blocked8": 0,
+            "remaining": 2.6389612799999997
+          },
+          "counts": {
+            "total": 252,
+            "reformat": 14,
+            "module_backbone": 125,
+            "backbone_reformat": 3,
+            "FP32_to_FP16": 1,
+            "conv": 74,
+            "backbone_conv": 33,
+            "conv_Half": 74,
+            "pointwise": 68,
+            "backbone_pointwise": 34,
+            "depthwise": 41,
+            "backbone_depthwise": 16,
+            "depthwise_Half": 41,
+            "other": 55,
+            "backbone_other": 39,
+            "FP16_to_FP16": 6,
+            "module_neck": 62,
+            "neck_conv": 20,
+            "neck_other": 10,
+            "neck_reformat": 4,
+            "neck_pointwise": 18,
+            "neck_depthwise": 10,
+            "module_head": 65,
+            "head_depthwise": 15,
+            "head_pointwise": 16,
+            "head_conv": 21,
+            "head_reformat": 7,
+            "FP16_to_FP32": 4,
+            "head_other": 6,
+            "FP32_to_FP32": 3,
+            "linear_blocked8": 0
+          },
+          "reformat_percent": 6.401302793809238,
+          "layout_layers": {}
+        }
+      ],
+      "qps": 360.499,
+      "ms": {
+        "total": 2.8745484300000013,
+        "reformat": 0.18809818,
+        "module_backbone": 1.21100352,
+        "backbone_reformat": 0.0617451,
+        "FP32_to_FP16": 0.0333932,
+        "conv": 1.2553422,
+        "backbone_conv": 0.5305196000000002,
+        "conv_Half": 1.2553422,
+        "pointwise": 0.66926266,
+        "backbone_pointwise": 0.30271237999999995,
+        "depthwise": 0.5746803799999998,
+        "backbone_depthwise": 0.20421615999999995,
+        "depthwise_Half": 0.5746803799999998,
+        "other": 0.18384266999999999,
+        "backbone_other": 0.11134679999999998,
+        "FP16_to_FP16": 0.09243284,
+        "module_neck": 0.76794178,
+        "neck_conv": 0.36416460000000006,
+        "neck_other": 0.01696747,
+        "neck_reformat": 0.0641423,
+        "neck_pointwise": 0.17563020999999998,
+        "neck_depthwise": 0.14924901999999998,
+        "module_head": 0.87607294,
+        "head_depthwise": 0.22121520000000003,
+        "head_pointwise": 0.19272423,
+        "head_conv": 0.34303350000000005,
+        "head_reformat": 0.05989669,
+        "FP16_to_FP32": 0.032712290000000005,
+        "head_other": 0.0554631,
+        "FP32_to_FP32": 0.0273259,
+        "linear_blocked8": 0,
+        "remaining": 2.6820715100000014
+      },
+      "formats": {
+        "depthwise": {
+          "Conv_9": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_21": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_27": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_42": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_54": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_60": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_67": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_73": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_88": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_100": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_106": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_113": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_119": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_134": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_156": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          },
+          "Conv_162": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Channel major FP16 format where channel % 8 == 0",
+            "output": "Channel major FP16 format where channel % 8 == 0"
+          }
+        },
+        "weights": {
+          "backbone": {
+            "Half": 49
+          },
+          "neck": {
+            "Half": 30
+          },
+          "head": {
+            "Half": 36
+          }
+        },
+        "outputs": {
+          "923": [
+            "Channel major FP16 format where channel % 8 == 0"
+          ]
+        },
+        "backbone_int8_io": []
+      },
+      "depthwise": {
+        "Conv_9": {
+          "execution": "Conv_9",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_21": {
+          "execution": "Conv_21",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_27": {
+          "execution": "Conv_27",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_42": {
+          "execution": "Conv_42",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_54": {
+          "execution": "Conv_54",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_60": {
+          "execution": "Conv_60",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_67": {
+          "execution": "Conv_67",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_73": {
+          "execution": "Conv_73",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_88": {
+          "execution": "Conv_88",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_100": {
+          "execution": "Conv_100",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_106": {
+          "execution": "Conv_106",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_113": {
+          "execution": "Conv_113",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_119": {
+          "execution": "Conv_119",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_134": {
+          "execution": "Conv_134",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_156": {
+          "execution": "Conv_156",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        },
+        "Conv_162": {
+          "execution": "Conv_162",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Half",
+          "input": "Channel major FP16 format where channel % 8 == 0",
+          "output": "Channel major FP16 format where channel % 8 == 0"
+        }
+      },
+      "gt": {
+        "tp": 55,
+        "fp": 0,
+        "fn": 37,
+        "ap50": 0.8252911736063447,
+        "ap75": 0.34485876250813857,
+        "map": 0.40034986027757447,
+        "hits": [
+          "DEV0001/1",
+          "DEV0002/1",
+          "DEV0003/1",
+          "DEV0004/1",
+          "DEV0005/1",
+          "DEV0006/1",
+          "DEV0007/1",
+          "DEV0007/2",
+          "DEV0008/2",
+          "DEV0009/1",
+          "DEV0009/2",
+          "DEV0010/1",
+          "DEV0010/2",
+          "DEV0011/1",
+          "DEV0012/1",
+          "DEV0013/1",
+          "DEV0014/1",
+          "DEV0015/1",
+          "DEV0016/1",
+          "DEV0017/1",
+          "DEV0018/1",
+          "DEV0018/2",
+          "DEV0019/1",
+          "DEV0020/1",
+          "DEV0021/1",
+          "DEV0022/1",
+          "DEV0023/1",
+          "DEV0025/1",
+          "DEV0026/1",
+          "DEV0027/1",
+          "DEV0028/1",
+          "DEV0029/1",
+          "DEV0029/2",
+          "DEV0030/1",
+          "DEV0030/2",
+          "DEV0031/1",
+          "DEV0031/2",
+          "DEV0032/1",
+          "DEV0033/3",
+          "DEV0034/1",
+          "DEV0035/1",
+          "DEV0036/1",
+          "DEV0037/1",
+          "DEV0038/1",
+          "DEV0039/1",
+          "DEV0040/1",
+          "DEV0041/1",
+          "DEV0041/2",
+          "DEV0042/1",
+          "DEV0042/2",
+          "DEV0043/1",
+          "DEV0043/2",
+          "DEV0044/2",
+          "DEV0045/1",
+          "DEV0046/1"
+        ]
+      },
+      "sweep": {
+        "0.3": {
+          "tp": 55,
+          "fp": 0
+        },
+        "0.25": {
+          "tp": 60,
+          "fp": 6
+        },
+        "0.2": {
+          "tp": 68,
+          "fp": 22
+        },
+        "0.15": {
+          "tp": 80,
+          "fp": 69
+        },
+        "0.1": {
+          "tp": 85,
+          "fp": 170
+        },
+        "0.05": {
+          "tp": 89,
+          "fp": 744
+        }
+      }
+    },
+    "p3": {
+      "runs": [
+        {
+          "sample": "DEV0001",
+          "iterations": 1285,
+          "qps": 353.935,
+          "compute_p50_ms": 2.48425,
+          "unstable": true,
+          "ms": {
+            "total": 2.8749298300000015,
+            "reformat": 0.5246408199999999,
+            "module_backbone": 1.5501312200000006,
+            "backbone_reformat": 0.40315727999999995,
+            "FP32_to_FP16": 0.0346616,
+            "conv": 1.3067594,
+            "backbone_conv": 0.5921163,
+            "conv_Half": 0.5921163,
+            "pointwise": 0.12500904,
+            "backbone_pointwise": 0.11478373999999998,
+            "FP16_to_FP16": 0.33697168,
+            "depthwise": 0.7265710000000001,
+            "backbone_depthwise": 0.3286229,
+            "depthwise_Half": 0.3286229,
+            "other": 0.19194956999999999,
+            "backbone_other": 0.111451,
+            "module_neck": 0.6254864300000001,
+            "neck_reformat": 0.06704246,
+            "FP16_to_INT8": 0.0610498,
+            "neck_conv": 0.369879,
+            "conv_Int8": 0.7146430999999999,
+            "INT8_to_FP16": 0.00864542,
+            "neck_other": 0.01998807,
+            "neck_depthwise": 0.1685769,
+            "depthwise_Int8": 0.3979481,
+            "INT8_to_INT8": 0.02887124,
+            "module_head": 0.6993121800000001,
+            "head_depthwise": 0.2293712,
+            "head_conv": 0.34476409999999996,
+            "head_other": 0.0605105,
+            "head_reformat": 0.05444108,
+            "FP32_to_FP32": 0.05444108,
+            "head_pointwise": 0.0102253,
+            "linear_blocked8": 0.32740263000000003,
+            "remaining": 2.350289010000002
+          },
+          "counts": {
+            "total": 200,
+            "reformat": 47,
+            "module_backbone": 113,
+            "backbone_reformat": 38,
+            "FP32_to_FP16": 1,
+            "conv": 82,
+            "backbone_conv": 37,
+            "conv_Half": 37,
+            "pointwise": 12,
+            "backbone_pointwise": 11,
+            "FP16_to_FP16": 35,
+            "depthwise": 41,
+            "backbone_depthwise": 16,
+            "depthwise_Half": 16,
+            "other": 18,
+            "backbone_other": 11,
+            "module_neck": 42,
+            "neck_reformat": 6,
+            "FP16_to_INT8": 4,
+            "neck_conv": 24,
+            "conv_Int8": 45,
+            "INT8_to_FP16": 1,
+            "neck_other": 2,
+            "neck_depthwise": 10,
+            "depthwise_Int8": 25,
+            "INT8_to_INT8": 3,
+            "module_head": 45,
+            "head_depthwise": 15,
+            "head_conv": 21,
+            "head_other": 5,
+            "head_reformat": 3,
+            "FP32_to_FP32": 3,
+            "head_pointwise": 1,
+            "linear_blocked8": 34
+          },
+          "reformat_percent": 18.248821746025,
+          "layout_layers": {
+            "Reformatting CopyNode for Input Tensor 0 to Conv_9 + PWN(PWN(Sigmoid_10), Mul_11)": {
+              "ms": 0.0145229,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_12 + PWN(PWN(Sigmoid_13), Mul_14)": {
+              "ms": 0.0114552,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Output Tensor 0 to Conv_18 + PWN(PWN(Sigmoid_19), Mul_20)": {
+              "ms": 0.00890533,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_24": {
+              "ms": 0.0106741,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_27 + PWN(PWN(Sigmoid_28), Mul_29)": {
+              "ms": 0.00886768,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_30": {
+              "ms": 0.0105804,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(Sigmoid_31), Mul_32), Add_33)": {
+              "ms": 0.0086503,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "743 copy": {
+              "ms": 0.010583,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_42 + PWN(PWN(Sigmoid_43), Mul_44)": {
+              "ms": 0.0112987,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_45 + PWN(PWN(Sigmoid_46), Mul_47)": {
+              "ms": 0.00958119,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_54 + PWN(PWN(Sigmoid_55), Mul_56)": {
+              "ms": 0.0125602,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_57 + PWN(PWN(Sigmoid_58), Mul_59)": {
+              "ms": 0.00893143,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_60 + PWN(PWN(Sigmoid_61), Mul_62)": {
+              "ms": 0.0117846,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_63": {
+              "ms": 0.00890378,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_67 + PWN(PWN(Sigmoid_68), Mul_69)": {
+              "ms": 0.0116564,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_70 + PWN(PWN(Sigmoid_71), Mul_72)": {
+              "ms": 0.00890536,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_73 + PWN(PWN(Sigmoid_74), Mul_75)": {
+              "ms": 0.0117016,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_76": {
+              "ms": 0.00890558,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Output Tensor 0 to Conv_85 + PWN(PWN(Sigmoid_86), Mul_87)": {
+              "ms": 0.0108905,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_91 + PWN(PWN(Sigmoid_92), Mul_93)": {
+              "ms": 0.00952791,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_100 + PWN(PWN(Sigmoid_101), Mul_102)": {
+              "ms": 0.00820806,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_103 + PWN(PWN(Sigmoid_104), Mul_105)": {
+              "ms": 0.00869027,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_106 + PWN(PWN(Sigmoid_107), Mul_108)": {
+              "ms": 0.00783604,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_109": {
+              "ms": 0.00869283,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_113 + PWN(PWN(Sigmoid_114), Mul_115)": {
+              "ms": 0.00757481,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_116 + PWN(PWN(Sigmoid_117), Mul_118)": {
+              "ms": 0.00869314,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_119 + PWN(PWN(Sigmoid_120), Mul_121)": {
+              "ms": 0.00942839,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_122": {
+              "ms": 0.00875089,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_134 + PWN(PWN(Sigmoid_135), Mul_136)": {
+              "ms": 0.00795824,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_137 + PWN(PWN(Sigmoid_138), Mul_139)": {
+              "ms": 0.00882445,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_156 + PWN(PWN(Sigmoid_157), Mul_158)": {
+              "ms": 0.00805986,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_159 + PWN(PWN(Sigmoid_160), Mul_161)": {
+              "ms": 0.00883871,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_162 + PWN(PWN(Sigmoid_163), Mul_164)": {
+              "ms": 0.00808832,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_165 + PWN(PWN(Sigmoid_166), Mul_167)": {
+              "ms": 0.00887246,
+              "module": "backbone",
+              "kind": "reformat"
+            }
+          }
+        },
+        {
+          "sample": "DEV0018",
+          "iterations": 1212,
+          "qps": 344.684,
+          "compute_p50_ms": 2.46375,
+          "unstable": true,
+          "ms": {
+            "total": 2.987632659999999,
+            "reformat": 0.5259472199999999,
+            "module_backbone": 1.5566740999999995,
+            "backbone_reformat": 0.40439480000000005,
+            "FP32_to_FP16": 0.0339197,
+            "conv": 1.4001606999999996,
+            "backbone_conv": 0.5932947,
+            "conv_Half": 0.5932947,
+            "pointwise": 0.1252814,
+            "backbone_pointwise": 0.11543329999999999,
+            "FP16_to_FP16": 0.33730240000000006,
+            "depthwise": 0.7478566999999998,
+            "backbone_depthwise": 0.3307807,
+            "depthwise_Half": 0.3307807,
+            "other": 0.18838664,
+            "backbone_other": 0.1127706,
+            "module_neck": 0.6748461199999999,
+            "neck_reformat": 0.06630308,
+            "FP16_to_INT8": 0.0618167,
+            "neck_conv": 0.4072767,
+            "conv_Int8": 0.8068659999999998,
+            "INT8_to_FP16": 0.00858021,
+            "neck_other": 0.02014314,
+            "neck_depthwise": 0.18112319999999998,
+            "depthwise_Int8": 0.417076,
+            "INT8_to_INT8": 0.02907887,
+            "module_head": 0.75611244,
+            "head_depthwise": 0.23595280000000005,
+            "head_conv": 0.39958930000000004,
+            "head_other": 0.0554729,
+            "head_reformat": 0.055249339999999994,
+            "FP32_to_FP32": 0.055249339999999994,
+            "head_pointwise": 0.0098481,
+            "linear_blocked8": 0.32763242000000004,
+            "remaining": 2.4616854399999992
+          },
+          "counts": {
+            "total": 200,
+            "reformat": 47,
+            "module_backbone": 113,
+            "backbone_reformat": 38,
+            "FP32_to_FP16": 1,
+            "conv": 82,
+            "backbone_conv": 37,
+            "conv_Half": 37,
+            "pointwise": 12,
+            "backbone_pointwise": 11,
+            "FP16_to_FP16": 35,
+            "depthwise": 41,
+            "backbone_depthwise": 16,
+            "depthwise_Half": 16,
+            "other": 18,
+            "backbone_other": 11,
+            "module_neck": 42,
+            "neck_reformat": 6,
+            "FP16_to_INT8": 4,
+            "neck_conv": 24,
+            "conv_Int8": 45,
+            "INT8_to_FP16": 1,
+            "neck_other": 2,
+            "neck_depthwise": 10,
+            "depthwise_Int8": 25,
+            "INT8_to_INT8": 3,
+            "module_head": 45,
+            "head_depthwise": 15,
+            "head_conv": 21,
+            "head_other": 5,
+            "head_reformat": 3,
+            "FP32_to_FP32": 3,
+            "head_pointwise": 1,
+            "linear_blocked8": 34
+          },
+          "reformat_percent": 17.60414615363055,
+          "layout_layers": {
+            "Reformatting CopyNode for Input Tensor 0 to Conv_9 + PWN(PWN(Sigmoid_10), Mul_11)": {
+              "ms": 0.0144879,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_12 + PWN(PWN(Sigmoid_13), Mul_14)": {
+              "ms": 0.0115427,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Output Tensor 0 to Conv_18 + PWN(PWN(Sigmoid_19), Mul_20)": {
+              "ms": 0.00887154,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_24": {
+              "ms": 0.0107146,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_27 + PWN(PWN(Sigmoid_28), Mul_29)": {
+              "ms": 0.00906664,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_30": {
+              "ms": 0.0106389,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(Sigmoid_31), Mul_32), Add_33)": {
+              "ms": 0.00874558,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "743 copy": {
+              "ms": 0.0107715,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_42 + PWN(PWN(Sigmoid_43), Mul_44)": {
+              "ms": 0.0112935,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_45 + PWN(PWN(Sigmoid_46), Mul_47)": {
+              "ms": 0.00989085,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_54 + PWN(PWN(Sigmoid_55), Mul_56)": {
+              "ms": 0.0127034,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_57 + PWN(PWN(Sigmoid_58), Mul_59)": {
+              "ms": 0.0090252,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_60 + PWN(PWN(Sigmoid_61), Mul_62)": {
+              "ms": 0.0119674,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_63": {
+              "ms": 0.00901625,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_67 + PWN(PWN(Sigmoid_68), Mul_69)": {
+              "ms": 0.0117894,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_70 + PWN(PWN(Sigmoid_71), Mul_72)": {
+              "ms": 0.00901554,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_73 + PWN(PWN(Sigmoid_74), Mul_75)": {
+              "ms": 0.0117827,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_76": {
+              "ms": 0.0090265,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Output Tensor 0 to Conv_85 + PWN(PWN(Sigmoid_86), Mul_87)": {
+              "ms": 0.0101624,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_91 + PWN(PWN(Sigmoid_92), Mul_93)": {
+              "ms": 0.00951049,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_100 + PWN(PWN(Sigmoid_101), Mul_102)": {
+              "ms": 0.00795334,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_103 + PWN(PWN(Sigmoid_104), Mul_105)": {
+              "ms": 0.00880344,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_106 + PWN(PWN(Sigmoid_107), Mul_108)": {
+              "ms": 0.00789077,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_109": {
+              "ms": 0.00872524,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_113 + PWN(PWN(Sigmoid_114), Mul_115)": {
+              "ms": 0.00759548,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_116 + PWN(PWN(Sigmoid_117), Mul_118)": {
+              "ms": 0.0088005,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_119 + PWN(PWN(Sigmoid_120), Mul_121)": {
+              "ms": 0.00761741,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_122": {
+              "ms": 0.00880903,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_134 + PWN(PWN(Sigmoid_135), Mul_136)": {
+              "ms": 0.00809616,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_137 + PWN(PWN(Sigmoid_138), Mul_139)": {
+              "ms": 0.00887506,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_156 + PWN(PWN(Sigmoid_157), Mul_158)": {
+              "ms": 0.00810564,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_159 + PWN(PWN(Sigmoid_160), Mul_161)": {
+              "ms": 0.00912688,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_162 + PWN(PWN(Sigmoid_163), Mul_164)": {
+              "ms": 0.00811176,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_165 + PWN(PWN(Sigmoid_166), Mul_167)": {
+              "ms": 0.00909872,
+              "module": "backbone",
+              "kind": "reformat"
+            }
+          }
+        },
+        {
+          "sample": "DEV0045",
+          "iterations": 1351,
+          "qps": 366.561,
+          "compute_p50_ms": 2.47876,
+          "unstable": true,
+          "ms": {
+            "total": 2.7898688099999993,
+            "reformat": 0.50903526,
+            "module_backbone": 1.5427955399999997,
+            "backbone_reformat": 0.39829197999999993,
+            "FP32_to_FP16": 0.0323876,
+            "conv": 1.265783,
+            "backbone_conv": 0.5905986000000002,
+            "conv_Half": 0.5905986000000002,
+            "pointwise": 0.12487906000000001,
+            "backbone_pointwise": 0.11466436,
+            "FP16_to_FP16": 0.33425958000000006,
+            "depthwise": 0.7040919,
+            "backbone_depthwise": 0.3279837,
+            "depthwise_Half": 0.3279837,
+            "other": 0.18607959000000002,
+            "backbone_other": 0.11125689999999999,
+            "module_neck": 0.61115721,
+            "neck_reformat": 0.06440032,
+            "FP16_to_INT8": 0.0595665,
+            "neck_conv": 0.3654984,
+            "conv_Int8": 0.6751843999999999,
+            "INT8_to_FP16": 0.00838477,
+            "neck_other": 0.019846990000000002,
+            "neck_depthwise": 0.16141149999999999,
+            "depthwise_Int8": 0.3761082,
+            "INT8_to_INT8": 0.028093850000000004,
+            "module_head": 0.63591606,
+            "head_depthwise": 0.2146967,
+            "head_conv": 0.309686,
+            "head_other": 0.0549757,
+            "head_reformat": 0.04634296,
+            "FP32_to_FP32": 0.04634296,
+            "head_pointwise": 0.0102147,
+            "linear_blocked8": 0.32480510000000007,
+            "remaining": 2.280833549999999
+          },
+          "counts": {
+            "total": 200,
+            "reformat": 47,
+            "module_backbone": 113,
+            "backbone_reformat": 38,
+            "FP32_to_FP16": 1,
+            "conv": 82,
+            "backbone_conv": 37,
+            "conv_Half": 37,
+            "pointwise": 12,
+            "backbone_pointwise": 11,
+            "FP16_to_FP16": 35,
+            "depthwise": 41,
+            "backbone_depthwise": 16,
+            "depthwise_Half": 16,
+            "other": 18,
+            "backbone_other": 11,
+            "module_neck": 42,
+            "neck_reformat": 6,
+            "FP16_to_INT8": 4,
+            "neck_conv": 24,
+            "conv_Int8": 45,
+            "INT8_to_FP16": 1,
+            "neck_other": 2,
+            "neck_depthwise": 10,
+            "depthwise_Int8": 25,
+            "INT8_to_INT8": 3,
+            "module_head": 45,
+            "head_depthwise": 15,
+            "head_conv": 21,
+            "head_other": 5,
+            "head_reformat": 3,
+            "FP32_to_FP32": 3,
+            "head_pointwise": 1,
+            "linear_blocked8": 34
+          },
+          "reformat_percent": 18.245849345152546,
+          "layout_layers": {
+            "Reformatting CopyNode for Input Tensor 0 to Conv_9 + PWN(PWN(Sigmoid_10), Mul_11)": {
+              "ms": 0.0143602,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_12 + PWN(PWN(Sigmoid_13), Mul_14)": {
+              "ms": 0.0115591,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Output Tensor 0 to Conv_18 + PWN(PWN(Sigmoid_19), Mul_20)": {
+              "ms": 0.00885817,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_24": {
+              "ms": 0.010604,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_27 + PWN(PWN(Sigmoid_28), Mul_29)": {
+              "ms": 0.00900074,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_30": {
+              "ms": 0.0105918,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(Sigmoid_31), Mul_32), Add_33)": {
+              "ms": 0.00867556,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "743 copy": {
+              "ms": 0.0107615,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_42 + PWN(PWN(Sigmoid_43), Mul_44)": {
+              "ms": 0.0113187,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_45 + PWN(PWN(Sigmoid_46), Mul_47)": {
+              "ms": 0.00972509,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_54 + PWN(PWN(Sigmoid_55), Mul_56)": {
+              "ms": 0.0125723,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_57 + PWN(PWN(Sigmoid_58), Mul_59)": {
+              "ms": 0.00893616,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_60 + PWN(PWN(Sigmoid_61), Mul_62)": {
+              "ms": 0.0118863,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_63": {
+              "ms": 0.00892316,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_67 + PWN(PWN(Sigmoid_68), Mul_69)": {
+              "ms": 0.0116895,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_70 + PWN(PWN(Sigmoid_71), Mul_72)": {
+              "ms": 0.00893726,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_73 + PWN(PWN(Sigmoid_74), Mul_75)": {
+              "ms": 0.0117134,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_76": {
+              "ms": 0.00892354,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Output Tensor 0 to Conv_85 + PWN(PWN(Sigmoid_86), Mul_87)": {
+              "ms": 0.00993245,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_91 + PWN(PWN(Sigmoid_92), Mul_93)": {
+              "ms": 0.00945996,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_100 + PWN(PWN(Sigmoid_101), Mul_102)": {
+              "ms": 0.00807522,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_103 + PWN(PWN(Sigmoid_104), Mul_105)": {
+              "ms": 0.00864781,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_106 + PWN(PWN(Sigmoid_107), Mul_108)": {
+              "ms": 0.00786745,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_109": {
+              "ms": 0.00868225,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_113 + PWN(PWN(Sigmoid_114), Mul_115)": {
+              "ms": 0.00756355,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_116 + PWN(PWN(Sigmoid_117), Mul_118)": {
+              "ms": 0.00870146,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_119 + PWN(PWN(Sigmoid_120), Mul_121)": {
+              "ms": 0.00756141,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_122": {
+              "ms": 0.00876007,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_134 + PWN(PWN(Sigmoid_135), Mul_136)": {
+              "ms": 0.00801529,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_137 + PWN(PWN(Sigmoid_138), Mul_139)": {
+              "ms": 0.00874104,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_156 + PWN(PWN(Sigmoid_157), Mul_158)": {
+              "ms": 0.00807222,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_159 + PWN(PWN(Sigmoid_160), Mul_161)": {
+              "ms": 0.00875393,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_162 + PWN(PWN(Sigmoid_163), Mul_164)": {
+              "ms": 0.00814626,
+              "module": "backbone",
+              "kind": "reformat"
+            },
+            "Reformatting CopyNode for Input Tensor 0 to Conv_165 + PWN(PWN(Sigmoid_166), Mul_167)": {
+              "ms": 0.00878825,
+              "module": "backbone",
+              "kind": "reformat"
+            }
+          }
+        }
+      ],
+      "qps": 353.935,
+      "ms": {
+        "total": 2.8749298300000015,
+        "reformat": 0.5246408199999999,
+        "module_backbone": 1.5501312200000006,
+        "backbone_reformat": 0.40315727999999995,
+        "FP32_to_FP16": 0.0339197,
+        "conv": 1.3067594,
+        "backbone_conv": 0.5921163,
+        "conv_Half": 0.5921163,
+        "pointwise": 0.12500904,
+        "backbone_pointwise": 0.11478373999999998,
+        "FP16_to_FP16": 0.33697168,
+        "depthwise": 0.7265710000000001,
+        "backbone_depthwise": 0.3286229,
+        "depthwise_Half": 0.3286229,
+        "other": 0.18838664,
+        "backbone_other": 0.111451,
+        "module_neck": 0.6254864300000001,
+        "neck_reformat": 0.06630308,
+        "FP16_to_INT8": 0.0610498,
+        "neck_conv": 0.369879,
+        "conv_Int8": 0.7146430999999999,
+        "INT8_to_FP16": 0.00858021,
+        "neck_other": 0.01998807,
+        "neck_depthwise": 0.1685769,
+        "depthwise_Int8": 0.3979481,
+        "INT8_to_INT8": 0.02887124,
+        "module_head": 0.6993121800000001,
+        "head_depthwise": 0.2293712,
+        "head_conv": 0.34476409999999996,
+        "head_other": 0.0554729,
+        "head_reformat": 0.05444108,
+        "FP32_to_FP32": 0.05444108,
+        "head_pointwise": 0.0102147,
+        "linear_blocked8": 0.32740263000000003,
+        "remaining": 2.350289010000002
+      },
+      "formats": {
+        "depthwise": {
+          "Conv_9 + PWN(PWN(Sigmoid_10), Mul_11)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_21 + PWN(PWN(Sigmoid_22), Mul_23)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_27 + PWN(PWN(Sigmoid_28), Mul_29)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_42 + PWN(PWN(Sigmoid_43), Mul_44)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_54 + PWN(PWN(Sigmoid_55), Mul_56)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_60 + PWN(PWN(Sigmoid_61), Mul_62)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_67 + PWN(PWN(Sigmoid_68), Mul_69)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_73 + PWN(PWN(Sigmoid_74), Mul_75)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_88 + PWN(PWN(Sigmoid_89), Mul_90)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_100 + PWN(PWN(Sigmoid_101), Mul_102)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_106 + PWN(PWN(Sigmoid_107), Mul_108)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_113 + PWN(PWN(Sigmoid_114), Mul_115)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_119 + PWN(PWN(Sigmoid_120), Mul_121)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_134 + PWN(PWN(Sigmoid_135), Mul_136)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_156 + PWN(PWN(Sigmoid_157), Mul_158)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          },
+          "Conv_162 + PWN(PWN(Sigmoid_163), Mul_164)": {
+            "type": "CaskConvolution",
+            "input": "Row major linear FP16 format",
+            "output": "Row major linear FP16 format"
+          }
+        },
+        "weights": {
+          "backbone": {
+            "Half": 53
+          },
+          "neck": {
+            "Int8": 34
+          },
+          "head": {
+            "Int8": 36
+          }
+        },
+        "outputs": {
+          "811": [
+            "Row major linear FP16 format"
+          ],
+          "870": [
+            "Channel major FP16 format where channel % 8 == 0"
+          ],
+          "923": [
+            "Channel major FP16 format where channel % 8 == 0"
+          ]
+        },
+        "backbone_int8_io": []
+      },
+      "depthwise": {
+        "Conv_9": {
+          "execution": "Conv_9 + PWN(PWN(Sigmoid_10), Mul_11)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_21": {
+          "execution": "Conv_21 + PWN(PWN(Sigmoid_22), Mul_23)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_27": {
+          "execution": "Conv_27 + PWN(PWN(Sigmoid_28), Mul_29)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_42": {
+          "execution": "Conv_42 + PWN(PWN(Sigmoid_43), Mul_44)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_54": {
+          "execution": "Conv_54 + PWN(PWN(Sigmoid_55), Mul_56)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_60": {
+          "execution": "Conv_60 + PWN(PWN(Sigmoid_61), Mul_62)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_67": {
+          "execution": "Conv_67 + PWN(PWN(Sigmoid_68), Mul_69)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_73": {
+          "execution": "Conv_73 + PWN(PWN(Sigmoid_74), Mul_75)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_88": {
+          "execution": "Conv_88 + PWN(PWN(Sigmoid_89), Mul_90)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_100": {
+          "execution": "Conv_100 + PWN(PWN(Sigmoid_101), Mul_102)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_106": {
+          "execution": "Conv_106 + PWN(PWN(Sigmoid_107), Mul_108)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_113": {
+          "execution": "Conv_113 + PWN(PWN(Sigmoid_114), Mul_115)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_119": {
+          "execution": "Conv_119 + PWN(PWN(Sigmoid_120), Mul_121)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_134": {
+          "execution": "Conv_134 + PWN(PWN(Sigmoid_135), Mul_136)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_156": {
+          "execution": "Conv_156 + PWN(PWN(Sigmoid_157), Mul_158)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        },
+        "Conv_162": {
+          "execution": "Conv_162 + PWN(PWN(Sigmoid_163), Mul_164)",
+          "type": "CaskConvolution",
+          "weight": "Half",
+          "input": "Row major linear FP16 format",
+          "output": "Row major linear FP16 format"
+        }
+      },
+      "audit": {
+        "execution_layers": 200,
+        "visible_io_categories": {
+          "FP16+FP32": 1,
+          "FP16": 111,
+          "FP16+INT8": 5,
+          "INT8": 68,
+          "FP32+INT8": 6,
+          "FP32": 9
+        },
+        "reported_weight_types": {
+          "Half": 53,
+          "Int8": 70
+        },
+        "protected_convolutions": 53,
+        "meaning": "OBEY constraints plus Inspector mapping; visible I/O does not expose every internal operation.",
+        "build": {
+          "engine_sha256": "e707441e903ba0d3fc4e181eb166e0009dc9f04f5f5d73e49c09c387520ae103",
+          "config_sha256": "d2bc6c6f56dbc040eb58488d2b8286dde4260026c3acf89baefd366f4aabdddc",
+          "cache_sha256": "0d38c7637cb28dfdb2b053e6407ed354830f34733d41e7da338d70794d7e813f",
+          "cache_reads": 2,
+          "cache_writes": 0,
+          "batch_requests": 0,
+          "obey_precision_constraints": 1
+        }
+      },
+      "ort": {
+        "reference_boxes": 55,
+        "actual_boxes": 58,
+        "matched_hand_rate": 0.9818181818181818,
+        "missing": 1,
+        "extra": 4,
+        "min_iou": 0.8042809939261388,
+        "max_center_px": 12.44587224696538,
+        "max_center_normalized": 0.019446675385883405,
+        "max_score_delta": 0.10869455337524414,
+        "anchor_threshold_flips": 116,
+        "matched": 54,
+        "score_mae": 0.05203483726667321,
+        "center_mean_px": 1.1570833104347462,
+        "gate_passed": false
+      },
+      "gt": {
+        "tp": 56,
+        "fp": 2,
+        "fn": 36,
+        "ap50": 0.842870707336278,
+        "ap75": 0.3219883032645398,
+        "map": 0.4060123931656251,
+        "hits": [
+          "DEV0001/1",
+          "DEV0002/1",
+          "DEV0003/1",
+          "DEV0004/1",
+          "DEV0005/1",
+          "DEV0006/1",
+          "DEV0007/1",
+          "DEV0007/2",
+          "DEV0008/1",
+          "DEV0008/2",
+          "DEV0009/1",
+          "DEV0009/2",
+          "DEV0010/1",
+          "DEV0010/2",
+          "DEV0011/1",
+          "DEV0012/1",
+          "DEV0013/1",
+          "DEV0014/1",
+          "DEV0015/1",
+          "DEV0016/1",
+          "DEV0017/1",
+          "DEV0018/1",
+          "DEV0018/2",
+          "DEV0019/1",
+          "DEV0020/1",
+          "DEV0021/1",
+          "DEV0022/1",
+          "DEV0023/1",
+          "DEV0024/1",
+          "DEV0025/1",
+          "DEV0026/1",
+          "DEV0027/1",
+          "DEV0028/1",
+          "DEV0029/1",
+          "DEV0029/2",
+          "DEV0030/1",
+          "DEV0030/2",
+          "DEV0031/1",
+          "DEV0031/2",
+          "DEV0032/1",
+          "DEV0033/3",
+          "DEV0034/1",
+          "DEV0035/1",
+          "DEV0036/1",
+          "DEV0037/1",
+          "DEV0038/1",
+          "DEV0039/1",
+          "DEV0040/1",
+          "DEV0041/1",
+          "DEV0042/1",
+          "DEV0042/2",
+          "DEV0043/1",
+          "DEV0043/2",
+          "DEV0044/2",
+          "DEV0045/1",
+          "DEV0046/1"
+        ]
+      },
+      "sweep": {
+        "0.3": {
+          "tp": 56,
+          "fp": 2
+        },
+        "0.25": {
+          "tp": 66,
+          "fp": 14
+        },
+        "0.2": {
+          "tp": 76,
+          "fp": 55
+        },
+        "0.15": {
+          "tp": 85,
+          "fp": 130
+        },
+        "0.1": {
+          "tp": 89,
+          "fp": 306
+        },
+        "0.05": {
+          "tp": 90,
+          "fp": 1164
+        }
+      }
+    },
+    "p5": {
+      "runs": [
+        {
+          "sample": "DEV0001",
+          "iterations": 1126,
+          "qps": 331.228,
+          "compute_p50_ms": 2.97253,
+          "unstable": true,
+          "ms": {
+            "total": 3.1078309300000018,
+            "reformat": 0.6381042199999999,
+            "module_backbone": 1.5085062400000002,
+            "backbone_reformat": 0.47969927999999995,
+            "FP32_to_FP16": 0.0351477,
+            "conv": 1.4530144000000005,
+            "backbone_conv": 0.5832624,
+            "conv_Half": 0.5832624,
+            "pointwise": 0.12291881,
+            "backbone_pointwise": 0.11451526000000001,
+            "FP16_to_INT8": 0.26854810000000007,
+            "depthwise": 0.7029881000000001,
+            "backbone_depthwise": 0.21905960000000002,
+            "depthwise_Int8": 0.7029881000000001,
+            "INT8_to_FP16": 0.14223111,
+            "other": 0.19080540000000001,
+            "backbone_other": 0.11196969999999999,
+            "FP16_to_FP16": 0.05362665,
+            "module_neck": 0.7975778299999999,
+            "neck_reformat": 0.07241443,
+            "neck_conv": 0.5045657,
+            "conv_Int8": 0.8697519999999999,
+            "neck_other": 0.021848600000000003,
+            "INT8_to_INT8": 0.07760598,
+            "neck_depthwise": 0.19874909999999998,
+            "module_head": 0.8017468600000001,
+            "head_depthwise": 0.2851794,
+            "head_conv": 0.3651863000000001,
+            "head_other": 0.0569871,
+            "head_reformat": 0.08599051,
+            "FP32_to_FP32": 0.053687839999999994,
+            "head_pointwise": 0.00840355,
+            "FP16_to_FP32": 0.00725684,
+            "linear_blocked8": 0,
+            "remaining": 2.469726710000002
+          },
+          "counts": {
+            "total": 216,
+            "reformat": 49,
+            "module_backbone": 125,
+            "backbone_reformat": 37,
+            "FP32_to_FP16": 1,
+            "conv": 82,
+            "backbone_conv": 37,
+            "conv_Half": 37,
+            "pointwise": 12,
+            "backbone_pointwise": 11,
+            "FP16_to_INT8": 17,
+            "depthwise": 41,
+            "backbone_depthwise": 16,
+            "depthwise_Int8": 41,
+            "INT8_to_FP16": 16,
+            "other": 32,
+            "backbone_other": 24,
+            "FP16_to_FP16": 5,
+            "module_neck": 41,
+            "neck_reformat": 5,
+            "neck_conv": 24,
+            "conv_Int8": 45,
+            "neck_other": 2,
+            "INT8_to_INT8": 6,
+            "neck_depthwise": 10,
+            "module_head": 50,
+            "head_depthwise": 15,
+            "head_conv": 21,
+            "head_other": 6,
+            "head_reformat": 7,
+            "FP32_to_FP32": 3,
+            "head_pointwise": 1,
+            "FP16_to_FP32": 1,
+            "linear_blocked8": 0
+          },
+          "reformat_percent": 20.5321407236268,
+          "layout_layers": {}
+        },
+        {
+          "sample": "DEV0018",
+          "iterations": 1247,
+          "qps": 354.774,
+          "compute_p50_ms": 2.4536749999999996,
+          "unstable": true,
+          "ms": {
+            "total": 2.925307399999999,
+            "reformat": 0.6307123799999999,
+            "module_backbone": 1.51722514,
+            "backbone_reformat": 0.48070255,
+            "FP32_to_FP16": 0.0322401,
+            "conv": 1.3264779,
+            "backbone_conv": 0.5871852999999999,
+            "conv_Half": 0.5871852999999999,
+            "pointwise": 0.12468392,
+            "backbone_pointwise": 0.11626059,
+            "FP16_to_INT8": 0.269254,
+            "depthwise": 0.6534103,
+            "backbone_depthwise": 0.22029959999999998,
+            "depthwise_Int8": 0.6534103,
+            "INT8_to_FP16": 0.14427847000000002,
+            "other": 0.19002290000000002,
+            "backbone_other": 0.1127771,
+            "FP16_to_FP16": 0.05617601,
+            "module_neck": 0.6692011500000002,
+            "neck_reformat": 0.05236935,
+            "neck_conv": 0.4066371,
+            "conv_Int8": 0.7392925999999999,
+            "neck_other": 0.0222291,
+            "INT8_to_INT8": 0.05842529,
+            "neck_depthwise": 0.1879656,
+            "module_head": 0.7388811099999998,
+            "head_depthwise": 0.24514510000000003,
+            "head_conv": 0.33265550000000005,
+            "head_other": 0.0550167,
+            "head_reformat": 0.09764048,
+            "FP32_to_FP32": 0.06296009,
+            "head_pointwise": 0.00842333,
+            "FP16_to_FP32": 0.00737842,
+            "linear_blocked8": 0,
+            "remaining": 2.294595019999999
+          },
+          "counts": {
+            "total": 216,
+            "reformat": 49,
+            "module_backbone": 125,
+            "backbone_reformat": 37,
+            "FP32_to_FP16": 1,
+            "conv": 82,
+            "backbone_conv": 37,
+            "conv_Half": 37,
+            "pointwise": 12,
+            "backbone_pointwise": 11,
+            "FP16_to_INT8": 17,
+            "depthwise": 41,
+            "backbone_depthwise": 16,
+            "depthwise_Int8": 41,
+            "INT8_to_FP16": 16,
+            "other": 32,
+            "backbone_other": 24,
+            "FP16_to_FP16": 5,
+            "module_neck": 41,
+            "neck_reformat": 5,
+            "neck_conv": 24,
+            "conv_Int8": 45,
+            "neck_other": 2,
+            "INT8_to_INT8": 6,
+            "neck_depthwise": 10,
+            "module_head": 50,
+            "head_depthwise": 15,
+            "head_conv": 21,
+            "head_other": 6,
+            "head_reformat": 7,
+            "FP32_to_FP32": 3,
+            "head_pointwise": 1,
+            "FP16_to_FP32": 1,
+            "linear_blocked8": 0
+          },
+          "reformat_percent": 21.56055052539094,
+          "layout_layers": {}
+        },
+        {
+          "sample": "DEV0045",
+          "iterations": 1292,
+          "qps": 355.966,
+          "compute_p50_ms": 2.44958,
+          "unstable": true,
+          "ms": {
+            "total": 2.8542136300000003,
+            "reformat": 0.6075848600000002,
+            "module_backbone": 1.5143707699999989,
+            "backbone_reformat": 0.4803054700000001,
+            "FP32_to_FP16": 0.0336919,
+            "conv": 1.2844868000000003,
+            "backbone_conv": 0.5860299,
+            "conv_Half": 0.5860299,
+            "pointwise": 0.12329027000000002,
+            "backbone_pointwise": 0.11506090000000002,
+            "FP16_to_INT8": 0.2682018,
+            "depthwise": 0.6499469,
+            "backbone_depthwise": 0.22112,
+            "depthwise_Int8": 0.6499469,
+            "INT8_to_FP16": 0.14394907,
+            "other": 0.1889048,
+            "backbone_other": 0.11185450000000001,
+            "FP16_to_FP16": 0.05604054,
+            "module_neck": 0.6166357,
+            "neck_reformat": 0.051066799999999996,
+            "neck_conv": 0.3593634,
+            "conv_Int8": 0.6984569,
+            "neck_other": 0.0218389,
+            "INT8_to_INT8": 0.05693124,
+            "neck_depthwise": 0.18436660000000002,
+            "module_head": 0.72320716,
+            "head_depthwise": 0.24446030000000002,
+            "head_conv": 0.3390935,
+            "head_other": 0.0552114,
+            "head_reformat": 0.07621259,
+            "FP32_to_FP32": 0.04148589,
+            "head_pointwise": 0.00822937,
+            "FP16_to_FP32": 0.00728442,
+            "linear_blocked8": 0,
+            "remaining": 2.24662877
+          },
+          "counts": {
+            "total": 216,
+            "reformat": 49,
+            "module_backbone": 125,
+            "backbone_reformat": 37,
+            "FP32_to_FP16": 1,
+            "conv": 82,
+            "backbone_conv": 37,
+            "conv_Half": 37,
+            "pointwise": 12,
+            "backbone_pointwise": 11,
+            "FP16_to_INT8": 17,
+            "depthwise": 41,
+            "backbone_depthwise": 16,
+            "depthwise_Int8": 41,
+            "INT8_to_FP16": 16,
+            "other": 32,
+            "backbone_other": 24,
+            "FP16_to_FP16": 5,
+            "module_neck": 41,
+            "neck_reformat": 5,
+            "neck_conv": 24,
+            "conv_Int8": 45,
+            "neck_other": 2,
+            "INT8_to_INT8": 6,
+            "neck_depthwise": 10,
+            "module_head": 50,
+            "head_depthwise": 15,
+            "head_conv": 21,
+            "head_other": 6,
+            "head_reformat": 7,
+            "FP32_to_FP32": 3,
+            "head_pointwise": 1,
+            "FP16_to_FP32": 1,
+            "linear_blocked8": 0
+          },
+          "reformat_percent": 21.287294462257897,
+          "layout_layers": {}
+        }
+      ],
+      "qps": 354.774,
+      "ms": {
+        "total": 2.925307399999999,
+        "reformat": 0.6307123799999999,
+        "module_backbone": 1.5143707699999989,
+        "backbone_reformat": 0.4803054700000001,
+        "FP32_to_FP16": 0.0336919,
+        "conv": 1.3264779,
+        "backbone_conv": 0.5860299,
+        "conv_Half": 0.5860299,
+        "pointwise": 0.12329027000000002,
+        "backbone_pointwise": 0.11506090000000002,
+        "FP16_to_INT8": 0.26854810000000007,
+        "depthwise": 0.6534103,
+        "backbone_depthwise": 0.22029959999999998,
+        "depthwise_Int8": 0.6534103,
+        "INT8_to_FP16": 0.14394907,
+        "other": 0.19002290000000002,
+        "backbone_other": 0.11196969999999999,
+        "FP16_to_FP16": 0.05604054,
+        "module_neck": 0.6692011500000002,
+        "neck_reformat": 0.05236935,
+        "neck_conv": 0.4066371,
+        "conv_Int8": 0.7392925999999999,
+        "neck_other": 0.021848600000000003,
+        "INT8_to_INT8": 0.05842529,
+        "neck_depthwise": 0.1879656,
+        "module_head": 0.7388811099999998,
+        "head_depthwise": 0.24514510000000003,
+        "head_conv": 0.3390935,
+        "head_other": 0.0552114,
+        "head_reformat": 0.08599051,
+        "FP32_to_FP32": 0.053687839999999994,
+        "head_pointwise": 0.00840355,
+        "FP16_to_FP32": 0.00728442,
+        "linear_blocked8": 0,
+        "remaining": 2.294595019999999
+      },
+      "formats": {
+        "depthwise": {
+          "Conv_9 + PWN(PWN(Sigmoid_10), Mul_11)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          },
+          "Conv_21 + PWN(PWN(Sigmoid_22), Mul_23)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          },
+          "Conv_27 + PWN(PWN(Sigmoid_28), Mul_29)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          },
+          "Conv_42 + PWN(PWN(Sigmoid_43), Mul_44)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          },
+          "Conv_54 + PWN(PWN(Sigmoid_55), Mul_56)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          },
+          "Conv_60 + PWN(PWN(Sigmoid_61), Mul_62)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          },
+          "Conv_67 + PWN(PWN(Sigmoid_68), Mul_69)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          },
+          "Conv_73 + PWN(PWN(Sigmoid_74), Mul_75)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          },
+          "Conv_88 + PWN(PWN(Sigmoid_89), Mul_90)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Four wide channel vectorized row major Int8 format",
+            "output": "Four wide channel vectorized row major Int8 format"
+          },
+          "Conv_100 + PWN(PWN(Sigmoid_101), Mul_102)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Four wide channel vectorized row major Int8 format",
+            "output": "Four wide channel vectorized row major Int8 format"
+          },
+          "Conv_106 + PWN(PWN(Sigmoid_107), Mul_108)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          },
+          "Conv_113 + PWN(PWN(Sigmoid_114), Mul_115)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Four wide channel vectorized row major Int8 format",
+            "output": "Four wide channel vectorized row major Int8 format"
+          },
+          "Conv_119 + PWN(PWN(Sigmoid_120), Mul_121)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          },
+          "Conv_134 + PWN(PWN(Sigmoid_135), Mul_136)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          },
+          "Conv_156 + PWN(PWN(Sigmoid_157), Mul_158)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          },
+          "Conv_162 + PWN(PWN(Sigmoid_163), Mul_164)": {
+            "type": "CudaDepthwiseConvolution",
+            "input": "Thirty-two wide channel vectorized row major Int8 format",
+            "output": "Thirty-two wide channel vectorized row major Int8 format"
+          }
+        },
+        "weights": {
+          "backbone": {
+            "Half": 37,
+            "Int8": 16
+          },
+          "neck": {
+            "Int8": 34
+          },
+          "head": {
+            "Int8": 36
+          }
+        },
+        "outputs": {
+          "811": [
+            "Four wide channel vectorized row major Int8 format"
+          ],
+          "870": [
+            "Thirty-two wide channel vectorized row major Int8 format"
+          ],
+          "923": [
+            "Channel major FP16 format where channel % 8 == 0"
+          ]
+        },
+        "backbone_int8_io": [
+          "Conv_9 + PWN(PWN(Sigmoid_10), Mul_11)",
+          "Conv_21 + PWN(PWN(Sigmoid_22), Mul_23)",
+          "Conv_27 + PWN(PWN(Sigmoid_28), Mul_29)",
+          "Conv_42 + PWN(PWN(Sigmoid_43), Mul_44)",
+          "Conv_54 + PWN(PWN(Sigmoid_55), Mul_56)",
+          "Conv_60 + PWN(PWN(Sigmoid_61), Mul_62)",
+          "Conv_67 + PWN(PWN(Sigmoid_68), Mul_69)",
+          "Conv_73 + PWN(PWN(Sigmoid_74), Mul_75)",
+          "Conv_88 + PWN(PWN(Sigmoid_89), Mul_90)",
+          "Conv_100 + PWN(PWN(Sigmoid_101), Mul_102)",
+          "Conv_106 + PWN(PWN(Sigmoid_107), Mul_108)",
+          "Conv_113 + PWN(PWN(Sigmoid_114), Mul_115)",
+          "Conv_119 + PWN(PWN(Sigmoid_120), Mul_121)",
+          "Conv_134 + PWN(PWN(Sigmoid_135), Mul_136)",
+          "Conv_156 + PWN(PWN(Sigmoid_157), Mul_158)",
+          "Conv_162 + PWN(PWN(Sigmoid_163), Mul_164)"
+        ]
+      },
+      "depthwise": {
+        "Conv_9": {
+          "execution": "Conv_9 + PWN(PWN(Sigmoid_10), Mul_11)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        },
+        "Conv_21": {
+          "execution": "Conv_21 + PWN(PWN(Sigmoid_22), Mul_23)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        },
+        "Conv_27": {
+          "execution": "Conv_27 + PWN(PWN(Sigmoid_28), Mul_29)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        },
+        "Conv_42": {
+          "execution": "Conv_42 + PWN(PWN(Sigmoid_43), Mul_44)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        },
+        "Conv_54": {
+          "execution": "Conv_54 + PWN(PWN(Sigmoid_55), Mul_56)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        },
+        "Conv_60": {
+          "execution": "Conv_60 + PWN(PWN(Sigmoid_61), Mul_62)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        },
+        "Conv_67": {
+          "execution": "Conv_67 + PWN(PWN(Sigmoid_68), Mul_69)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        },
+        "Conv_73": {
+          "execution": "Conv_73 + PWN(PWN(Sigmoid_74), Mul_75)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        },
+        "Conv_88": {
+          "execution": "Conv_88 + PWN(PWN(Sigmoid_89), Mul_90)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Four wide channel vectorized row major Int8 format",
+          "output": "Four wide channel vectorized row major Int8 format"
+        },
+        "Conv_100": {
+          "execution": "Conv_100 + PWN(PWN(Sigmoid_101), Mul_102)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Four wide channel vectorized row major Int8 format",
+          "output": "Four wide channel vectorized row major Int8 format"
+        },
+        "Conv_106": {
+          "execution": "Conv_106 + PWN(PWN(Sigmoid_107), Mul_108)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        },
+        "Conv_113": {
+          "execution": "Conv_113 + PWN(PWN(Sigmoid_114), Mul_115)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Four wide channel vectorized row major Int8 format",
+          "output": "Four wide channel vectorized row major Int8 format"
+        },
+        "Conv_119": {
+          "execution": "Conv_119 + PWN(PWN(Sigmoid_120), Mul_121)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        },
+        "Conv_134": {
+          "execution": "Conv_134 + PWN(PWN(Sigmoid_135), Mul_136)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        },
+        "Conv_156": {
+          "execution": "Conv_156 + PWN(PWN(Sigmoid_157), Mul_158)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        },
+        "Conv_162": {
+          "execution": "Conv_162 + PWN(PWN(Sigmoid_163), Mul_164)",
+          "type": "CudaDepthwiseConvolution",
+          "weight": "Int8",
+          "input": "Thirty-two wide channel vectorized row major Int8 format",
+          "output": "Thirty-two wide channel vectorized row major Int8 format"
+        }
+      },
+      "audit": {
+        "execution_layers": 216,
+        "visible_io_categories": {
+          "FP16+FP32": 2,
+          "FP16": 78,
+          "FP16+INT8": 36,
+          "INT8": 88,
+          "FP32+INT8": 3,
+          "FP32": 9
+        },
+        "reported_weight_types": {
+          "Half": 37,
+          "Int8": 86
+        },
+        "protected_convolutions": 37,
+        "meaning": "OBEY constraints plus Inspector mapping; visible I/O does not expose every internal operation.",
+        "build": {
+          "engine_sha256": "da476552d70c91adde3152bfcd092d759c1ef742005c6a6f7c8d312f0144aae1",
+          "config_sha256": "3679bb3d10ab54dd4d34dab6bbde32e64713453e760fc73e695a5e99787e02d2",
+          "cache_sha256": "0d38c7637cb28dfdb2b053e6407ed354830f34733d41e7da338d70794d7e813f",
+          "cache_reads": 2,
+          "cache_writes": 0,
+          "batch_requests": 0,
+          "obey_precision_constraints": 1
+        }
+      },
+      "ort": {
+        "reference_boxes": 55,
+        "actual_boxes": 40,
+        "matched_hand_rate": 0.7090909090909091,
+        "missing": 16,
+        "extra": 1,
+        "min_iou": 0.7165384013043639,
+        "max_center_px": 11.561553696451965,
+        "max_center_normalized": 0.018064927650706195,
+        "max_score_delta": 0.23758643865585327,
+        "anchor_threshold_flips": 287,
+        "matched": 39,
+        "score_mae": 0.13135777266129203,
+        "center_mean_px": 2.921704990869005,
+        "gate_passed": false
+      },
+      "gt": {
+        "tp": 39,
+        "fp": 1,
+        "fn": 53,
+        "ap50": 0.7683487541902854,
+        "ap75": 0.2983127139728876,
+        "map": 0.3528072650823717,
+        "hits": [
+          "DEV0001/1",
+          "DEV0002/1",
+          "DEV0003/1",
+          "DEV0004/1",
+          "DEV0005/1",
+          "DEV0007/2",
+          "DEV0009/1",
+          "DEV0010/2",
+          "DEV0011/1",
+          "DEV0012/1",
+          "DEV0013/1",
+          "DEV0014/1",
+          "DEV0015/1",
+          "DEV0016/1",
+          "DEV0017/1",
+          "DEV0018/1",
+          "DEV0019/1",
+          "DEV0020/1",
+          "DEV0023/1",
+          "DEV0026/1",
+          "DEV0027/1",
+          "DEV0028/1",
+          "DEV0029/1",
+          "DEV0030/2",
+          "DEV0032/1",
+          "DEV0034/1",
+          "DEV0035/1",
+          "DEV0037/1",
+          "DEV0038/1",
+          "DEV0039/1",
+          "DEV0040/1",
+          "DEV0041/1",
+          "DEV0042/1",
+          "DEV0042/2",
+          "DEV0043/1",
+          "DEV0043/2",
+          "DEV0044/2",
+          "DEV0045/1",
+          "DEV0046/1"
+        ]
+      },
+      "sweep": {
+        "0.3": {
+          "tp": 39,
+          "fp": 1
+        },
+        "0.25": {
+          "tp": 57,
+          "fp": 13
+        },
+        "0.2": {
+          "tp": 66,
+          "fp": 30
+        },
+        "0.15": {
+          "tp": 76,
+          "fp": 94
+        },
+        "0.1": {
+          "tp": 85,
+          "fp": 318
+        },
+        "0.05": {
+          "tp": 87,
+          "fp": 1494
+        }
+      },
+      "fp16_lost": [
+        "DEV0006/1",
+        "DEV0007/1",
+        "DEV0008/2",
+        "DEV0009/2",
+        "DEV0010/1",
+        "DEV0018/2",
+        "DEV0021/1",
+        "DEV0022/1",
+        "DEV0025/1",
+        "DEV0029/2",
+        "DEV0030/1",
+        "DEV0031/1",
+        "DEV0031/2",
+        "DEV0033/3",
+        "DEV0036/1",
+        "DEV0041/2"
+      ],
+      "fp16_gained": [],
+      "p3_lost": [
+        "DEV0006/1",
+        "DEV0007/1",
+        "DEV0008/1",
+        "DEV0008/2",
+        "DEV0009/2",
+        "DEV0010/1",
+        "DEV0018/2",
+        "DEV0021/1",
+        "DEV0022/1",
+        "DEV0024/1",
+        "DEV0025/1",
+        "DEV0029/2",
+        "DEV0030/1",
+        "DEV0031/1",
+        "DEV0031/2",
+        "DEV0033/3",
+        "DEV0036/1"
+      ],
+      "p3_gained": []
+    }
+  },
+  "swaps": {
+    "p3_boxes_p5_scores": {
+      "0.3": {
+        "tp": 39,
+        "fp": 0
+      },
+      "0.25": {
+        "tp": 56,
+        "fp": 15
+      },
+      "0.2": {
+        "tp": 69,
+        "fp": 37
+      },
+      "0.15": {
+        "tp": 78,
+        "fp": 105
+      },
+      "0.1": {
+        "tp": 88,
+        "fp": 354
+      },
+      "0.05": {
+        "tp": 89,
+        "fp": 1537
+      }
+    },
+    "p5_boxes_p3_scores": {
+      "0.3": {
+        "tp": 55,
+        "fp": 20
+      },
+      "0.25": {
+        "tp": 66,
+        "fp": 45
+      },
+      "0.2": {
+        "tp": 79,
+        "fp": 103
+      },
+      "0.15": {
+        "tp": 83,
+        "fp": 205
+      },
+      "0.1": {
+        "tp": 88,
+        "fp": 467
+      },
+      "0.05": {
+        "tp": 88,
+        "fp": 1470
+      }
+    }
+  },
+  "validation_used": false,
+  "gt_sha256": "6d60e32a94799ddb71033e30311efea628417a9177f1d607d427036fa1c35d84",
+  "analysis": {
+    "report_h4_depthwise.py": "b3b25498da913cc7711524769ba0f4e794c710403c3a157395864f1b6b5e313e",
+    "report_constraints.py": "c31782227536761575d3650077e225a4efa7a00e42231cc347330d8c4514388b",
+    "evaluate_h4.py": "d6cdd27e2811092fe559c7d87d090027eaf8d9badc4ebcc505ff8812f81dc4e3",
+    "analyze_combined_fp16.py": "3ab81dc1a78d8084a59efe049f59738afddc7f1920b3f5e84c448c5501a9fdca",
+    "report_h4_profile.py": "8515cc1c75665603f8ad71bad37156c152185d15b44f6af1c80d286ab93bb2b1"
+  },
+  "input_lock_sha256": "d8aaaf0bcf30e0188b12060f4da364e86d3f46db4d256e883b8ab83f71366bc9",
+  "profile_sha256": "968316178d8817ad51d7a77994912b12724d48f2b6617b387ad50b529258c317"
+}
