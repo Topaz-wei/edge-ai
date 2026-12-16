@@ -29,3 +29,7 @@ target_link_libraries(rtmdet_minmax PRIVATE rtmdet_calibrator)
 # D1/D2范围干预：通过公共Builder回调应用模型侧范围，不改历史构建入口。
 add_executable(rtmdet_range_intervention apps/build_range_intervention.cpp)
 target_link_libraries(rtmdet_range_intervention PRIVATE rtmdet_calibrator)
+
+# 模块级高精度回退实验，独立输出并审计层约束。
+add_executable(rtmdet_selective_fp16 apps/build_selective_fp16.cpp)
+target_link_libraries(rtmdet_selective_fp16 PRIVATE rtmdet_calibrator)

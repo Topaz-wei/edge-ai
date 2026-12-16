@@ -272,3 +272,5 @@ tensorrt-rtmdet-hand/engines/
 tensorrt-rtmdet-hand/experiments/
 !tensorrt-rtmdet-hand/benchmarks/h3-network-range-audit.json
 !tensorrt-rtmdet-hand/benchmarks/h3-range-intervention.json
+!tensorrt-rtmdet-hand/benchmarks/h3-selective-fp16.json
+!tensorrt-rtmdet-hand/benchmarks/h3-combined-fp16.json
