@@ -1,0 +1,165 @@
+<!doctype html><html lang="zh"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>H4.2 驾驶员双手审核</title>
+<style>
+body{margin:2vw auto;width:94%;max-width:1080px;font:16px/1.55 system-ui;color:#183342;background:#f1f5f6}
+main{display:flex;flex-wrap:wrap;gap:24px}section{flex:1;min-width:290px}
+canvas{width:min(94vw,47vh,470px);height:auto;touch-action:none;cursor:crosshair;border-radius:8px}
+button,select,label{font:inherit;padding:6px 10px;border:1px solid #bad0d6;background:white;border-radius:6px;cursor:pointer;display:inline-block;margin:3px}
+button:hover,label:hover{background:#dcf4ee}button.on{background:#146758;color:white}
+article{background:white;padding:16px;border-radius:10px;margin:10px 0}
+h2,h3,p{margin:8px 0}small{color:#476476}table{width:100%;text-align:right;font-variant-numeric:tabular-nums}td,th{border-bottom:1px solid #dee6e9;padding:5px}
+</style>
+<h2>H4.2　驾驶员双手审核</h2>
+<main><div><canvas width="720" height="1280" id="photo"></canvas></div><section>
+<button id="prev">上一张</button><select id="jump"></select><button id="next">下一张</button>
+<article><b id="status"></b><p>框住驾驶员双手可见部分，含指尖、掌根，止于腕部。不补画遮挡处。其他人的手标为忽略。空图也需核实。</p>
+<small>绿色为驾驶员，橙色为忽略。拖动框内移动，拖角调整，空白处拖动新增。重叠时用下方按钮选框。编辑后需重新确认。</small>
+<div id="list"></div><div id="tags"></div><button id="remove">删除选中框</button><button id="restore">恢复本图草稿</button>
+<p><button class="on" id="confirm">确认本图并继续</button><button id="pending">首张待审核</button></p></article>
+<button id="save">导出标注与结果</button><label>导入进度<input hidden type="file" id="load" accept=".json"></label>
+<p id="note"></p><small>定期导出 JSON 备份。预标来自原图目视估计，需逐张核对。全部确认后可对照预测并查看正式统计。</small>
+<p>预测叠加（蓝色）<select id="compare"><option value="">关闭</option></select></p>
+</section></main><div id="report"></div>
+<script>
+/*METRICS*/
+const data=/*DATA*/
+const el=id=>document.getElementById(id)
+const canvas=el('photo'),ctx=canvas.getContext('2d')
+ctx.scale(2,2)
+const key='h4-driver-v1-'+data.frames[0].sha256
+let frames=structuredClone(data.frames),index=0,selected=0,drag=null
+const frame=()=>frames[index]
+const active=()=>frame().hands[selected]
+const valid=rows=>Array.isArray(rows)&&rows.length===data.frames.length&&rows.every((r,i)=>
+ r.id===data.frames[i].id&&r.sha256===data.frames[i].sha256&&typeof r.reviewed==='boolean'&&Array.isArray(r.hands)&&
+ r.hands.every(h=>Array.isArray(h.box)&&h.box.length===4&&h.box.every(Number.isFinite)&&h.box[0]>=0&&h.box[1]>=0&&h.box[2]<=360&&h.box[3]<=640&&h.box[0]<h.box[2]&&h.box[1]<h.box[3]&&typeof h.ignore==='boolean'))
+try{
+ const saved=JSON.parse(localStorage.getItem(key))
+ if(valid(saved)) frames=saved
+}catch{}
+const image=new Image()
+image.onload=draw
+for(const mode of Object.keys(data.predictions))el('compare').add(new Option(mode,mode))
+function draw(){
+ if(!image.naturalWidth)return
+ ctx.drawImage(image,0,0,360,640)
+ function outline([x,y,r,b],color,text,focus){
+  ctx.strokeStyle=ctx.fillStyle=color
+  ctx.lineWidth=focus?2:1
+  ctx.strokeRect(x,y,r-x,b-y)
+  ctx.font='bold 12px sans-serif'
+  ctx.fillText(text,x,Math.max(12,y-4))
+  if(focus)for(const a of [x,r])for(const c of [y,b])ctx.fillRect(a-3,c-3,6,6)
+ }
+ frame().hands.forEach((h,i)=>outline(h.box,h.ignore?'#ffae37':'#39ffaa',String(i+1),i===selected))
+ const mode=el('compare').value
+ if(mode)for(const b of data.predictions[mode][index])if(b[4]>Math.fround(.3))outline(b,'#48bbff',b[4].toFixed(3))
+}
+function refresh(){
+ const count=frames.filter(f=>f.reviewed).length
+ el('jump').replaceChildren(...frames.map((f,i)=>new Option(f.id+(f.reviewed?' ✓':''),i,false,i===index)))
+ el('status').textContent='已确认 '+count+' / '+frames.length+'　'+(frame().reviewed?'本图已确认':'本图待核对')
+ el('list').replaceChildren()
+ frame().hands.forEach((h,i)=>{
+  const b=document.createElement('button')
+  b.textContent=(i+1)+(h.ignore?' 忽略':' 驾驶员')+' '+h.box.join(',')
+  b.className=i===selected?'on':''
+  b.onclick=()=>{selected=i;refresh()}
+  el('list').append(b)
+ })
+ el('tags').replaceChildren()
+ if(active())for(const [k,title] of Object.entries({ignore:'忽略',occluded:'遮挡',truncated:'截断',difficult:'困难'})){
+  const l=document.createElement('label'),c=document.createElement('input')
+  c.type='checkbox';c.checked=!!active()[k]
+  c.onchange=()=>{active()[k]=c.checked;edit()}
+  l.append(c,title);el('tags').append(l)
+ }
+ el('compare').disabled=count!==frames.length
+ if(el('compare').disabled)el('compare').value=''
+ el('report').innerHTML=''
+ if(!el('compare').disabled){
+  const rows=metrics(frames,data.predictions)
+  el('report').innerHTML='<h3>人工确认后 · 驾驶员双手</h3><p>业务分数 &gt; 0.3，IoU ≥ 0.5。AP 使用分数 &gt; 0.05 的 NMS 输出，101 点插值。</p><table><tr><th>模型<th>TP<th>FP<th>FN<th>Precision<th>Recall<th>AP50<th>AP75<th>AP50–95</tr>'+
+   Object.entries(rows).map(([k,r])=>'<tr><td>'+k+'<td>'+[r.tp,r.fp,r.fn,...[r.precision,r.recall,r.ap50,r.ap75,r.map].map(v=>v==null?'—':(100*v).toFixed(1)+'%')].join('<td>')+'</tr>').join('')+'</table>'
+ }
+ try{localStorage.setItem(key,JSON.stringify(frames));el('note').textContent='已在本机浏览器保存进度'}catch{el('note').textContent='本地保存不可用，请导出备份'}
+ draw()
+}
+function edit(){frame().reviewed=false;refresh()}
+function go(i){
+ index=Math.max(0,Math.min(frames.length-1,i));selected=0;drag=null
+ image.src='data:image/jpeg;base64,'+data.images[index];refresh()
+}
+function point(e){
+ const r=canvas.getBoundingClientRect()
+ return [Math.round(Math.max(0,Math.min(360,(e.clientX-r.left)*360/r.width))),Math.round(Math.max(0,Math.min(640,(e.clientY-r.top)*640/r.height)))]
+}
+canvas.onpointerdown=e=>{
+ const [x,y]=point(e)
+ canvas.setPointerCapture(e.pointerId)
+ const old=structuredClone(frame().hands)
+ const order=[selected,...old.map((_,i)=>i).filter(i=>i!==selected)]
+ for(const i of order){
+  if(!old[i])continue
+  const b=old[i].box
+  for(const a of [0,2])for(const c of [1,3])if(Math.hypot(x-b[a],y-b[c])<9){
+   selected=i;drag={old,origin:[b[2-a],b[4-c]]};return
+  }
+  if(x>=b[0]&&x<=b[2]&&y>=b[1]&&y<=b[3]){
+   selected=i;drag={old,x,y};draw();return
+  }
+ }
+ selected=old.length;drag={old,origin:[x,y]}
+ frame().hands.push({box:[x,y,x,y],ignore:false})
+}
+canvas.onpointermove=e=>{
+ if(!drag)return
+ const [x,y]=point(e)
+ if(drag.origin){
+  const [a,b]=drag.origin
+  active().box=[Math.min(a,x),Math.min(b,y),Math.max(a,x),Math.max(b,y)]
+ }else{
+  const [a,b,r,t]=drag.old[selected].box
+  const dx=Math.max(-a,Math.min(360-r,x-drag.x)),dy=Math.max(-b,Math.min(640-t,y-drag.y))
+  active().box=[a+dx,b+dy,r+dx,t+dy]
+ }
+ draw()
+}
+canvas.onpointerup=canvas.onpointercancel=e=>{
+ if(!drag)return
+ const b=active().box
+ if(e.type==='pointercancel'||b[2]-b[0]<2||b[3]-b[1]<2)frame().hands=drag.old
+ const changed=JSON.stringify(frame().hands)!==JSON.stringify(drag.old)
+ drag=null
+ if(!active())selected=0
+ changed?edit():refresh()
+}
+el('compare').onchange=draw
+el('prev').onclick=()=>go(index-1)
+el('next').onclick=()=>go(index+1)
+el('jump').onchange=e=>go(+e.target.value)
+el('pending').onclick=()=>{const i=frames.findIndex(f=>!f.reviewed);if(i>=0)go(i)}
+el('restore').onclick=()=>{frames[index]=structuredClone(data.frames[index]);go(index)}
+el('remove').onclick=()=>{if(active()){frame().hands.splice(selected,1);selected=0;edit()}}
+el('confirm').onclick=()=>{
+ frame().reviewed=true
+ const next=frames.findIndex((f,i)=>!f.reviewed&&i>index)
+ if(next>=0)go(next)
+ else{refresh();el('pending').click()}
+}
+el('save').onclick=()=>{
+ const done=frames.every(f=>f.reviewed)
+ const out={scope:'driver',format:'xyxy 360x640',frames,results:done?metrics(frames,data.predictions):null}
+ const link=document.createElement('a')
+ link.href=URL.createObjectURL(new Blob([JSON.stringify(out,null,2)],{type:'application/json'}))
+ link.download=done?'driver-reviewed.json':'driver-progress.json';link.click()
+}
+el('load').onchange=async e=>{
+ try{
+  const saved=JSON.parse(await e.target.files[0].text())
+  if(saved.scope!=='driver'||!valid(saved.frames))throw Error()
+  frames=saved.frames;go(0)
+ }catch{alert('文件与本批图片或坐标不匹配')}
+}
+go(0)
+</script></html>

@@ -276,4 +276,7 @@ tensorrt-rtmdet-hand/experiments/
 !tensorrt-rtmdet-hand/benchmarks/h3-combined-fp16.json
 !tensorrt-rtmdet-hand/benchmarks/h3-local-fp16.json
 !tensorrt-rtmdet-hand/benchmarks/h3-stage-int8.json
+!tensorrt-rtmdet-hand/benchmarks/h4-draft.json
+!tensorrt-rtmdet-hand/benchmarks/h4-reviewed.json
+!tensorrt-rtmdet-hand/datasets/driver-reviewed.json
 !tensorrt-rtmdet-hand/benchmarks/h3-qdq-*.json

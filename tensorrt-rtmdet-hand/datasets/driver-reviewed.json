@@ -1,0 +1,1935 @@
+{
+  "scope": "driver",
+  "format": "xyxy 360x640",
+  "frames": [
+    {
+      "id": "DEV0001",
+      "sha256": "f4428a682922ea577c35f8966c9d27937cd51d01cc9d8c997a11b406ae4dacf5",
+      "hands": [
+        {
+          "box": [
+            160,
+            377,
+            283,
+            521
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            100,
+            350,
+            140,
+            414
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            341,
+            143,
+            360,
+            177
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": true,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0002",
+      "sha256": "41243f9b710e406041838037fcb397efc89cc6f9129e0818caf6c4672dc62cb4",
+      "hands": [
+        {
+          "box": [
+            218,
+            239,
+            351,
+            366
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            99,
+            350,
+            140,
+            414
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0003",
+      "sha256": "977ee06b3e0e111adb5699c8b1f9c8273b6aa95942fb575fed36fc01603a66fa",
+      "hands": [
+        {
+          "box": [
+            217,
+            115,
+            360,
+            293
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": true,
+          "difficult": false
+        },
+        {
+          "box": [
+            103,
+            350,
+            143,
+            414
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0004",
+      "sha256": "613ea20bf53477bb7e1494e204159c1882a9df6150a90e908d9a57f3ef89d601",
+      "hands": [
+        {
+          "box": [
+            217,
+            130,
+            360,
+            302
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": true,
+          "difficult": false
+        },
+        {
+          "box": [
+            103,
+            350,
+            143,
+            414
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0005",
+      "sha256": "f99905580ac17e1f6c6f6d0869f2cddb786c4a198595fc4beb74f352a24db8da",
+      "hands": [
+        {
+          "box": [
+            242,
+            110,
+            360,
+            270
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": true,
+          "difficult": false
+        },
+        {
+          "box": [
+            103,
+            350,
+            143,
+            414
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0006",
+      "sha256": "cecc912c4f00ba7b749f730da4e09216077b9a7403949a3439bf6c1c768abff4",
+      "hands": [
+        {
+          "box": [
+            231,
+            103,
+            360,
+            282
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": true,
+          "difficult": false
+        },
+        {
+          "box": [
+            103,
+            350,
+            143,
+            414
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0007",
+      "sha256": "56491913a74f7f5e42898e1218f98870865fd9f8d1a053a0e4f57e7372f8e43c",
+      "hands": [
+        {
+          "box": [
+            48,
+            145,
+            135,
+            249
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            133,
+            367,
+            207,
+            410
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0008",
+      "sha256": "675564e56b873518530a72c028bf61b965e4e41238eebe8920c06f93a4fb4317",
+      "hands": [
+        {
+          "box": [
+            51,
+            143,
+            128,
+            239
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            130,
+            362,
+            202,
+            411
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0009",
+      "sha256": "59dacfc5c87799c04d9dbe708549469cc2762c653311e5d4e0d044442226e4f4",
+      "hands": [
+        {
+          "box": [
+            143,
+            108,
+            242,
+            224
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            129,
+            345,
+            193,
+            400
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0010",
+      "sha256": "6625977d29e08c3871893ac30ddcb9507bb394d05b5599f2580b23c5199de0b7",
+      "hands": [
+        {
+          "box": [
+            147,
+            96,
+            262,
+            228
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            129,
+            345,
+            193,
+            400
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0011",
+      "sha256": "454c267e5dddf91488996171ea7ec85ce76977be9bdd3981f11bc03a1a3408e8",
+      "hands": [
+        {
+          "box": [
+            176,
+            115,
+            299,
+            235
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0012",
+      "sha256": "58703c931f374c9966370d229322fc78b2259bddc1a2a7bd255973e0fdd31bd0",
+      "hands": [
+        {
+          "box": [
+            284,
+            350,
+            360,
+            489
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": true,
+          "difficult": false
+        },
+        {
+          "box": [
+            101,
+            347,
+            142,
+            412
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0013",
+      "sha256": "3e6a3f93cfbda2f367f77b0b03f20f919141f6b069ef474b7b127cbeb06b91eb",
+      "hands": [
+        {
+          "box": [
+            161,
+            116,
+            274,
+            229
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0014",
+      "sha256": "24e25bc6eb0adc19bd5af4ea30db0d936ee2ad04be112956bd3f10bd37037773",
+      "hands": [
+        {
+          "box": [
+            222,
+            136,
+            350,
+            250
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0015",
+      "sha256": "cf5fb9ab1716a0a6c4c325e6f9b520a59bb98a7a8c9278879fbb2472cc427911",
+      "hands": [
+        {
+          "box": [
+            210,
+            233,
+            322,
+            344
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0016",
+      "sha256": "8659a66e5c34b328da39747a783861361080bcb0d74fafba28ca268b9da4a23c",
+      "hands": [
+        {
+          "box": [
+            178,
+            290,
+            284,
+            382
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0017",
+      "sha256": "d8a20913359df2bbe7682d9b1cef06d5bd97f3fed77f7737434af9096ef0f09d",
+      "hands": [
+        {
+          "box": [
+            137,
+            352,
+            231,
+            440
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": true,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0018",
+      "sha256": "f2c6335d22f26e662abd4ad8a9c04283a79dc3027700f0f7316657296c6f2674",
+      "hands": [
+        {
+          "box": [
+            105,
+            334,
+            196,
+            416
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0019",
+      "sha256": "974600c6d0342d69bd1eaf486e6b5bbb0e26c5e80ead08f239ae4e236426c79d",
+      "hands": [
+        {
+          "box": [
+            93,
+            309,
+            203,
+            426
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0020",
+      "sha256": "912f1255c5dc1c67174acb58d09dd7f33b13525bc5586bb03b4e29b4c2cfa465",
+      "hands": [
+        {
+          "box": [
+            191,
+            257,
+            318,
+            410
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0021",
+      "sha256": "829f50922781f58d110999e00b20f084f117eea8760823dd29145ab4fab38376",
+      "hands": [
+        {
+          "box": [
+            258,
+            244,
+            360,
+            402
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": true,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0022",
+      "sha256": "dfba02672cf2f4c888a6c5a9438a74d652c26ca3aac1d9b077ff5eaff5fad074",
+      "hands": [
+        {
+          "box": [
+            225,
+            125,
+            360,
+            358
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": true,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0023",
+      "sha256": "0b81edd4c769f915f1776e3d2af8c471d4df1da3b7963a3617f528791b3fa5b0",
+      "hands": [
+        {
+          "box": [
+            269,
+            381,
+            360,
+            496
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            102,
+            354,
+            144,
+            414
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            333,
+            133,
+            360,
+            160
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": true,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0024",
+      "sha256": "acf54f66d2159587f5675d2d93f79bfa67eb9822c3703c602bc4dd32a5365e98",
+      "hands": [
+        {
+          "box": [
+            155,
+            145,
+            248,
+            257
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": true,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0025",
+      "sha256": "c45def829128a3e491e62eb2d4385fda95709d212c11aaed8b49ba0751e6b0e8",
+      "hands": [
+        {
+          "box": [
+            97,
+            160,
+            209,
+            268
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            344,
+            150,
+            405
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0026",
+      "sha256": "a60c5153664374e21b77d7ec6a7a32d393d0ebbdb8af7605b94115d0b2904e3f",
+      "hands": [
+        {
+          "box": [
+            230,
+            291,
+            324,
+            391
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            112,
+            341,
+            154,
+            400
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0027",
+      "sha256": "f58611190b88233bc84d58cd0f1994985cc656c3d59fe49b3f4b46b81ee85aa0",
+      "hands": [
+        {
+          "box": [
+            264,
+            292,
+            354,
+            399
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            112,
+            341,
+            154,
+            400
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0028",
+      "sha256": "8496afb27d65af5ee325d98b147b080ca45affc252d35efbecc36ae89049cb7f",
+      "hands": [
+        {
+          "box": [
+            227,
+            355,
+            308,
+            454
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            112,
+            341,
+            154,
+            400
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0029",
+      "sha256": "86bbcba68fe1177d67daaf748b29d73aa707c1f3ab4c5dda3f2256e5b9e01ae1",
+      "hands": [
+        {
+          "box": [
+            81,
+            304,
+            160,
+            385
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            140,
+            361,
+            211,
+            403
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0030",
+      "sha256": "d471e8f70da839a6abbf7976615d9acbc3016f3bdc5d2859a8582b34f392804d",
+      "hands": [
+        {
+          "box": [
+            60,
+            281,
+            146,
+            361
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            140,
+            361,
+            211,
+            407
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0031",
+      "sha256": "c17b7733a9184c0b716c7eb08d456414dc1cad2fbc1b1ccf0cf7d54624bbbafb",
+      "hands": [
+        {
+          "box": [
+            109,
+            252,
+            173,
+            332
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            138,
+            346,
+            196,
+            395
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0032",
+      "sha256": "4fe7b4ae3c92f43b2cd147c74fc13cd6c5f449dfba5c6ec9984275cbc11cdd6e",
+      "hands": [
+        {
+          "box": [
+            65,
+            251,
+            203,
+            358
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            138,
+            346,
+            196,
+            395
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0033",
+      "sha256": "9ca57de0ae7f0bb2f4cef0fd75a39f7a2b4d312a12b2da8e32c7a3a8c3545fc3",
+      "hands": [
+        {
+          "box": [
+            140,
+            350,
+            205,
+            395
+          ],
+          "ignore": false,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        },
+        {
+          "box": [
+            199,
+            227,
+            282,
+            362
+          ],
+          "ignore": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0034",
+      "sha256": "6909dce9aece103a298494c1ce69d7ea3711e2daddfb2db418e8cbd5ffdc19e5",
+      "hands": [
+        {
+          "box": [
+            268,
+            386,
+            360,
+            487
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": true,
+          "difficult": false
+        },
+        {
+          "box": [
+            102,
+            350,
+            143,
+            410
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            332,
+            133,
+            360,
+            160
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": true,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0035",
+      "sha256": "50a301f40bf0e731f1381d5a4a02d14cfe1cec9dcf28bd150faaf9804cb607e8",
+      "hands": [
+        {
+          "box": [
+            202,
+            234,
+            338,
+            378
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            341,
+            147,
+            400
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0036",
+      "sha256": "43c0a3fd911e370548dd5816a1d2560e36ff8aedbc6ba3f727c9f607a2cfb5e3",
+      "hands": [
+        {
+          "box": [
+            202,
+            127,
+            360,
+            335
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": true,
+          "difficult": false
+        },
+        {
+          "box": [
+            108,
+            341,
+            147,
+            400
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0037",
+      "sha256": "5e9c6f7670a32a8f7a3601e57f0bbde75df7bc6acc1b3a334376b8c5c5b9ba3c",
+      "hands": [
+        {
+          "box": [
+            222,
+            123,
+            337,
+            245
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            109,
+            340,
+            149,
+            400
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0038",
+      "sha256": "cdbba1ef3d4f4e04f99bb96c43e0828daf581498e84baf8ff0c6ece1536fd11b",
+      "hands": [
+        {
+          "box": [
+            232,
+            128,
+            338,
+            245
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            109,
+            340,
+            149,
+            400
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0039",
+      "sha256": "98b65f515a54f9ab585e881df76f08e0267eccb0d05caf6b1d39d014b601f3b1",
+      "hands": [
+        {
+          "box": [
+            178,
+            111,
+            275,
+            235
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            111,
+            340,
+            151,
+            400
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            291,
+            89,
+            329,
+            123
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0040",
+      "sha256": "b1131dd4acc8c4415c97b5a781a65b897dc97db423208b6804bac11ddbf3c1d6",
+      "hands": [
+        {
+          "box": [
+            169,
+            114,
+            273,
+            238
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            113,
+            340,
+            152,
+            400
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            340,
+            125,
+            360,
+            154
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": true,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0041",
+      "sha256": "706affd23fcd8f241129249058699a19c173f6c112054de4a81737e1e2906187",
+      "hands": [
+        {
+          "box": [
+            131,
+            231,
+            222,
+            319
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            140,
+            347,
+            203,
+            393
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0042",
+      "sha256": "fb6fdec7a11baaec4078bf4b36e8a3f38fb2f4a420b30a4ed49ff045446f9e3c",
+      "hands": [
+        {
+          "box": [
+            59,
+            294,
+            138,
+            378
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            132,
+            368,
+            203,
+            411
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            332,
+            133,
+            360,
+            160
+          ],
+          "ignore": true,
+          "occluded": true,
+          "truncated": true,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0043",
+      "sha256": "544bf748428f3d65c882edd03cef0ade1d33e068969a574c2f6004faefea3a51",
+      "hands": [
+        {
+          "box": [
+            52,
+            272,
+            154,
+            376
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            132,
+            367,
+            203,
+            412
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0044",
+      "sha256": "0c9e8187712cd262238e83e6748eca42a0a6b16dd39b2a43d0f6c1d33d3b1def",
+      "hands": [
+        {
+          "box": [
+            54,
+            326,
+            168,
+            410
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            125,
+            367,
+            203,
+            419
+          ],
+          "ignore": false,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0045",
+      "sha256": "811281b37f5ba257e0ff35f996d7c78aaf025add576954a9dca32e7e58a8e794",
+      "hands": [
+        {
+          "box": [
+            82,
+            243,
+            273,
+            404
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            121,
+            373,
+            183,
+            415
+          ],
+          "ignore": false,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    },
+    {
+      "id": "DEV0046",
+      "sha256": "87eeeb7706248242cc30908e201ce382f46eaeec4f10972d0b709bb8a45001df",
+      "hands": [
+        {
+          "box": [
+            155,
+            264,
+            317,
+            388
+          ],
+          "ignore": false,
+          "occluded": false,
+          "truncated": false,
+          "difficult": false
+        },
+        {
+          "box": [
+            121,
+            371,
+            202,
+            415
+          ],
+          "ignore": false,
+          "occluded": true,
+          "truncated": false,
+          "difficult": true
+        }
+      ],
+      "reviewed": true
+    }
+  ],
+  "results": {
+    "ort": {
+      "total": 92,
+      "tp": 55,
+      "fp": 0,
+      "fn": 37,
+      "precision": 1,
+      "recall": 0.5978260869565217,
+      "ap50": 0.8260702742707571,
+      "ap75": 0.3452541080615384,
+      "map": 0.39998863429036347
+    },
+    "fp16": {
+      "total": 92,
+      "tp": 55,
+      "fp": 0,
+      "fn": 37,
+      "precision": 1,
+      "recall": 0.5978260869565217,
+      "ap50": 0.8252911736063444,
+      "ap75": 0.34485876250813846,
+      "map": 0.40034986027757435
+    },
+    "g0": {
+      "total": 92,
+      "tp": 55,
+      "fp": 0,
+      "fn": 37,
+      "precision": 1,
+      "recall": 0.5978260869565217,
+      "ap50": 0.8258642411059405,
+      "ap75": 0.34534904626732826,
+      "map": 0.3986385054542687
+    },
+    "g1": {
+      "total": 92,
+      "tp": 55,
+      "fp": 0,
+      "fn": 37,
+      "precision": 1,
+      "recall": 0.5978260869565217,
+      "ap50": 0.8259584498200466,
+      "ap75": 0.3437422507308685,
+      "map": 0.40132557142096753
+    },
+    "g2": {
+      "total": 92,
+      "tp": 56,
+      "fp": 0,
+      "fn": 36,
+      "precision": 1,
+      "recall": 0.6086956521739131,
+      "ap50": 0.8020139899758352,
+      "ap75": 0.32853340622626354,
+      "map": 0.3906972350479928
+    },
+    "g3": {
+      "total": 92,
+      "tp": 56,
+      "fp": 0,
+      "fn": 36,
+      "precision": 1,
+      "recall": 0.6086956521739131,
+      "ap50": 0.8026424608346765,
+      "ap75": 0.33534498394933576,
+      "map": 0.3859607750481717
+    },
+    "d2": {
+      "total": 92,
+      "tp": 21,
+      "fp": 5,
+      "fn": 71,
+      "precision": 0.8076923076923077,
+      "recall": 0.22826086956521738,
+      "ap50": 0.5113407051947811,
+      "ap75": 0.1726231090974877,
+      "map": 0.22743054537235324
+    },
+    "f3": {
+      "total": 92,
+      "tp": 43,
+      "fp": 16,
+      "fn": 49,
+      "precision": 0.7288135593220338,
+      "recall": 0.4673913043478261,
+      "ap50": 0.5938146915150898,
+      "ap75": 0.21258033049173167,
+      "map": 0.2748032727888279
+    },
+    "stem_stage1": {
+      "total": 92,
+      "tp": 50,
+      "fp": 13,
+      "fn": 42,
+      "precision": 0.7936507936507936,
+      "recall": 0.5434782608695652,
+      "ap50": 0.663265300877857,
+      "ap75": 0.3163851858061765,
+      "map": 0.33586030142725537
+    },
+    "backbone": {
+      "total": 92,
+      "tp": 58,
+      "fp": 0,
+      "fn": 34,
+      "precision": 1,
+      "recall": 0.6304347826086957,
+      "ap50": 0.8272415833209474,
+      "ap75": 0.35833335587145837,
+      "map": 0.39785229114339676
+    },
+    "e1": {
+      "total": 92,
+      "tp": 59,
+      "fp": 0,
+      "fn": 33,
+      "precision": 1,
+      "recall": 0.6413043478260869,
+      "ap50": 0.8214195189836514,
+      "ap75": 0.380739205910077,
+      "map": 0.40683459045372433
+    },
+    "e2": {
+      "total": 92,
+      "tp": 58,
+      "fp": 1,
+      "fn": 34,
+      "precision": 0.9830508474576272,
+      "recall": 0.6304347826086957,
+      "ap50": 0.8418523643845848,
+      "ap75": 0.3583470638039743,
+      "map": 0.40431218413739034
+    }
+  }
+}
