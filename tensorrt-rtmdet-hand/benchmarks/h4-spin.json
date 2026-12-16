@@ -1,0 +1,1178 @@
+{
+  "runs": {
+    "backbone": [
+      {
+        "sample": "DEV0001",
+        "count": 821,
+        "qps": 272.661,
+        "unstable": true,
+        "computeMs": [
+          3.05371,
+          6.50537,
+          7.814891999999997,
+          8.31677
+        ],
+        "latencyMs": [
+          3.15649,
+          6.60254,
+          7.914157999999996,
+          8.41675
+        ]
+      },
+      {
+        "sample": "DEV0018",
+        "count": 1007,
+        "qps": 334.935,
+        "unstable": true,
+        "computeMs": [
+          2.45483,
+          4.934862,
+          6.504007999999999,
+          7.99805
+        ],
+        "latencyMs": [
+          2.55396,
+          5.033615999999999,
+          6.604706399999998,
+          8.09619
+        ]
+      },
+      {
+        "sample": "DEV0045",
+        "count": 961,
+        "qps": 319.096,
+        "unstable": true,
+        "computeMs": [
+          2.46326,
+          5.48657,
+          6.505079999999999,
+          7.94067
+        ],
+        "latencyMs": [
+          2.56616,
+          5.58789,
+          6.604247999999998,
+          8.04224
+        ]
+      }
+    ],
+    "e1": [
+      {
+        "sample": "DEV0001",
+        "count": 881,
+        "qps": 292.765,
+        "unstable": true,
+        "computeMs": [
+          2.77954,
+          5.92676,
+          7.212448000000004,
+          30.0354
+        ],
+        "latencyMs": [
+          2.87769,
+          6.02661,
+          7.310422000000004,
+          30.1436
+        ]
+      },
+      {
+        "sample": "DEV0018",
+        "count": 852,
+        "qps": 282.707,
+        "unstable": true,
+        "computeMs": [
+          2.776,
+          6.275913999999998,
+          7.8198582,
+          8.51001
+        ],
+        "latencyMs": [
+          2.875425,
+          6.373074499999998,
+          7.919627500000001,
+          8.60718
+        ]
+      },
+      {
+        "sample": "DEV0045",
+        "count": 882,
+        "qps": 292.718,
+        "unstable": true,
+        "computeMs": [
+          2.81763,
+          5.763831999999998,
+          7.505716,
+          7.97437
+        ],
+        "latencyMs": [
+          2.91528,
+          5.864147499999999,
+          7.6013351,
+          8.07056
+        ]
+      }
+    ],
+    "g0": [
+      {
+        "sample": "DEV0001",
+        "count": 786,
+        "qps": 260.966,
+        "unstable": true,
+        "computeMs": [
+          3.16699,
+          6.4711300000000005,
+          7.3980869999999985,
+          8.30322
+        ],
+        "latencyMs": [
+          3.266235,
+          6.5731225,
+          7.491908999999999,
+          8.39893
+        ]
+      },
+      {
+        "sample": "DEV0018",
+        "count": 786,
+        "qps": 260.507,
+        "unstable": true,
+        "computeMs": [
+          3.15436,
+          6.413755,
+          7.1740759999999995,
+          8.60986
+        ],
+        "latencyMs": [
+          3.25122,
+          6.5093375,
+          7.269660999999999,
+          8.70581
+        ]
+      },
+      {
+        "sample": "DEV0045",
+        "count": 780,
+        "qps": 258.641,
+        "unstable": true,
+        "computeMs": [
+          3.173705,
+          6.5037094999999985,
+          7.4180068000000015,
+          10.9653
+        ],
+        "latencyMs": [
+          3.27197,
+          6.599234499999999,
+          7.516498100000001,
+          11.0605
+        ]
+      }
+    ],
+    "g1": [
+      {
+        "sample": "DEV0001",
+        "count": 795,
+        "qps": 264.004,
+        "unstable": true,
+        "computeMs": [
+          3.02991,
+          6.527111999999999,
+          7.956653599999999,
+          8.62256
+        ],
+        "latencyMs": [
+          3.12671,
+          6.621667999999999,
+          8.0497524,
+          8.71997
+        ]
+      },
+      {
+        "sample": "DEV0018",
+        "count": 766,
+        "qps": 254.412,
+        "unstable": true,
+        "computeMs": [
+          3.03723,
+          7.031435,
+          8.297323500000001,
+          8.4613
+        ],
+        "latencyMs": [
+          3.13721,
+          7.1274425,
+          8.3962305,
+          8.55664
+        ]
+      },
+      {
+        "sample": "DEV0045",
+        "count": 820,
+        "qps": 272.399,
+        "unstable": true,
+        "computeMs": [
+          3.01004,
+          6.007832999999999,
+          7.105038699999999,
+          8.61633
+        ],
+        "latencyMs": [
+          3.1084,
+          6.104330499999999,
+          7.2056714999999985,
+          8.73108
+        ]
+      }
+    ],
+    "d2": [
+      {
+        "sample": "DEV0001",
+        "count": 1226,
+        "qps": 407.304,
+        "unstable": true,
+        "computeMs": [
+          2.0354,
+          4.35901,
+          5.7160675,
+          7.24268
+        ],
+        "latencyMs": [
+          2.13379,
+          4.4611525,
+          5.81079,
+          7.34973
+        ]
+      },
+      {
+        "sample": "DEV0018",
+        "count": 1204,
+        "qps": 400.125,
+        "unstable": true,
+        "computeMs": [
+          2.029205,
+          4.426240499999997,
+          5.6309179,
+          6.93848
+        ],
+        "latencyMs": [
+          2.12598,
+          4.523501999999997,
+          5.727474,
+          7.0376
+        ]
+      },
+      {
+        "sample": "DEV0045",
+        "count": 1295,
+        "qps": 430.792,
+        "unstable": true,
+        "computeMs": [
+          2.01416,
+          4.061694999999999,
+          5.445051199999999,
+          7.05859
+        ],
+        "latencyMs": [
+          2.11206,
+          4.159573999999999,
+          5.543622399999999,
+          7.15479
+        ]
+      }
+    ],
+    "g2": [
+      {
+        "sample": "DEV0001",
+        "count": 808,
+        "qps": 267.785,
+        "unstable": true,
+        "computeMs": [
+          3.04834,
+          5.933889499999999,
+          7.489857899999995,
+          8.47424
+        ],
+        "latencyMs": [
+          3.14575,
+          6.0301615,
+          7.585911399999994,
+          8.56873
+        ]
+      },
+      {
+        "sample": "DEV0018",
+        "count": 810,
+        "qps": 268.704,
+        "unstable": true,
+        "computeMs": [
+          3.01788,
+          6.350866499999999,
+          7.3373778,
+          8.37671
+        ],
+        "latencyMs": [
+          3.11548,
+          6.447474,
+          7.4316184,
+          8.47095
+        ]
+      },
+      {
+        "sample": "DEV0045",
+        "count": 805,
+        "qps": 267.497,
+        "unstable": true,
+        "computeMs": [
+          3.04919,
+          6.430739999999998,
+          7.397684800000001,
+          9.09082
+        ],
+        "latencyMs": [
+          3.146,
+          6.526289999999998,
+          7.493556800000001,
+          9.18701
+        ]
+      }
+    ],
+    "stem_stage1": [
+      {
+        "sample": "DEV0001",
+        "count": 1160,
+        "qps": 385.675,
+        "unstable": true,
+        "computeMs": [
+          2.12543,
+          4.295992,
+          5.430507200000001,
+          7.05884
+        ],
+        "latencyMs": [
+          2.22192,
+          4.390052999999999,
+          5.527495000000001,
+          7.15686
+        ]
+      },
+      {
+        "sample": "DEV0018",
+        "count": 1170,
+        "qps": 388.959,
+        "unstable": true,
+        "computeMs": [
+          2.12164,
+          4.3292515,
+          5.639361799999999,
+          7.08838
+        ],
+        "latencyMs": [
+          2.22046,
+          4.431164,
+          5.737610899999998,
+          7.18445
+        ]
+      },
+      {
+        "sample": "DEV0045",
+        "count": 1131,
+        "qps": 376.211,
+        "unstable": true,
+        "computeMs": [
+          2.13184,
+          4.60376,
+          5.612731000000001,
+          7.74231
+        ],
+        "latencyMs": [
+          2.23047,
+          4.69983,
+          5.708777000000001,
+          7.81506
+        ]
+      }
+    ],
+    "g3": [
+      {
+        "sample": "DEV0001",
+        "count": 835,
+        "qps": 277.698,
+        "unstable": true,
+        "computeMs": [
+          2.95483,
+          5.833241999999997,
+          7.237364799999999,
+          8.36816
+        ],
+        "latencyMs": [
+          3.05273,
+          5.926612999999997,
+          7.331968999999999,
+          8.46948
+        ]
+      },
+      {
+        "sample": "DEV0018",
+        "count": 835,
+        "qps": 277.311,
+        "unstable": true,
+        "computeMs": [
+          2.97534,
+          6.0821799999999975,
+          7.194506999999998,
+          8.17358
+        ],
+        "latencyMs": [
+          3.07275,
+          6.177843999999997,
+          7.290460999999998,
+          8.26587
+        ]
+      },
+      {
+        "sample": "DEV0045",
+        "count": 786,
+        "qps": 260.807,
+        "unstable": true,
+        "computeMs": [
+          2.940125,
+          6.851685,
+          8.096601999999999,
+          8.91162
+        ],
+        "latencyMs": [
+          3.0399149999999997,
+          6.9494299999999996,
+          8.19504,
+          9.01025
+        ]
+      }
+    ],
+    "fp16": [
+      {
+        "sample": "DEV0001",
+        "count": 1032,
+        "qps": 342.863,
+        "unstable": true,
+        "computeMs": [
+          2.375,
+          4.837683999999998,
+          6.271146499999999,
+          27.4934
+        ],
+        "latencyMs": [
+          2.4744900000000003,
+          4.9350584999999985,
+          6.369187599999999,
+          27.5923
+        ]
+      },
+      {
+        "sample": "DEV0018",
+        "count": 1026,
+        "qps": 341.128,
+        "unstable": true,
+        "computeMs": [
+          2.37793,
+          5.608825,
+          6.74817,
+          11.1042
+        ],
+        "latencyMs": [
+          2.4774149999999997,
+          5.705565,
+          6.84271,
+          11.2034
+        ]
+      },
+      {
+        "sample": "DEV0045",
+        "count": 1033,
+        "qps": 343.584,
+        "unstable": true,
+        "computeMs": [
+          2.38916,
+          4.753267999999999,
+          5.9676248,
+          6.66382
+        ],
+        "latencyMs": [
+          2.48755,
+          4.851636,
+          6.0651839999999995,
+          6.76123
+        ]
+      }
+    ],
+    "e2": [
+      {
+        "sample": "DEV0001",
+        "count": 856,
+        "qps": 284.552,
+        "unstable": true,
+        "computeMs": [
+          2.8999,
+          6.11871,
+          6.9395385,
+          8.48499
+        ],
+        "latencyMs": [
+          2.99768,
+          6.2135299999999996,
+          7.0337645,
+          8.58569
+        ]
+      },
+      {
+        "sample": "DEV0018",
+        "count": 852,
+        "qps": 282.986,
+        "unstable": true,
+        "computeMs": [
+          2.9115,
+          6.2078725,
+          7.192328400000001,
+          8.93213
+        ],
+        "latencyMs": [
+          3.00854,
+          6.309652999999999,
+          7.288298000000001,
+          9.02991
+        ]
+      },
+      {
+        "sample": "DEV0045",
+        "count": 834,
+        "qps": 277.06,
+        "unstable": true,
+        "computeMs": [
+          2.91162,
+          6.4548225,
+          7.4045172999999975,
+          8.2605
+        ],
+        "latencyMs": [
+          3.01001,
+          6.5494984999999994,
+          7.500132299999998,
+          8.35596
+        ]
+      }
+    ],
+    "f3": [
+      {
+        "sample": "DEV0001",
+        "count": 1201,
+        "qps": 399.388,
+        "unstable": true,
+        "computeMs": [
+          2.05933,
+          4.22632,
+          5.38232,
+          7.0575
+        ],
+        "latencyMs": [
+          2.15601,
+          4.32422,
+          5.47888,
+          7.15283
+        ]
+      },
+      {
+        "sample": "DEV0018",
+        "count": 1207,
+        "qps": 401.264,
+        "unstable": true,
+        "computeMs": [
+          2.03149,
+          4.273602,
+          5.5993814,
+          7.11963
+        ],
+        "latencyMs": [
+          2.12891,
+          4.374153,
+          5.693146400000001,
+          7.21606
+        ]
+      },
+      {
+        "sample": "DEV0045",
+        "count": 1192,
+        "qps": 396.341,
+        "unstable": true,
+        "computeMs": [
+          2.06079,
+          4.331322000000001,
+          5.6073222,
+          6.90747
+        ],
+        "latencyMs": [
+          2.157775,
+          4.428183000000001,
+          5.703611199999999,
+          7.00098
+        ]
+      }
+    ]
+  },
+  "percentiles": [
+    50,
+    95,
+    99,
+    100
+  ],
+  "manifest": {
+    "sources": {
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/engines/rtmdet_hand_fp16.engine": "ef4bfb0d0157eeec50edff6646f5a0b6e932b665c7cebbbc35df0e261cef462a",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g0/model.engine": "ebb493717b374c06120ac215f1c8d1e289a454d2a74422dc8873d2e30cc896df",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g1/model.engine": "0b16516c3ab9906fd7753262fd93dc3375e8dce6c3e7f7b6aacfcf0e79afa453",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g2/model.engine": "bebf78498cf32471b6dc05b736510e8658db0c542b7eabc17336d542a26944d5",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g3/model.engine": "8474e2f84a14ebb3e08226f2374784e5f93a045005cfa7bb3c39afc3fae1c71c",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_2_d_range_intervention/d2/model.engine": "2a22df8a532bcb1a2c91cb1e259c477315813a2fa79fadba1a1732d4048919df",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_local_fp16/f3/model.engine": "9f1ee089580866d0b8eccbe7cf1af29cfb2c95860c1bba8ed4606dfaf342178b",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_selective_fp16/stem_stage1/model.engine": "9bdd9267019a5bed9b64679a5ca72f0577956b5dbecde2f5a5436aa66f24fd12",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_selective_fp16/backbone/model.engine": "d362b16c8cf6a456a577ea1585d509f4e146fd928fd1d014bacae956a9fd5f5c",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_combined_fp16/e1/model.engine": "6a9e8fcac6f12816d846b5a497dc5584084207704e853d535dd75c77437eb2fb",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_combined_fp16/e2/model.engine": "afe5e0c0d608d038b12338719be13da2d000d2778e1d82c26248ed88811b3e0e",
+      "/usr/src/tensorrt/bin/trtexec": "f511762a3c57a08918923586e902424b1abe40320717addafc9b6923c1ceebb4",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/scripts/benchmark_h4_spin.py": "539672d341f5583aa636fab5a5a5cc084be0b1e402998a7bcb5c2f36b5402869",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/scripts/h4_engines.py": "37d17768256d1b31aeec91bfac650adb5453c9368ff196f9dd4195f0c125dc37",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0001.bin": "aecf95032c5d21d1327841c76eaed4a2888bcf2f95b712d1c9e6fdda87e5d2bd",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0018.bin": "aad02bab607c9ca619469ab35a0709962007380bc2fdd3c52371b1ed5cb31396",
+      "/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0045.bin": "b6625d49945d2e6d40b67b73528de33b00db50820d641faef2e9a064e95ea402"
+    },
+    "runs": [
+      {
+        "label": "0_backbone",
+        "mode": "backbone",
+        "sample": "DEV0001",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_selective_fp16/backbone/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0001.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/0_backbone.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "0_e1",
+        "mode": "e1",
+        "sample": "DEV0001",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_combined_fp16/e1/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0001.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/0_e1.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "0_g0",
+        "mode": "g0",
+        "sample": "DEV0001",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g0/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0001.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/0_g0.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "0_g1",
+        "mode": "g1",
+        "sample": "DEV0001",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g1/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0001.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/0_g1.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "0_d2",
+        "mode": "d2",
+        "sample": "DEV0001",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_2_d_range_intervention/d2/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0001.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/0_d2.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "0_g2",
+        "mode": "g2",
+        "sample": "DEV0001",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g2/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0001.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/0_g2.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "0_stem_stage1",
+        "mode": "stem_stage1",
+        "sample": "DEV0001",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_selective_fp16/stem_stage1/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0001.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/0_stem_stage1.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "0_g3",
+        "mode": "g3",
+        "sample": "DEV0001",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g3/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0001.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/0_g3.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "0_fp16",
+        "mode": "fp16",
+        "sample": "DEV0001",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/engines/rtmdet_hand_fp16.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0001.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/0_fp16.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "0_e2",
+        "mode": "e2",
+        "sample": "DEV0001",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_combined_fp16/e2/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0001.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/0_e2.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "0_f3",
+        "mode": "f3",
+        "sample": "DEV0001",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_local_fp16/f3/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0001.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/0_f3.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "1_f3",
+        "mode": "f3",
+        "sample": "DEV0018",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_local_fp16/f3/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0018.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/1_f3.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "1_backbone",
+        "mode": "backbone",
+        "sample": "DEV0018",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_selective_fp16/backbone/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0018.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/1_backbone.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "1_e2",
+        "mode": "e2",
+        "sample": "DEV0018",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_combined_fp16/e2/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0018.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/1_e2.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "1_stem_stage1",
+        "mode": "stem_stage1",
+        "sample": "DEV0018",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_selective_fp16/stem_stage1/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0018.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/1_stem_stage1.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "1_d2",
+        "mode": "d2",
+        "sample": "DEV0018",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_2_d_range_intervention/d2/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0018.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/1_d2.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "1_g2",
+        "mode": "g2",
+        "sample": "DEV0018",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g2/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0018.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/1_g2.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "1_fp16",
+        "mode": "fp16",
+        "sample": "DEV0018",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/engines/rtmdet_hand_fp16.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0018.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/1_fp16.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "1_g3",
+        "mode": "g3",
+        "sample": "DEV0018",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g3/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0018.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/1_g3.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "1_g0",
+        "mode": "g0",
+        "sample": "DEV0018",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g0/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0018.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/1_g0.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "1_e1",
+        "mode": "e1",
+        "sample": "DEV0018",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_combined_fp16/e1/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0018.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/1_e1.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "1_g1",
+        "mode": "g1",
+        "sample": "DEV0018",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g1/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0018.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/1_g1.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "2_stem_stage1",
+        "mode": "stem_stage1",
+        "sample": "DEV0045",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_selective_fp16/stem_stage1/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0045.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/2_stem_stage1.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "2_e2",
+        "mode": "e2",
+        "sample": "DEV0045",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_combined_fp16/e2/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0045.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/2_e2.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "2_g2",
+        "mode": "g2",
+        "sample": "DEV0045",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g2/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0045.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/2_g2.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "2_g3",
+        "mode": "g3",
+        "sample": "DEV0045",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g3/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0045.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/2_g3.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "2_g1",
+        "mode": "g1",
+        "sample": "DEV0045",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g1/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0045.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/2_g1.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "2_backbone",
+        "mode": "backbone",
+        "sample": "DEV0045",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_selective_fp16/backbone/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0045.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/2_backbone.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "2_f3",
+        "mode": "f3",
+        "sample": "DEV0045",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_local_fp16/f3/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0045.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/2_f3.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "2_d2",
+        "mode": "d2",
+        "sample": "DEV0045",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_2_d_range_intervention/d2/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0045.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/2_d2.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "2_e1",
+        "mode": "e1",
+        "sample": "DEV0045",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_combined_fp16/e1/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0045.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/2_e1.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "2_g0",
+        "mode": "g0",
+        "sample": "DEV0045",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h3_stage_int8/g0/model.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0045.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/2_g0.json",
+          "--useSpinWait"
+        ]
+      },
+      {
+        "label": "2_fp16",
+        "mode": "fp16",
+        "sample": "DEV0045",
+        "args": [
+          "/usr/src/tensorrt/bin/trtexec",
+          "--loadEngine=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/engines/rtmdet_hand_fp16.engine",
+          "--loadInputs=input:/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/datasets/development_set/tensors/DEV0045.bin",
+          "--streams=1",
+          "--warmUp=1000",
+          "--duration=3",
+          "--iterations=500",
+          "--exportTimes=/home/ssd/projects/edge-ai/tensorrt-rtmdet-hand/experiments/h4/spin/2_fp16.json",
+          "--useSpinWait"
+        ]
+      }
+    ]
+  },
+  "complete_sha256": "cb5bb0174af22e0ab6757728d35f545aa50c286b05f4d1b69c74552fb3829db5"
+}
