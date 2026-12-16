@@ -286,3 +286,4 @@ tensorrt-rtmdet-hand/experiments/
 !tensorrt-rtmdet-hand/benchmarks/h4-constraints.json
 !tensorrt-rtmdet-hand/benchmarks/h4-depthwise.json
 !tensorrt-rtmdet-hand/benchmarks/h4-pose.json
+!tensorrt-rtmdet-hand/benchmarks/h5-offline.json

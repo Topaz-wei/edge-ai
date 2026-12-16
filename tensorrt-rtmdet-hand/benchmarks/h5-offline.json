@@ -1,0 +1,48 @@
+{
+  "results": {
+    "fp16": {
+      "frames": 46,
+      "person_count_histogram": {
+        "1": 14,
+        "0": 32
+      },
+      "frames_without_hands": 1,
+      "hands": 55,
+      "hands_in_frames_without_people": 40,
+      "candidate_count_histogram": {
+        "1": 15,
+        "0": 40
+      },
+      "max_abs_pose_delta": 0.0
+    },
+    "backbone": {
+      "frames": 46,
+      "person_count_histogram": {
+        "1": 14,
+        "0": 32
+      },
+      "frames_without_hands": 0,
+      "hands": 58,
+      "hands_in_frames_without_people": 42,
+      "candidate_count_histogram": {
+        "1": 16,
+        "0": 42
+      },
+      "max_abs_pose_delta": 0.0
+    }
+  },
+  "validation_used": false,
+  "sha256": {
+    "build-h5/edge_hand_pose": "721be94ef578a8edd6c87dc30ec30dd78ccd0d021b5e1046bdd05e53768eccb6",
+    "video-pipeline/apps/hand_pose.cpp": "e591eae982e5d75af60b2eef20fed7edf359f4d0f3efcbf1ec22d7dd8b315894",
+    "tensorrt-yolo/debug/trial007_sub_model22/yolov8m_int8.plan": "8353b32b5c9c03654418caab042758ea78045b505a32326c84987ab19c87b203",
+    "tensorrt-rtmdet-hand/engines/rtmdet_hand_fp16.engine": "ef4bfb0d0157eeec50edff6646f5a0b6e932b665c7cebbbc35df0e261cef462a",
+    "tensorrt-rtmdet-hand/experiments/h3_selective_fp16/backbone/model.engine": "d362b16c8cf6a456a577ea1585d509f4e146fd928fd1d014bacae956a9fd5f5c",
+    "tensorrt-rtmpose-hand/engines/rtmpose_hand_fp32.engine": "c0b1e68fc38c4b2b46601fc7b14a5952232bd55b00d83b1395a6f32bc0b4087f",
+    "tensorrt-rtmdet-hand/experiments/h4_pose/input-lock.json": "c103d7823b7d5bc829e8524cae08793d9208a17e7e9f52f7e79d2bda94d8959c",
+    "tensorrt-rtmdet-hand/experiments/h4_pose/raw/complete.json": "013e51d0314495aa404ca9c0de4134ae89f01f0cc51c07d727fe9056b71b077c",
+    "scripts/verify_h5.py": "ce2de5bcf1c736d991916c44c9f2b19260cffc49c2d9d370c32cf7a0268f32aa",
+    "tensorrt-rtmdet-hand/experiments/h5/fp16.json": "826f20619a448b8f110388057f3c6343b9fbdca16abed8140b042a2014730ab9",
+    "tensorrt-rtmdet-hand/experiments/h5/backbone.json": "71ae13f8e04374e5fa3f67e5788ce9ec0012bd5f25baaae58ff72bb62d113f28"
+  }
+}
