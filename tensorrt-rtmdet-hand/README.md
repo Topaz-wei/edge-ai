@@ -121,5 +121,3 @@ H3详情见[INT8 PTQ报告](docs/h3-int8.md)，[四精度开发图对照](valida
 [H4.1-D 深度卷积消融](docs/h4.md#h41-d-深度卷积消融2026-12-16)已完成。P5 的 16 个深度卷积均使用 INT8 权重，未获得稳定加速，驾驶员手框命中比 P3 少 17 个。[逐轮结果](benchmarks/h4-depthwise.json)
 
 [H4.3 固定 RTMPose 联评](docs/h4.md#h43-固定-rtmpose-的下游稳定性2026-12-16)已完成。[59 组本地对照图](experiments/h4_pose/review/index.html)覆盖共同和新增命中的驾驶员手。
-
-[H5.1 同帧双检测与手部姿态](docs/h5-offline.md)完成离线联调。RTMDet 使用未遮罩整帧，YOLO 的人框仅参与归属判断。

@@ -31,15 +31,3 @@ if(EDGE_BUILD_RTMDET)
     endif()
     add_subdirectory(tensorrt-rtmdet-hand)
 endif()
-
-# H5 离线联调只组合三个已有模型，避免让通用视频核心依赖业务几何。
-if(EDGE_BUILD_YOLO AND EDGE_BUILD_RTMDET AND EDGE_BUILD_RTMPOSE)
-    add_executable(
-        edge_hand_pose
-        video-pipeline/apps/hand_pose.cpp
-        tensorrt-yolo/apps/yolo_preprocess.cpp
-        tensorrt-yolo/apps/postprocess_raw.cpp
-    )
-    target_compile_definitions(edge_hand_pose PRIVATE YOLO_NO_MAIN)
-    target_link_libraries(edge_hand_pose PRIVATE trt_runner rtmdet_reference rtmpose_reference)
-endif()
