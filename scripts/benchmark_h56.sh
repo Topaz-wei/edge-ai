@@ -24,6 +24,7 @@ for run in cpu1 gpu1 gpu2 cpu2 cpu3 gpu3; do
         -e "s@^timing_csv:.*@timing_csv: \"$prefix.csv\"@" \
         -e "s@\"\\.\\./@\"$PWD/@g" -e 's/input_stage: camera/input_stage: business/' \
         -e "s/^    parallel:.*/    parallel: 1/" \
+        -e 's/^    detector_cuda:.*/    detector_cuda: 0/' \
         -e "s/^    pose_cuda:.*/    pose_cuda: $cuda/" \
         configs/person-hands.yaml > "$prefix.yaml"
     echo "$run"

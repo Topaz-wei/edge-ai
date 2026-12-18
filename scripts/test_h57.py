@@ -2,11 +2,31 @@
 import tempfile
 import unittest
 from pathlib import Path
+from unittest.mock import patch
 
-from benchmark_h57 import MODES, ORDERS, measure
+from benchmark_h57 import MODES, ORDERS, measure, run
 
 
 class GraphBenchmarkTest(unittest.TestCase):
+    def test_detector_baseline(self):
+        with tempfile.TemporaryDirectory() as tmp, patch("benchmark_h57.subprocess.run"):
+            for mode in MODES:
+                prefix = Path(tmp) / mode
+                with patch.object(
+                    Path,
+                    "is_file",
+                    return_value=True
+                ):
+                    run(
+                        prefix,
+                        mode
+                    )
+                lines = prefix.with_suffix(".yaml").read_text().splitlines()
+                self.assertFalse(any(
+                    line.strip().startswith("detector_cuda:") and line.strip() != "detector_cuda: 0"
+                    for line in lines
+                ))
+
     def test_positions(self):
         for position in range(len(MODES)):
             seen = {order.split()[position] for order in ORDERS}

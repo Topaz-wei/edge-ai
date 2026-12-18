@@ -9,6 +9,20 @@ from benchmark_h54 import config
 
 
 class H54Test(unittest.TestCase):
+    def test_cpu_detector_baseline(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            for group in ("B", "C", "D"):
+                path = config(
+                    Path(tmp),
+                    "camera",
+                    group,
+                    group
+                )
+                self.assertNotIn(
+                    "detector_cuda: 1",
+                    path.read_text()
+                )
+
     def test_detector_only(self):
         with tempfile.TemporaryDirectory() as tmp:
             yaml = config(

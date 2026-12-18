@@ -19,6 +19,7 @@ for name in "${@:2}"; do
         -e "s@^timing_csv:.*@timing_csv: \"$base.csv\"@" \
         -e "s/^max_frames:.*/max_frames: $frames/" \
         -e "s/^    parallel:.*/    parallel: 1/" \
+        -e 's/^    detector_cuda:.*/    detector_cuda: 0/' \
         -e "s/^    pose_cuda:.*/    pose_cuda: 0/" \
         -e "s/^progress_log:.*/progress_log: $enabled/" \
         configs/person-hands.yaml > "$base.yaml"

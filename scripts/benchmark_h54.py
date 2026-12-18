@@ -78,6 +78,8 @@ def config(
             line = "    type: person_hand_boxes"
         elif key == "parallel":
             line = f"    parallel: {int(group == 'D')}"
+        elif key == "detector_cuda":
+            line = "    detector_cuda: 0"
         elif key == "pose_cuda":
             # 历史基线使用 CPU 姿态预后处理，双检测组不加载姿态。
             if group == "B":

@@ -26,7 +26,10 @@ def run(
         key = line.strip().split(":")[0]
         if key.startswith("capture_") or key in ("detector_graph", "pose_graph"):
             continue
-        if key == "source":
+        # H5.7 的四组都沿用 H5.6 的 CPU 检测输入。
+        if key == "detector_cuda":
+            line = "    detector_cuda: 0"
+        elif key == "source":
             line = f'source: "{source}"'
         elif key == "max_frames":
             line = "max_frames: 360"
