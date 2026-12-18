@@ -2,6 +2,8 @@
 
 Jetson 上的模型量化、TensorRT 推理与视觉验证工作区。
 
+[H5 三模型实施计划与验证记录](docs/h5-plan.md)
+
 ## 模块职责
 
 | 目录 | 职责 |
@@ -16,7 +18,7 @@ Jetson 上的模型量化、TensorRT 推理与视觉验证工作区。
 
 依赖方向为：视频应用 → 模型适配器 → 公共 runtime。视频核心通过接口调用适配器，
 不包含 YOLO 算法。公共 runtime 不依赖 OpenCV。
-当前只有 YOLO 提供已验证的视频适配器；ResNet 的现有随机 Tensor 参考不能代表真实视频分类。
+默认构建提供单 YOLO 视频入口。启用两个手部模块后，可运行[同帧人体检测、手部检测与姿态估计](video-pipeline/README.md#同帧人体与手部姿态)。
 
 ## 构建
 
