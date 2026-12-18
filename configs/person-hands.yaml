@@ -1,0 +1,24 @@
+%YAML:1.0
+---
+schema_version: 1
+source: "/dev/video8"
+display: 0
+progress_log: 0
+max_frames: 900
+capture_width: 1280
+capture_height: 720
+capture_fps: 30
+capture_fourcc: "MJPG"
+capture_buffers: 2
+timing_csv: "../outputs/person-hands.csv"
+models:
+  - id: scene
+    type: person_hands
+    engine: "../tensorrt-yolo/debug/trial007_sub_model22/yolov8m_int8.plan"
+    input_stage: camera
+    graph: 1
+    parallel: 1
+    pose_cuda: 1
+    auxiliary_engines:
+      detector: "../tensorrt-rtmdet-hand/engines/rtmdet_hand_fp16.engine"
+      pose: "../tensorrt-rtmpose-hand/engines/rtmpose_hand_int8_fp16.engine"
