@@ -96,7 +96,7 @@ VideoConfig loadConfig(const std::filesystem::path& path) {
     cv::FileStorage file(yaml,cv::FileStorage::READ | cv::FileStorage::MEMORY);
     if(!file.isOpened()) throw std::runtime_error("Cannot open config: "+path.string());
     auto root=file.root();
-    fields(root,{"schema_version","source","display","output","timing_csv","max_frames","capture_width","capture_height","capture_fps","capture_buffers","capture_fourcc","models"});
+    fields(root,{"schema_version","source","display","output","timing_csv","max_frames","capture_width","capture_height","capture_fps","capture_buffers","capture_fourcc","models","progress_log"});
     VideoConfig c;
     if(root["schema_version"].empty()) throw std::runtime_error("Missing schema_version");
     c.schemaVersion=integer(root,"schema_version",1,1,1);
@@ -105,6 +105,13 @@ VideoConfig loadConfig(const std::filesystem::path& path) {
     if(digits(c.source)) c.cameraIndex=std::stoi(c.source);
     if(!c.camera && c.source.find("://")==std::string::npos) c.source=resolve(base,c.source).string();
     c.display=integer(root,"display",1,0,1);
+    c.progressLog = integer(
+        root,
+        "progress_log",
+        1,
+        0,
+        1
+    );
     c.output=resolve(base,str(root,"output")).string();
     c.timingCsv=resolve(base,str(root,"timing_csv")).string();
     c.maxFrames=integer(root,"max_frames",0,1);
@@ -119,13 +126,130 @@ VideoConfig loadConfig(const std::filesystem::path& path) {
     if(!models.isSeq() || models.size()==0) throw std::runtime_error("models must be nonempty sequence");
     std::set<std::string> ids;
     for(auto i=models.begin();i!=models.end();++i) {
-        auto n=*i; fields(n,{"id","type","engine","input_stage","graph"});
+        auto n=*i; fields(n,{"id","type","engine","input_stage","graph","auxiliary_engines","parallel","pose_cuda","detector_graph","pose_graph","detector_cuda","pose_affine_cuda","pose_fixed_batches","detector_pinned","pose_pinned"});
         ModelConfig m; m.id=str(n,"id",true); m.type=str(n,"type",true);
         if(m.id.find_first_not_of("abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789_-")!=std::string::npos)
             throw std::runtime_error("Model id must use letters, digits, underscores or hyphens");
         if(!ids.insert(m.id).second) throw std::runtime_error("Duplicate model id: "+m.id);
         m.engine=resolve(base,str(n,"engine",true)); m.inputStage=str(n,"input_stage");
-        m.graph=integer(n,"graph",1,0,1); c.models.push_back(std::move(m));
+        m.graph = integer(
+            n,
+            "graph",
+            1,
+            0,
+            1
+        );
+        m.parallel = integer(
+            n,
+            "parallel",
+            0,
+            0,
+            1
+        );
+        m.poseCuda = integer(
+            n,
+            "pose_cuda",
+            0,
+            0,
+            1
+        );
+        if (m.poseCuda && m.type != "person_hands") {
+            throw std::runtime_error("pose_cuda requires person_hands");
+        }
+        m.detectorGraph = integer(
+            n,
+            "detector_graph",
+            0,
+            0,
+            1
+        );
+        m.poseGraph = integer(
+            n,
+            "pose_graph",
+            0,
+            0,
+            1
+        );
+        m.detectorCuda = integer(
+            n,
+            "detector_cuda",
+            0,
+            0,
+            2
+        );
+        if (!n["pose_affine_cuda"].empty()) {
+            if (m.detectorCuda != 2 || !m.poseCuda) {
+                throw std::runtime_error("pose_affine_cuda requires detector_cuda: 2 and pose_cuda: 1");
+            }
+            m.poseAffineCuda = integer(
+                n,
+                "pose_affine_cuda",
+                1,
+                0,
+                1
+            );
+        }
+        if ((m.detectorCuda || m.detectorGraph) && m.type != "person_hands" && m.type != "person_hand_boxes") {
+            throw std::runtime_error("detector_cuda and detector_graph require a hand detector");
+        }
+        m.detectorPinned = integer(
+            n,
+            "detector_pinned",
+            0,
+            0,
+            1
+        );
+        m.posePinned = integer(
+            n,
+            "pose_pinned",
+            0,
+            0,
+            1
+        );
+        if (m.detectorPinned && !m.detectorCuda) {
+            throw std::runtime_error("detector_pinned requires detector_cuda");
+        }
+        if (m.posePinned && (!m.poseCuda || m.type != "person_hands")) {
+            throw std::runtime_error("pose_pinned requires person_hands with pose_cuda");
+        }
+        m.poseFixedBatches = integer(
+            n,
+            "pose_fixed_batches",
+            0,
+            0,
+            1
+        );
+        if (m.poseFixedBatches && m.type != "person_hands") {
+            throw std::runtime_error("pose_fixed_batches requires person_hands");
+        }
+        if (m.poseGraph && m.type != "person_hands") {
+            throw std::runtime_error("pose_graph requires person_hands");
+        }
+        const auto engines = n["auxiliary_engines"];
+        if (!engines.empty()) {
+            if (!engines.isMap() || engines.size() == 0) {
+                throw std::runtime_error("Expected auxiliary engine map");
+            }
+            for (const auto& item : engines) {
+                const auto key = item.name();
+                const auto value = str(
+                    engines,
+                    key.c_str(),
+                    true
+                );
+                const auto engine = resolve(
+                    base,
+                    value
+                );
+                if (!m.auxiliaryEngines.emplace(
+                    key,
+                    engine
+                ).second) {
+                    throw std::runtime_error("Duplicate auxiliary engine: " + key);
+                }
+            }
+        }
+        c.models.push_back(std::move(m));
     }
     return c;
 }

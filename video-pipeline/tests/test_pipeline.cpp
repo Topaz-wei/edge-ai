@@ -129,12 +129,16 @@ int main() {
         while(std::getline(overlapCsv,line)) {
             std::istringstream row(line);std::string field;std::vector<double> values;
             while(std::getline(row,field,','))values.push_back(std::stod(field));
-            if(values.size()!=18 || std::abs(values[9]-(values[2]-values[1]))>0.00001 || values[13]<0 || values[14]<0)
+            if(values.size()!=24 || std::abs(values[9]-(values[2]-values[1]))>0.00001 || values[13]<0 || values[14]<0)
                 throw std::runtime_error("Invalid latency/timing row");
             if(values[15]<0 || values[16]<0 || std::abs(values[3]-values[15]-values[16])>0.00001)
                 throw std::runtime_error("Read stage decomposition mismatch");
             if(rows.empty() && (values[3]!=0 || values[15]!=0 || values[16]!=0))
                 throw std::runtime_error("First setup read must be excluded");
+            if (values[20] != (rows.empty() ? 1 : 0) ||
+                (!rows.empty() && (values[21] != 0 || values[22] != 0))) {
+                throw std::runtime_error("Incorrect progress log timing");
+            }
             rows.push_back(std::move(values));
         }
         if(rows.size()!=3 || rows[1][1]>=rows[0][2])throw std::runtime_error("Timing does not show overlapping frames");

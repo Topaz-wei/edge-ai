@@ -114,6 +114,14 @@ int runVideo(const VideoConfig& options, const ModelRegistry& registry, const Vi
             throw std::runtime_error("Actual capture buffer count differs from request");
     }
 
+    // 记录后端实际协商的格式，便于区分采集请求与实测值。
+    const auto fourcc = static_cast<unsigned>(capture.get(cv::CAP_PROP_FOURCC));
+    std::string format;
+    for (unsigned shift = 0; shift < 32; shift += 8) {
+        const auto ch = (fourcc >> shift) & 0xff;
+        format.push_back(ch >= 32 && ch <= 126 ? static_cast<char>(ch) : '?');
+    }
+    std::cout << "Capture FOURCC: " << format << '\n';
     const double sourceFps = capture.get(cv::CAP_PROP_FPS);
     const double writeFps = outputFps(sourceFps);
     std::cout << "Source FPS: " << sourceFps << "; writer FPS: " << writeFps << '\n';
@@ -155,6 +163,17 @@ int runVideo(const VideoConfig& options, const ModelRegistry& registry, const Vi
     // Ages are diagnostic, not exposure-to-screen latency; -1 means unavailable.
     std::vector<std::array<double, 16>> timings;
     std::vector<std::vector<double>> modelTimings;
+    std::vector<std::string> metricNames;
+    struct ConsumerTiming {
+        double acquireMs = 0;
+        double bookkeepingMs = 0;
+        bool logged = false;
+        double writeMs = 0;
+        double flushMs = 0;
+        double releaseMs = 0;
+    };
+    std::vector<ConsumerTiming> consumerTimings;
+    const bool diagnostics = !options.timingCsv.empty() && !hooks.legacyPresentation;
     const auto runBegin = Clock::now();
 
     struct Work {
@@ -164,7 +183,7 @@ int runVideo(const VideoConfig& options, const ModelRegistry& registry, const Vi
     };
     {
         // Capture is used exclusively by the producer after first-frame validation.
-        // GPU execution and GUI calls stay on the calling thread.
+        // 主线程消费，组合模型可以在其内部调度独立的 GPU 工作线程。
         DoubleBuffer<Work> frames([&](Work& work,std::size_t index) {
             if(options.maxFrames && index>=options.maxFrames)return false;
             auto& timing=work.timing;
@@ -213,7 +232,11 @@ int runVideo(const VideoConfig& options, const ModelRegistry& registry, const Vi
                 break;
             }
             auto& timing=work->timing;
-            timing[13]=elapsedMs(work->ready,Clock::now());
+            const auto acquired = Clock::now();
+            timing[13] = elapsedMs(
+                work->ready,
+                acquired
+            );
             const auto& business=work->prepared.source.bgr;
             const auto inferBegin=Clock::now();
             const auto results=models.infer(work->prepared);
@@ -258,16 +281,62 @@ int runVideo(const VideoConfig& options, const ModelRegistry& registry, const Vi
                 timings.push_back(timing);
                 std::vector<double> modelRow;
                 for (const auto& r : results) modelRow.push_back(r.wallMs);
+                std::vector<std::string> names;
+                for (const auto& r : results) {
+                    for (const auto& [name, value] : r.result.timingsMs) {
+                        names.push_back(r.id + "_" + name + "_ms");
+                        modelRow.push_back(value);
+                    }
+                    for (const auto& [name, value] : r.result.counts) {
+                        names.push_back(r.id + "_" + name);
+                        modelRow.push_back(value);
+                    }
+                }
+                if (modelTimings.empty()) {
+                    metricNames = names;
+                } else if (names != metricNames) {
+                    throw std::runtime_error("Model CSV columns changed between frames");
+                }
                 modelTimings.push_back(std::move(modelRow));
             }
             loopEma = count == 0 ? loopMs : alpha * loopMs + (1.0 - alpha) * loopEma;
             ++count;  // Count the processed frame even when q/Esc was pressed.
 
-            if (count == 1 || count % 30 == 0)
+            // end_ms 保持原有定义。其后的日志及槽位释放影响下一帧完成间隔。
+            ConsumerTiming consumer;
+            consumer.acquireMs = elapsedMs(
+                loopBegin,
+                acquired
+            );
+            const auto logBegin = Clock::now();
+            consumer.bookkeepingMs = elapsedMs(
+                loopEnd,
+                logBegin
+            );
+            if (options.progressLog && (count == 1 || count % 30 == 0)) {
+                consumer.logged = true;
                 std::cout << "Frame " << count << ": detections=" << detectionCount
-                          << ", pipeline_ms=" << pipelineMs << std::endl;
-
+                          << ", pipeline_ms=" << pipelineMs << '\n';
+                const auto flushBegin = Clock::now();
+                std::cout.flush();
+                consumer.writeMs = elapsedMs(
+                    logBegin,
+                    flushBegin
+                );
+                consumer.flushMs = elapsedMs(
+                    flushBegin,
+                    Clock::now()
+                );
+            }
+            const auto releaseBegin = Clock::now();
             frames.release();
+            if (diagnostics) {
+                consumer.releaseMs = elapsedMs(
+                    releaseBegin,
+                    Clock::now()
+                );
+                consumerTimings.push_back(consumer);
+            }
             if (quit || (options.maxFrames && count >= options.maxFrames))
                 break;
         }
@@ -291,14 +360,27 @@ int runVideo(const VideoConfig& options, const ModelRegistry& registry, const Vi
         csv << "frame,start_ms,end_ms,read_ms,geometry_ms,pipeline_ms,draw_ms,encode_ms,display_ms,total_ms,capture_timestamp_ms,read_age_ms,completion_age_ms,prepare_ms,queue_wait_ms,grab_ms,retrieve_ms";
         if (!hooks.legacyPresentation)
             for (const auto& m : options.models) csv << ',' << m.id << "_wall_ms";
+        if (!hooks.legacyPresentation) {
+            for (const auto& name : metricNames) {
+                csv << ',' << name;
+            }
+            csv << ",acquire_ms,bookkeeping_ms,progress_logged,progress_write_ms,progress_flush_ms,release_ms";
+        }
         csv << '\n';
         csv << std::fixed << std::setprecision(6);
         for (std::size_t i = 0; i < timings.size(); ++i) {
             csv << i + 1;
             for (double value : timings[i])
                 csv << ',' << value;
-            if (!hooks.legacyPresentation)
-                for (double value : modelTimings[i]) csv << ',' << value;
+            if (diagnostics) {
+                for (double value : modelTimings[i]) {
+                    csv << ',' << value;
+                }
+                const auto& consumer = consumerTimings.at(i);
+                csv << ',' << consumer.acquireMs << ',' << consumer.bookkeepingMs
+                    << ',' << consumer.logged << ',' << consumer.writeMs
+                    << ',' << consumer.flushMs << ',' << consumer.releaseMs;
+            }
             csv << '\n';
         }
         csv.close();

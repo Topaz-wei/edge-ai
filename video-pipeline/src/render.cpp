@@ -10,6 +10,31 @@ void renderResults(cv::Mat& image,const std::vector<InstanceResult>& results,boo
             const auto& b=d.box;
             cv::rectangle(image,cv::Point(cvRound(b.x),cvRound(b.y)),
                 cv::Point(cvRound(b.x+b.width),cvRound(b.y+b.height)),cv::Scalar(0,255,0),2);
+            for (const auto& edge : d.edges) {
+                const auto& first = d.points.at(edge.first);
+                const auto& second = d.points.at(edge.second);
+                if (first.valid && second.valid) {
+                    cv::line(
+                        image,
+                        first.position,
+                        second.position,
+                        cv::Scalar{0, 180, 255},
+                        2,
+                        cv::LINE_AA
+                    );
+                }
+            }
+            for (const auto& point : d.points) {
+                if (point.valid) {
+                    cv::circle(
+                        image,
+                        point.position,
+                        3,
+                        cv::Scalar{255, 100, 0},
+                        cv::FILLED
+                    );
+                }
+            }
             std::ostringstream label;
             if(!legacy)label<<instance.id<<": ";
             label<<d.label<<" "<<std::fixed<<std::setprecision(3)<<d.score;

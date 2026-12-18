@@ -39,6 +39,64 @@ int main() {
         apostrophe.replace(apostrophe.find("\"clip.mp4\""),10,"clip's.mp4");
         apostrophe.replace(apostrophe.find("max_frames: 3"),13,"max_frames: 4294967297");
         rejects(apostrophe);
+        const std::string scene =
+            "schema_version: 1\nsource: clip.mp4\nmodels:\n"
+            "  - id: scene\n    type: person_hands\n    engine: person.plan\n";
+        write(scene + "    parallel: 1\n    pose_cuda: 1\n    detector_cuda: 2\n    detector_graph: 1\n    pose_graph: 1\n    auxiliary_engines: { detector: det.plan, pose: pose.plan }\n");
+        const auto model = edge::video::loadConfig(path).models.at(0);
+        if (c.models[0].poseCuda || !model.poseCuda || !model.parallel ||
+            model.detectorCuda != 2 || c.models[0].detectorCuda || !model.detectorGraph || !model.poseGraph ||
+            model.auxiliaryEngines.at("pose") != dir / "pose.plan" ||
+            model.auxiliaryEngines.at("detector") != dir / "det.plan") {
+            throw std::runtime_error("Composite model configuration mismatch");
+        }
+        if (!model.poseAffineCuda) {
+            throw std::runtime_error("H5.9 default changed");
+        }
+        const auto gpuNms = scene + "    pose_cuda: 1\n    detector_cuda: 2\n";
+        write(gpuNms + "    detector_pinned: 1\n    pose_pinned: 1\n");
+        const auto pinned = edge::video::loadConfig(path).models.at(0);
+        if (!pinned.detectorPinned || !pinned.posePinned || model.detectorPinned || model.posePinned) {
+            throw std::runtime_error("Pinned results setting mismatch");
+        }
+        rejects(scene + "    detector_pinned: 1\n");
+        rejects(scene + "    pose_pinned: 1\n");
+        rejects(gpuNms + "    detector_pinned: 2\n");
+        rejects(gpuNms + "    pose_pinned: -1\n");
+        write(gpuNms + "    pose_affine_cuda: 0\n");
+        if (edge::video::loadConfig(path).models.at(0).poseAffineCuda) {
+            throw std::runtime_error("H5.9A must use CPU affine");
+        }
+        rejects(gpuNms + "    pose_affine_cuda: 2\n");
+        rejects(scene + "    detector_cuda: 2\n    pose_affine_cuda: 1\n");
+        rejects(scene + "    pose_cuda: 1\n    detector_cuda: 1\n    pose_affine_cuda: 0\n");
+        rejects(scene + "    detector_cuda: 3\n");
+        rejects(scene + "    detector_cuda: -1\n");
+        rejects("schema_version: 1\nsource: clip.mp4\nmodels:\n"
+                "  - { id: y, type: yolo, engine: y.plan, detector_cuda: 1 }\n");
+        rejects(scene + "    detector_graph: 2\n");
+        write(scene + "    pose_fixed_batches: 1\n");
+        const auto fixed = edge::video::loadConfig(path).models.at(0);
+        if (!fixed.poseFixedBatches || fixed.poseGraph || model.poseFixedBatches) {
+            throw std::runtime_error("Fixed batch setting must be independent from Graph");
+        }
+        rejects(scene + "    pose_fixed_batches: 2\n");
+        rejects("schema_version: 1\nsource: clip.mp4\nmodels:\n"
+                "  - { id: boxes, type: person_hand_boxes, engine: x, pose_fixed_batches: 1 }\n");
+        rejects(scene + "    pose_graph: -1\n");
+        rejects("schema_version: 1\nsource: clip.mp4\nmodels:\n"
+                "  - { id: y, type: yolo, engine: y.plan, detector_graph: 1 }\n");
+        rejects(scene + "    pose_cuda: 2\n");
+        rejects("schema_version: 1\nsource: clip.mp4\nmodels:\n"
+                "  - { id: y, type: yolo, engine: y.plan, pose_cuda: 1 }\n");
+        rejects(scene + "    parallel: 2\n");
+        rejects(scene + "    auxiliary_engines: [det.plan]\n");
+        rejects(scene + "    auxiliary_engines: { pose: a, pose: b }\n");
+        write(valid + "progress_log: 0\n");
+        if (!c.progressLog || edge::video::loadConfig(path).progressLog) {
+            throw std::runtime_error("Progress log setting mismatch");
+        }
+        rejects(valid + "progress_log: 2\n");
         rejects(valid+"typo: 3\n");
         rejects("schema_version: 2\nsource: x\nmodels: []\n");
         rejects("schema_version: 1\nsource: x\nmodels: []\n");

@@ -42,7 +42,7 @@ std::vector<InstanceResult> ModelSet::infer(const PreparedFrame& frame) {
     for(std::size_t i=0;i<models_.size();++i) {
         auto& m=models_[i];
         auto begin=std::chrono::steady_clock::now();
-        auto result=m.second->infer(*frame.inputs[i]);
+        auto result = m.second->consume(*frame.inputs[i]);
         double ms=std::chrono::duration<double,std::milli>(std::chrono::steady_clock::now()-begin).count();
         results.push_back({m.first,std::move(result),ms});
     }
