@@ -4,6 +4,9 @@ Jetson 上的模型量化、TensorRT 推理与视觉验证工作区。
 
 [H5 三模型实施计划与验证记录](docs/h5-plan.md)
 
+[人体与手部摄像头配置](configs/person-hands.yaml)默认采用 H5.8。两条 CUDA 流共享同帧业务图，仅 YOLO 启用 Graph。
+固定视频回放若优先考虑吞吐，可额外设置 `detector_graph: 1`。参见[三组实测与选择依据](docs/benchmarks/2026-12-18-h5104.md)。
+
 ## 模块职责
 
 | 目录 | 职责 |

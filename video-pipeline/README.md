@@ -115,8 +115,13 @@ build-shared/tensorrt-yolo/edge_video configs/person-hands.yaml
 ```
 
 [示例配置](../configs/person-hands.yaml)使用 /dev/video8、1280×720、MJPG、30 FPS、900 帧，关闭显示与录像。
-仓库配置启用双流并发、YOLO Graph 与 CUDA 姿态预后处理（`parallel: 1`、`graph: 1`、`pose_cuda: 1`），并设置顶层 `progress_log: 0`。
+实时默认采用 H5.8，设置 `parallel: 1`、`graph: 1`、`detector_cuda: 1`、`pose_cuda: 1` 和顶层 `progress_log: 0`。
+业务图只上传一次。GPU 准备检测输入，CPU 执行 NMS 和仿射矩阵计算，GPU 采样 ROI 并提取关键点峰值。
+仅 YOLO 启用 Graph。姿态使用单个动态实例，手部结果使用普通内存。
 默认输出 `outputs/person-hands.csv`。再次运行前请换用新的 `timing_csv` 路径。
+启动后检查 `Detector CUDA mode=1`、`Pose processing CUDA` 和 `Hand graphs detector=0 pose_batches=0`。
+[H5.10.4 实测](../docs/benchmarks/2026-12-18-h5104.md)中，实时默认组的平均帧龄为 58.85 ms。固定回放若优先考虑吞吐，可在模型下加 `detector_graph: 1`，确认日志为 `Hand graphs detector=1 pose_batches=0`。恢复 H5.6 时将 `detector_cuda` 和 `detector_graph` 都设为 0。
+
 如需预览，设 `display: 1`。若输入已是 360×640 BGR 业务视频，改用
 `input_stage: business`，设置视频路径并移除所有 `capture_*` 参数。
 
@@ -157,7 +162,7 @@ build-shared/tensorrt-yolo/edge_video configs/person-hands.yaml
 | 值 | RTMDet 预处理 | 检测后处理 | `pose_cuda: 1` 时的姿态输入 |
 |---|---|---|---|
 | 0（省略时） | 准备线程 CPU | CPU | 有手时另传原图，CPU 计算矩阵 |
-| 1（H5.8） | GPU | CPU | 共享原图，CPU 计算矩阵 |
+| 1（H5.8，仓库实时配置） | GPU | CPU | 共享原图，CPU 计算矩阵 |
 | 2 并设 `pose_affine_cuda: 0`（H5.9A） | GPU | GPU 过滤、NMS 与裁剪 | 共享原图，CPU 从回传的框计算矩阵，GPU 采样 |
 | 2（H5.9） | GPU | GPU 过滤、NMS 与裁剪 | 共享原图，从设备框计算仿射矩阵 |
 
