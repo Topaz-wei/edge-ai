@@ -92,6 +92,30 @@ int main(
                 throw std::runtime_error("Invalid operation was accepted");
             }
         };
+        // 共用流的两个实例独立设置形状、分配缓冲，借用者析构后原实例仍能推理。
+        const auto stream = runner.stream();
+        {
+            edge::trt::Runner borrowed(
+                argv[1],
+                1,
+                stream
+            );
+            if (!stream || borrowed.stream() != stream ||
+                borrowed.deviceInput() == runner.deviceInput()) {
+                throw std::runtime_error("Borrowed stream or independent storage mismatch");
+            }
+            borrowed.setInputShape(nvinfer1::Dims2{6, 3});
+            const std::vector<float> sample(
+                18,
+                2.0f
+            );
+            if (borrowed.inferNamed(sample).at("out_z") != sample || runner.profileIndex() != 0) {
+                throw std::runtime_error("Borrowed runner changed owner state");
+            }
+        }
+        if (cudaStreamQuery(stream) != cudaSuccess) {
+            throw std::runtime_error("Borrowed stream released by borrower");
+        }
         auto* address = runner.deviceTensor("out_z");
         const auto capacity = runner.tensorInfo("out_z").capacityBytes;
         for (int profile : {0, 1, 0}) {
@@ -126,7 +150,28 @@ int main(
         expectRejected([&] { runner.infer({}); });
         expectRejected([&] { runner.inferNamed({}); });
         expectRejected([&] { runner.tensorInfo("missing"); });
-        expectRejected([&] { runner.prepareGraph(); });
+        // 切换形状或 profile 后必须拒绝旧图，重新捕获时保持设备地址稳定。
+        for (int batch : {1, 4, 2, 1}) {
+            runner.setInputShape(nvinfer1::Dims2{batch, 3});
+            expectRejected([&] { runner.enqueueDevice(true); });
+            runner.prepareGraph();
+            for (float fill : {1.0F, -2.0F}) {
+                const std::vector<float> inputValues(
+                    batch * 3,
+                    fill
+                );
+                const auto replay = runner.inferNamed(
+                    inputValues,
+                    nullptr,
+                    true
+                );
+                if (runner.deviceTensor("out_z") != address || replay != runner.inferNamed(inputValues)) {
+                    throw std::runtime_error("Graph replay mismatch");
+                }
+            }
+        }
+        runner.selectProfile(0);
+        expectRejected([&] { runner.enqueueDevice(true); });
         expectRejected([&] { runner.selectProfile(2); });
         expectRejected([&] { runner.setInputShape(nvinfer1::Dims2{0, 3}); });
         expectRejected([&] { runner.setInputShape(nvinfer1::Dims2{5, 3}); });

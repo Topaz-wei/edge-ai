@@ -33,6 +33,16 @@ std::size_t tensorBytes(const nvinfer1::Dims& shape) {
 Runner::Runner(
     const std::string& enginePath,
     int profileIndex
+) : Runner(
+    enginePath,
+    profileIndex,
+    nullptr
+) {}
+
+Runner::Runner(
+    const std::string& enginePath,
+    int profileIndex,
+    cudaStream_t externalStream
 ) {
     try {
         const auto data = loadEngineFile(enginePath);
@@ -84,10 +94,15 @@ Runner::Runner(
         if (!context_) {
             throw std::runtime_error("Failed to create context");
         }
-        checkCuda(
-            cudaStreamCreate(&stream_),
-            "create stream"
-        );
+        if (externalStream) {
+            stream_ = externalStream;
+        } else {
+            checkCuda(
+                cudaStreamCreate(&stream_),
+                "create stream"
+            );
+            ownsStream_ = true;
+        }
         for (auto& event : events_) {
             checkCuda(
                 cudaEventCreate(&event),
@@ -189,7 +204,7 @@ void Runner::release() noexcept {
         }
         event = nullptr;
     }
-    if (stream_) {
+    if (stream_ && ownsStream_) {
         cudaStreamDestroy(stream_);
     }
     stream_ = nullptr;
@@ -329,7 +344,8 @@ void Runner::setInputShape(const nvinfer1::Dims& shape) {
 
 NamedOutputs Runner::inferNamed(
     const std::vector<float>& input,
-    TrtTimings* timings
+    TrtTimings* timings,
+    bool useGraph
 ) {
     requireReady();
     if (input.size() != inputElements()) {
@@ -363,7 +379,7 @@ NamedOutputs Runner::inferNamed(
             "H2D"
         );
         record(1);
-        enqueueDevice();
+        enqueueDevice(useGraph);
         record(2);
         for (auto index : outputIndices_) {
             const auto& info = tensors_[index];
@@ -435,9 +451,6 @@ void Runner::enqueueDevice(bool useGraph) {
 
 void Runner::prepareGraph() {
     requireReady();
-    if (dynamic_) {
-        throw std::runtime_error("CUDA Graph is supported only for static engines");
-    }
     if (graphExec_) {
         return;
     }

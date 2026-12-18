@@ -25,12 +25,18 @@ struct TrtTimings {
 };
 using NamedOutputs = std::map<std::string, std::vector<float>>;
 
-// 一个实例拥有一个 context/stream，不可并发调用；支持单输入、多输出 FP32 线性设备 I/O。
+// 每个实例独占 context，默认自建 stream，不可并发调用；支持单输入、多输出 FP32 线性设备 I/O。
 class Runner {
 public:
     explicit Runner(
         const std::string& enginePath,
         int profileIndex = 0
+    );
+    // 非空外部流由调用方持有，必须晚于 Runner 销毁。共享同一流的实例需串行使用。
+    Runner(
+        const std::string& enginePath,
+        int profileIndex,
+        cudaStream_t externalStream
     );
     ~Runner();
     Runner(const Runner&) = delete;
@@ -49,7 +55,8 @@ public:
 
     NamedOutputs inferNamed(
         const std::vector<float>& input,
-        TrtTimings* timings = nullptr
+        TrtTimings* timings = nullptr,
+        bool useGraph = false
     );
     // 兼容旧调用方；多输出时明确拒绝，禁止静默选择第一个输出。
     std::vector<float> infer(
@@ -63,6 +70,7 @@ public:
     float* deviceInput() const;
     const float* deviceOutput() const;
     cudaStream_t stream() const { return stream_; }
+    // 捕获当前已解析形状，修改形状或 profile 会使该图失效。
     void prepareGraph();
     void enqueueDevice(bool useGraph = false);
 
@@ -83,6 +91,7 @@ private:
     bool dynamic_{false};
     bool ready_{false};
     cudaStream_t stream_{nullptr};
+    bool ownsStream_{false};
     std::array<cudaEvent_t, 4> events_{};
     cudaGraph_t graph_{nullptr};
     cudaGraphExec_t graphExec_{nullptr};
