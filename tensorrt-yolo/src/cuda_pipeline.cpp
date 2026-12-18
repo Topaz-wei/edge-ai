@@ -47,7 +47,9 @@ CudaYoloPipeline::CudaYoloPipeline(
 
 std::vector<Detection> CudaYoloPipeline::infer(
     const cv::Mat& bgr,
-    CudaPipelineTimings* timings
+    CudaPipelineTimings* timings,
+    const unsigned char* shared,
+    cudaEvent_t ready
 ) {
     const NvtxRange frameRange("YOLO Frame");
 
@@ -70,7 +72,14 @@ std::vector<Detection> CudaYoloPipeline::infer(
         {
             const NvtxRange range("BGR Upload");
 
-            ops_.upload(bgr);
+            if (shared) {
+                ops_.copyShared(
+                    shared,
+                    ready
+                );
+            } else {
+                ops_.upload(bgr);
+            }
         }
 
         record(1);

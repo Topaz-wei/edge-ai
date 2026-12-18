@@ -24,6 +24,11 @@ public:
     CudaYoloOps& operator=(const CudaYoloOps&) = delete;
     void upload(const cv::Mat& bgr);
 
+    void copyShared(
+        const unsigned char* source,
+        cudaEvent_t ready
+    );
+
     void preprocess(float* deviceInput);
 
     void postprocess(const float* deviceOutput);
@@ -44,7 +49,9 @@ public:
 
     std::vector<Detection> infer(
         const cv::Mat& bgr,
-        CudaPipelineTimings* timings = nullptr
+        CudaPipelineTimings* timings = nullptr,
+        const unsigned char* shared = nullptr,
+        cudaEvent_t ready = nullptr
     );
 
     const edge::trt::TensorInfo& inputInfo() const { return runner_.inputInfo(); }

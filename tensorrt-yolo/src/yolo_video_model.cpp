@@ -11,7 +11,7 @@ struct YoloPreparedInput final : edge::video::PreparedInput {
     YoloPreparedInput(const edge::video::Frame& frame,const std::string& stage)
         :PreparedInput(frame),business(video::toBusinessFrame(frame.bgr,stage)){}
 };
-class YoloModel final : public edge::video::IModel {
+class YoloModel final : public YoloVideoModel {
     std::string stage_;
     CudaYoloPipeline pipeline_;
 public:
@@ -44,9 +44,26 @@ public:
         return std::make_unique<YoloPreparedInput>(frame,stage_);
     }
     edge::video::ModelResult infer(const edge::video::PreparedInput& input) override {
+        return inferShared(
+            input,
+            nullptr,
+            nullptr
+        );
+    }
+
+    edge::video::ModelResult inferShared(
+        const edge::video::PreparedInput& input,
+        const unsigned char* shared,
+        cudaEvent_t ready
+    ) override {
         const auto& prepared=dynamic_cast<const YoloPreparedInput&>(input);
         const auto& frame=prepared.source;
-        auto detections=pipeline_.infer(prepared.business);
+        auto detections = pipeline_.infer(
+            prepared.business,
+            nullptr,
+            shared,
+            ready
+        );
         edge::video::ModelResult result;
         for(const auto& d:detections) {
             const auto& b=d.businessBox;
@@ -58,6 +75,13 @@ public:
 };
 }
 std::unique_ptr<edge::video::IModel> makeYoloModel(const edge::video::ModelConfig& config) {
+    return makeSceneYolo(config);
+}
+
+std::unique_ptr<YoloVideoModel> makeSceneYolo(const edge::video::ModelConfig& config) {
+    if (config.parallel || !config.auxiliaryEngines.empty()) {
+        throw std::runtime_error("Single YOLO does not accept auxiliary engines or parallel execution");
+    }
     if(config.inputStage!="camera" && config.inputStage!="business")
         throw std::runtime_error("YOLO requires input_stage camera or business");
     return std::make_unique<YoloModel>(config);

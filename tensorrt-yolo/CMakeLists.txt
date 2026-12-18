@@ -186,7 +186,7 @@ if(YOLO_BUILD_CUDA_PIPELINE)
     add_library(
         cuda_yolo
         STATIC
-        src/cuda_yolo.cu
+        src/cuda_yolo_shared.cu
         src/cuda_pipeline.cpp
     )
     target_include_directories(
