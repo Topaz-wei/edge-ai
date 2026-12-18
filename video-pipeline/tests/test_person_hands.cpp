@@ -78,7 +78,10 @@ int main() {
     try {
         const auto deployment = loadConfig("configs/person-hands.yaml");
         const auto& scene = deployment.models.at(0);
-        if (deployment.progressLog || !scene.parallel || !scene.poseCuda || !scene.graph) {
+        // 实时部署采用 H5.8，手部 Graph、固定批次和结果锁页只用于对照。
+        if (deployment.progressLog || !scene.parallel || !scene.poseCuda || !scene.graph ||
+            scene.detectorCuda != 1 || scene.detectorGraph || scene.poseGraph ||
+            scene.poseFixedBatches || scene.detectorPinned || scene.posePinned) {
             throw std::runtime_error("Unexpected person_hands deployment settings");
         }
         auto serial = scene;
