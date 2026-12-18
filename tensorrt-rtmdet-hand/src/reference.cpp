@@ -42,16 +42,33 @@ std::vector<std::array<double, 5>> postprocess(
     const std::vector<float>& scores,
     double ratio
 ) {
-    if (boxes.size() != scores.size() * 4 || ratio <= 0 || !std::isfinite(ratio)) {
+    if (boxes.size() != scores.size() * 4) {
+        throw std::runtime_error("Invalid detection shapes");
+    }
+    return postprocess(
+        boxes.data(),
+        scores.data(),
+        scores.size(),
+        ratio
+    );
+}
+
+std::vector<std::array<double, 5>> postprocess(
+    const float* boxes,
+    const float* scores,
+    std::size_t count,
+    double ratio
+) {
+    if ((count && (!boxes || !scores)) || ratio <= 0 || !std::isfinite(ratio)) {
         throw std::runtime_error("Invalid detection shapes or ratio");
     }
-    for (auto value : boxes) {
-        if (!std::isfinite(value)) {
+    for (std::size_t i = 0; i < count * 4; ++i) {
+        if (!std::isfinite(boxes[i])) {
             throw std::runtime_error("Nonfinite boxes");
         }
     }
     std::vector<std::size_t> order;
-    for (std::size_t i = 0; i < scores.size(); ++i) {
+    for (std::size_t i = 0; i < count; ++i) {
         if (!std::isfinite(scores[i])) {
             throw std::runtime_error("Nonfinite scores");
         }
@@ -67,9 +84,9 @@ std::vector<std::array<double, 5>> postprocess(
     std::vector<std::size_t> selected;
     for (auto index : order) {
         bool suppressed = false;
-        const float* candidate = boxes.data() + 4 * index;
+        const float* candidate = boxes + 4 * index;
         for (auto kept : selected) {
-            const float* other = boxes.data() + 4 * kept;
+            const float* other = boxes + 4 * kept;
             const float width = std::max(0.0f, std::min(candidate[2], other[2]) - std::max(candidate[0], other[0]));
             const float height = std::max(0.0f, std::min(candidate[3], other[3]) - std::max(candidate[1], other[1]));
             const float intersection = width * height;
