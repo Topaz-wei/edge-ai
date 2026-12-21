@@ -22,7 +22,7 @@ def config(
     if not live and not source.is_file():
         raise FileNotFoundError(source)
     lines = []
-    for line in (ROOT / "configs/person-hands.yaml").read_text().splitlines():
+    for line in (ROOT / "configs/person-hands-benchmark.yaml").read_text().splitlines():
         key = line.strip().split(":")[0]
         if key in ("detector_cuda", "detector_graph", "pose_graph"):
             continue

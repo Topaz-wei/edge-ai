@@ -26,7 +26,7 @@ for run in cpu1 gpu1 gpu2 cpu2 cpu3 gpu3; do
         -e "s/^    parallel:.*/    parallel: 1/" \
         -e 's/^    detector_cuda:.*/    detector_cuda: 0/' \
         -e "s/^    pose_cuda:.*/    pose_cuda: $cuda/" \
-        configs/person-hands.yaml > "$prefix.yaml"
+        configs/person-hands-benchmark.yaml > "$prefix.yaml"
     echo "$run"
     "$binary" "$prefix.yaml" > "$prefix.log" 2>&1
 done

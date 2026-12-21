@@ -22,7 +22,7 @@ for name in "${@:2}"; do
         -e 's/^    detector_cuda:.*/    detector_cuda: 0/' \
         -e "s/^    pose_cuda:.*/    pose_cuda: 0/" \
         -e "s/^progress_log:.*/progress_log: $enabled/" \
-        configs/person-hands.yaml > "$base.yaml"
+        configs/person-hands-benchmark.yaml > "$base.yaml"
     echo "$name $(date -Is)"
     "$executable" "$base.yaml" > "$base.log" 2>&1
     grep -Fx "Frames: $frames" "$base.log"

@@ -114,15 +114,15 @@ cmake --build build-shared -j4
 build-shared/tensorrt-yolo/edge_video configs/person-hands.yaml
 ```
 
-[示例配置](../configs/person-hands.yaml)使用 /dev/video8、1280×720、MJPG、30 FPS、900 帧，关闭显示与录像。
+[示例配置](../configs/person-hands.yaml)使用 /dev/video8、1280×720、MJPG、30 FPS，开启预览，关闭录像。省略 `max_frames` 后持续采集，在预览窗口按小写 `q` 或 `Esc` 退出。
 实时默认采用 H5.8，设置 `parallel: 1`、`graph: 1`、`detector_cuda: 1`、`pose_cuda: 1` 和顶层 `progress_log: 0`。
 业务图只上传一次。GPU 准备检测输入，CPU 执行 NMS 和仿射矩阵计算，GPU 采样 ROI 并提取关键点峰值。
 仅 YOLO 启用 Graph。姿态使用单个动态实例，手部结果使用普通内存。
-默认输出 `outputs/person-hands.csv`。再次运行前请换用新的 `timing_csv` 路径。
+实时配置省略 `timing_csv`，可重复启动，已有 CSV 会保留。计时数据会在内存中逐帧累积，退出时才写入文件。需要采样时可使用[基准配置](../configs/person-hands-benchmark.yaml)，默认关闭预览、采集 900 帧，每次运行前将 `timing_csv` 指向尚不存在的新文件。
 启动后检查 `Detector CUDA mode=1`、`Pose processing CUDA` 和 `Hand graphs detector=0 pose_batches=0`。
 [H5.10.4 实测](../docs/benchmarks/2026-12-18-h5104.md)中，实时默认组的平均帧龄为 58.85 ms。固定回放若优先考虑吞吐，可在模型下加 `detector_graph: 1`，确认日志为 `Hand graphs detector=1 pose_batches=0`。恢复 H5.6 时将 `detector_cuda` 和 `detector_graph` 都设为 0。
 
-如需预览，设 `display: 1`。若输入已是 360×640 BGR 业务视频，改用
+如需关闭预览，设 `display: 0`。若输入已是 360×640 BGR 业务视频，改用
 `input_stage: business`，设置视频路径并移除所有 `capture_*` 参数。
 
 - `type: person_hands` 将三个 engine 作为一个组合调度。主 `engine` 为 YOLOv8m INT8，

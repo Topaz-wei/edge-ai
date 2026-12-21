@@ -20,7 +20,7 @@ def run(
     source = ROOT / "outputs/h54-20261217/cycle.avi"
     if not source.is_file():
         raise FileNotFoundError(source)
-    template = (ROOT / "configs/person-hands.yaml").read_text()
+    template = (ROOT / "configs/person-hands-benchmark.yaml").read_text()
     lines = []
     for line in template.splitlines():
         key = line.strip().split(":")[0]

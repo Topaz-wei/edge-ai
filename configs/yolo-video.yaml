@@ -2,7 +2,7 @@
 ---
 schema_version: 1
 source: "/dev/video8"
-display: 0
+display: 1
 max_frames: 900
 capture_width: 1280
 capture_height: 720

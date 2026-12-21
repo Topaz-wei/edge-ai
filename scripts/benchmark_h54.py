@@ -56,12 +56,14 @@ def config(
     group,
     tag
 ):
-    template = "yolo-video.yaml" if group == "A" else "person-hands.yaml"
+    template = "yolo-video.yaml" if group == "A" else "person-hands-benchmark.yaml"
     lines = (ROOT / "configs" / template).read_text().splitlines()
     output = []
     for line in lines:
         key = line.strip().split(":")[0]
-        if key == "max_frames":
+        if key == "display":
+            line = "display: 0"
+        elif key == "max_frames":
             line = f"max_frames: {FRAMES}"
         elif key == "timing_csv":
             line = f'timing_csv: "{directory / tag}.csv"'

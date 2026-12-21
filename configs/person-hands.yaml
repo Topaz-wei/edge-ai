@@ -2,15 +2,17 @@
 ---
 schema_version: 1
 source: "/dev/video8"
-display: 0
+display: 1
 progress_log: 0
-max_frames: 900
+# 保持注释可持续运行，取消注释后最多处理 900 帧。
+# max_frames: 900
 capture_width: 1280
 capture_height: 720
 capture_fps: 30
 capture_fourcc: "MJPG"
 capture_buffers: 2
-timing_csv: "../outputs/person-hands.csv"
+# 取消注释可导出逐帧计时数据。请使用新文件名，建议同时限制帧数。
+# timing_csv: "../outputs/person-hands.csv"
 models:
   - id: scene
     type: person_hands
