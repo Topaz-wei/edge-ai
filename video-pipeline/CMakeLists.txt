@@ -35,3 +35,9 @@ if(BUILD_TESTING)
     add_test(NAME double_buffer COMMAND test_double_buffer)
     set_tests_properties(double_buffer video_pipeline PROPERTIES TIMEOUT 15)
 endif()
+
+# 需要真实相机，独立执行，不加入常规 CTest。
+if(BUILD_TESTING AND CMAKE_SYSTEM_NAME STREQUAL "Linux")
+    add_executable(benchmark_v4l2 tests/benchmark_v4l2.cpp)
+    target_link_libraries(benchmark_v4l2 PRIVATE edge_video_config opencv_imgcodecs)
+endif()

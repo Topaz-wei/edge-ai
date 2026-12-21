@@ -66,7 +66,10 @@ CSV 新增 `prepare_ms`（全部模型 CPU prepare）和 `queue_wait_ms`（准�
 `start_ms` 是准备线程开始处理该帧的时刻，`end_ms` 是消费完成时刻，`total_ms=end_ms-start_ms` 包括排队等待。
 相邻帧时间区间可以重叠，不能用 `1000/mean(total_ms)` 代表吞吐；吞吐看 actual processing FPS/QPS，Full loop EMA 是消费循环间隔。
 第一帧读取、画布变换及验证仍是初始化，排除在稳态计时外；第一次模型 prepare/infer 包含在计时内，未做 warmup。
-frame age 仅在相机时间戳通过校验时有效，否则 -1；不是曝光到显示延迟。
+frame age 仅在相机时间戳通过校验时有效，否则为 -1。完成帧龄从相机时间戳算至本帧消费完成，不代表光学端到端显示延迟。
+`read_age_ms - retrieve_ms` 近似 grab 返回时的帧龄，`completion_age_ms - read_age_ms` 为读出后处理耗时。grab 等待可能跨越相机时间戳，不能再加到帧龄上。
+
+[H5.10.5 采集对照](../docs/benchmarks/2026-12-18-h5105.md)记录了本机 1280×720 MJPG 的采集缓冲、驱动序号与解码时序。建议保留 `capture_buffers: 2`。设为 1 时相机协商仍为 30 FPS，实收约 15 FPS。此开关控制 V4L2 缓冲，不改变应用的两个准备槽位。
 计时数据在内存中累计并在结束时保存，长时间不限帧运行时请留意 CSV 内存使用。
 
 独立核心测试：`cmake -S video-pipeline -B video-pipeline/build && cmake --build video-pipeline/build && ctest --test-dir video-pipeline/build --output-on-failure`。
