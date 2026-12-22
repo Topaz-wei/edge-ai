@@ -1,0 +1,21 @@
+%YAML:1.0
+---
+schema_version: 1
+# 输入已转置和缩放的 360×640 业务视频，可替换为自己的文件。
+source: "../outputs/h54-20261217/cycle.avi"
+display: 0
+progress_log: 0
+models:
+  - id: scene
+    type: person_hands
+    engine: "../tensorrt-yolo/debug/trial007_sub_model22/yolov8m_int8.plan"
+    input_stage: business
+    graph: 1
+    parallel: 1
+    detector_cuda: 1
+    detector_graph: 1
+    pose_graph: 0
+    pose_cuda: 1
+    auxiliary_engines:
+      detector: "../tensorrt-rtmdet-hand/engines/rtmdet_hand_fp16.engine"
+      pose: "../tensorrt-rtmpose-hand/engines/rtmpose_hand_int8_fp16.engine"

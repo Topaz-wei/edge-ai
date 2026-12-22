@@ -21,6 +21,8 @@ models:
     graph: 1
     parallel: 1
     detector_cuda: 1
+    detector_graph: 0
+    pose_graph: 0
     pose_cuda: 1
     auxiliary_engines:
       detector: "../tensorrt-rtmdet-hand/engines/rtmdet_hand_fp16.engine"
